@@ -1,5 +1,5 @@
 
-```jldoctest AutoDocTests
+```jldoctest LinearClosure.g
 julia> using MatricesForHomalg, CAP, LinearAlgebraForCAP, FinSetsForCAP, LinearClosuresForCAP
 
 julia> # extracted from examples/LinearClosure.g

@@ -7,7 +7,7 @@ authors = [
 ]
 
 # Transpiled from GAP's LinearClosuresForCAP v2026.10-01
-version = "0.2.4"
+version = "0.2.5"
 
 # Current dependencies of GAP's LinearClosuresForCAP v2026.10-01
 # NeededOtherPackages:

@@ -7,7 +7,7 @@ authors = [
 ]
 
 # Transpiled from GAP's LocalesForCAP v2026.11-02
-version = "0.1.0"
+version = "0.1.1"
 
 # Current dependencies of GAP's LocalesForCAP v2026.11-02
 # NeededOtherPackages:

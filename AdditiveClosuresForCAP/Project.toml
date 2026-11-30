@@ -9,7 +9,7 @@ authors = [
 ]
 
 # Transpiled from GAP's AdditiveClosuresForCAP v2026.10-01
-version = "0.2.7"
+version = "0.2.8"
 
 # Current dependencies of GAP's AdditiveClosuresForCAP v2026.10-01
 # NeededOtherPackages:

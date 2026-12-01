@@ -2,8 +2,6 @@
 ```jldoctest InfoStringOfInstalledOperationsOfCategory.g
 julia> using CAP, CartesianCategories
 
-julia> # extracted from examples/InfoStringOfInstalledOperationsOfCategory.g
-
 julia> true
 true
 

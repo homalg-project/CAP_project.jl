@@ -2,8 +2,6 @@
 ```jldoctest PushoutComplement_FinSets.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
 
-julia> # extracted from examples/PushoutComplement_FinSets.g
-
 julia> true
 true
 
@@ -32,8 +30,6 @@ julia> m = EmbeddingOfFinSets( L, G )
 
 ```jldoctest PushoutComplement_FinSets.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
-
-julia> # extracted from examples/PushoutComplement_FinSets.g
 
 julia> HasPushoutComplement( l, m )
 true

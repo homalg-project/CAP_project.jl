@@ -2,8 +2,6 @@
 ```jldoctest ProsetOfCategory.g
 julia> using CAP, MonoidalCategories, CartesianCategories, ToolsForCategoricalTowers, Toposes, FpCategories, LocalesForCAP
 
-julia> # extracted from examples/ProsetOfCategory.g
-
 julia> true
 true
 

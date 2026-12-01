@@ -2,8 +2,6 @@
 ```jldoctest IsomorphismOntoCartesianSquareOfPowerObject.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
 
-julia> # extracted from examples/IsomorphismOntoCartesianSquareOfPowerObject.g
-
 julia> true
 true
 

@@ -2,8 +2,6 @@
 ```jldoctest LawvereTierney.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
 
-julia> # extracted from examples/LawvereTierney.g
-
 julia> true
 true
 

@@ -2,8 +2,6 @@
 ```jldoctest RowsAndColsOverFields.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/RowsAndColsOverFields.g
-
 julia> Q = HomalgFieldOfRationals();
 
 julia> RowsQ = CategoryOfRows( Q );
@@ -103,8 +101,6 @@ true
 
 ```jldoctest RowsAndColsOverFields.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
-
-julia> # extracted from examples/RowsAndColsOverFields.g
 
 julia> Q = HomalgFieldOfRationals();
 

@@ -2,8 +2,6 @@
 ```jldoctest AdditiveClosureKronecker.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/AdditiveClosureKronecker.g
-
 julia> true
 true
 

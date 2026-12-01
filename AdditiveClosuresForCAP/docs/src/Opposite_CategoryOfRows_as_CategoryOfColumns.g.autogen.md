@@ -2,8 +2,6 @@
 ```jldoctest Opposite_CategoryOfRows_as_CategoryOfColumns.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/Opposite_CategoryOfRows_as_CategoryOfColumns.g
-
 julia> true
 true
 

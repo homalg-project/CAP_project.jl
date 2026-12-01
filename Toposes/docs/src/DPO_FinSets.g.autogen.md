@@ -2,8 +2,6 @@
 ```jldoctest DPO_FinSets.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
 
-julia> # extracted from examples/DPO_FinSets.g
-
 julia> true
 true
 
@@ -42,8 +40,6 @@ julia> r = EmbeddingOfFinSets( K, R )
 ```jldoctest DPO_FinSets.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
 
-julia> # extracted from examples/DPO_FinSets.g
-
 julia> G = FinSet( [ 0, 1, 2, 3, 4, 5, 6, 10 ] );
 
 julia> Length( G )
@@ -59,8 +55,6 @@ julia> m = EmbeddingOfFinSets( L, G )
 
 ```jldoctest DPO_FinSets.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
-
-julia> # extracted from examples/DPO_FinSets.g
 
 julia> p = DPO( m, l, r );
 

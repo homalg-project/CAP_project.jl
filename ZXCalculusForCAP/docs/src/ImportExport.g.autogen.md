@@ -2,8 +2,6 @@
 ```jldoctest ImportExport.g
 julia> using CAP, MonoidalCategories, ZXCalculusForCAP
 
-julia> # extracted from examples/ImportExport.g
-
 julia> true
 true
 

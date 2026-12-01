@@ -2,8 +2,6 @@
 ```jldoctest CategoryOfZXDiagrams.g
 julia> using CAP, MonoidalCategories, ZXCalculusForCAP
 
-julia> # extracted from examples/CategoryOfZXDiagrams.g
-
 julia> true
 true
 

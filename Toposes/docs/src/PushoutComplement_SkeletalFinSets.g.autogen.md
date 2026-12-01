@@ -2,8 +2,6 @@
 ```jldoctest PushoutComplement_SkeletalFinSets.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
 
-julia> # extracted from examples/PushoutComplement_SkeletalFinSets.g
-
 julia> true
 true
 
@@ -35,8 +33,6 @@ julia> Display( m )
 
 ```jldoctest PushoutComplement_SkeletalFinSets.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
-
-julia> # extracted from examples/PushoutComplement_SkeletalFinSets.g
 
 julia> HasPushoutComplement( l, m )
 true

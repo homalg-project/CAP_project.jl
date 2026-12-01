@@ -2,8 +2,6 @@
 ```jldoctest RelativeTruthMorphisms.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
 
-julia> # extracted from examples/RelativeTruthMorphisms.g
-
 julia> true
 true
 

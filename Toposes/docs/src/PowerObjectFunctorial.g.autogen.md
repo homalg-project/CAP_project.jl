@@ -2,8 +2,6 @@
 ```jldoctest PowerObjectFunctorial.g
 julia> using CAP, CartesianCategories, FinSetsForCAP, Toposes
 
-julia> # extracted from examples/PowerObjectFunctorial.g
-
 julia> true
 true
 

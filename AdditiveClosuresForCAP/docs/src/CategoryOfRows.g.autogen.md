@@ -2,8 +2,6 @@
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/CategoryOfRows.g
-
 julia> S = HomalgRingOfIntegers();
 
 julia> rows = CategoryOfRows( S )
@@ -19,8 +17,6 @@ julia> obj2 = CategoryOfRowsObject( 8, rows )
 
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
-
-julia> # extracted from examples/CategoryOfRows.g
 
 julia> obj3 = CategoryOfRowsObject( 1, rows )
 <A row module over Z of rank 1>
@@ -42,8 +38,6 @@ true
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/CategoryOfRows.g
-
 julia> Length( AdditiveGenerators( rows ) )
 1
 
@@ -58,8 +52,6 @@ julia> obj5 = CategoryOfRowsObject( 2, rows )
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/CategoryOfRows.g
-
 julia> obj6 = CategoryOfRowsObject( 1, rows )
 <A row module over Z of rank 1>
 
@@ -67,8 +59,6 @@ julia> obj6 = CategoryOfRowsObject( 1, rows )
 
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
-
-julia> # extracted from examples/CategoryOfRows.g
 
 julia> directSum = DirectSum( [ obj5, obj6 ] )
 <A row module over Z of rank 3>
@@ -78,8 +68,6 @@ julia> directSum = DirectSum( [ obj5, obj6 ] )
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/CategoryOfRows.g
-
 julia> i1 = InjectionOfCofactorOfDirectSum( [ obj5, obj6 ], 1 )
 <A morphism in Rows( Z )>
 
@@ -87,8 +75,6 @@ julia> i1 = InjectionOfCofactorOfDirectSum( [ obj5, obj6 ], 1 )
 
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
-
-julia> # extracted from examples/CategoryOfRows.g
 
 julia> i2 = InjectionOfCofactorOfDirectSum( [ obj5, obj6 ], 2 )
 <A morphism in Rows( Z )>
@@ -98,8 +84,6 @@ julia> i2 = InjectionOfCofactorOfDirectSum( [ obj5, obj6 ], 2 )
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/CategoryOfRows.g
-
 julia> proj1 = ProjectionInFactorOfDirectSum( [ obj5, obj6 ], 1 )
 <A morphism in Rows( Z )>
 
@@ -107,8 +91,6 @@ julia> proj1 = ProjectionInFactorOfDirectSum( [ obj5, obj6 ], 1 )
 
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
-
-julia> # extracted from examples/CategoryOfRows.g
 
 julia> proj2 = ProjectionInFactorOfDirectSum( [ obj5, obj6 ], 2 )
 <A morphism in Rows( Z )>
@@ -118,8 +100,6 @@ julia> proj2 = ProjectionInFactorOfDirectSum( [ obj5, obj6 ], 2 )
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/CategoryOfRows.g
-
 julia> mor2 = IdentityMorphism( obj6 )
 <A morphism in Rows( Z )>
 
@@ -127,8 +107,6 @@ julia> mor2 = IdentityMorphism( obj6 )
 
 ```jldoctest CategoryOfRows.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
-
-julia> # extracted from examples/CategoryOfRows.g
 
 julia> source = CategoryOfRowsObject( 1, rows )
 <A row module over Z of rank 1>

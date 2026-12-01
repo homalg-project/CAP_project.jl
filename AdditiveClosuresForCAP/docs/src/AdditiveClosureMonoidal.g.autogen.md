@@ -2,8 +2,6 @@
 ```jldoctest AdditiveClosureMonoidal.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/AdditiveClosureMonoidal.g
-
 julia> true
 true
 

@@ -2,8 +2,6 @@
 ```jldoctest WeakHomomorphismTheorem.g
 julia> using MatricesForHomalg, CAP, MonoidalCategories, LinearAlgebraForCAP, AdditiveClosuresForCAP
 
-julia> # extracted from examples/WeakHomomorphismTheorem.g
-
 julia> true
 true
 

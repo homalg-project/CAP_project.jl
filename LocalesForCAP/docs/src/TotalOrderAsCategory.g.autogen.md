@@ -2,8 +2,6 @@
 ```jldoctest TotalOrderAsCategory.g
 julia> using CAP, MonoidalCategories, CartesianCategories, ToolsForCategoricalTowers, Toposes, FpCategories, LocalesForCAP
 
-julia> # extracted from examples/TotalOrderAsCategory.g
-
 julia> true
 true
 

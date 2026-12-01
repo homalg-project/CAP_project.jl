@@ -2,8 +2,6 @@
 ```jldoctest DiscreteSkeletalCategory.g
 julia> using CAP, MonoidalCategories, CartesianCategories, ToolsForCategoricalTowers, Toposes, FpCategories, LocalesForCAP
 
-julia> # extracted from examples/DiscreteSkeletalCategory.g
-
 julia> true
 true
 

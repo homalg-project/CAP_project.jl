@@ -5,10 +5,10 @@ authors = [
 	"Sebastian Posur <sebastian.posur@uni-muenster.de>"
 ]
 
-# Transpiled from GAP's GeneralizedMorphismsForCAP v2026.10-02
-version = "0.1.0"
+# Transpiled from GAP's GeneralizedMorphismsForCAP v2026.12-01
+version = "0.1.1"
 
-# Current dependencies of GAP's GeneralizedMorphismsForCAP v2026.10-02
+# Current dependencies of GAP's GeneralizedMorphismsForCAP v2026.12-01
 # NeededOtherPackages:
 #   GAPDoc >= 1.5
 #   CAP >= 2021.05-01

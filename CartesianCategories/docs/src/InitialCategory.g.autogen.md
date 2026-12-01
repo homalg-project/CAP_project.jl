@@ -2,8 +2,6 @@
 ```jldoctest InitialCategory.g
 julia> using CAP, CartesianCategories
 
-julia> # extracted from examples/InitialCategory.g
-
 julia> I = InitialCategory( )
 InitialCategory( )
 

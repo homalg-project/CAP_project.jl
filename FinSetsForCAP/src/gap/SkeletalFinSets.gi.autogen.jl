@@ -730,7 +730,7 @@ AddLift( SkeletalFinSets,
     
 end );
 
-## g \circ f^[-1] is again an ordinary function,
+## g \circ f^{-1} is again an ordinary function,
 ## i.e., fibers of f are mapped under g to the same element
 AddIsColiftable( SkeletalFinSets,
   function ( cat, f, g )
@@ -1224,10 +1224,10 @@ AddCartesianLeftEvaluationMorphismWithGivenSource( SkeletalFinSets,
         local i, f;
         
         ## lhs
-        f = RemIntWithDomain( f_i, exp, s ); ## ∈ [ 0, ..., exp - 1 ]
+        f = RemIntWithDomain( f_i, exp, s ); ## ∈ { 0, ..., exp - 1 }
         
         ## rhs
-        i = QuoIntWithDomain( f_i, exp, s ); ## ∈ [ 0, ..., l - 1 ]
+        i = QuoIntWithDomain( f_i, exp, s ); ## ∈ { 0, ..., l - 1 }
         
         return DigitInPositionalNotation( f, i, l, b ); ## f(i)
     end;
@@ -1416,14 +1416,14 @@ end );
     if (l == 0)
         return "∅";
     elseif (l == 1)
-        return "[ 0 ]";
+        return "{ 0 }";
     elseif (l == 2)
-        return "[ 0, 1 ]";
+        return "{ 0, 1 }";
     elseif (l == 3)
-        return "[ 0, 1, 2 ]";
+        return "{ 0, 1, 2 }";
     end;
     
-    return @Concatenation( "[ 0,..., ", StringGAP( l - 1 ), " ]" );
+    return @Concatenation( "{ 0,..., ", StringGAP( l - 1 ), " }" );
     
 end );
 

@@ -28,7 +28,7 @@ julia> pi = ProjectionOntoCoequalizer( D )
 |4| → |3|
 
 julia> Display( pi )
-[ 1,..., 4 ] ⱶ[ 1, 2, 3, 3 ]→ [ 1, 2, 3 ]
+{ 1,..., 4 } ⱶ[ 1, 2, 3, 3 ]→ { 1, 2, 3 }
 
 julia> tau = MapOfFinSets( t, [ 2, 1, 2, 2 ], FinSet1( 2 ) )
 |4| → |2|
@@ -37,7 +37,7 @@ julia> phi = UniversalMorphismFromCoequalizer( D, tau )
 |3| → |2|
 
 julia> Display( phi )
-[ 1, 2, 3 ] ⱶ[ 2, 1, 2 ]→ [ 1, 2 ]
+{ 1, 2, 3 } ⱶ[ 2, 1, 2 ]→ { 1, 2 }
 
 julia> PreCompose( pi, phi ) == tau
 true
@@ -63,7 +63,7 @@ julia> pi = ProjectionOntoCoequalizer( D )
 |4| → |3|
 
 julia> Display( pi )
-[ 1,..., 4 ] ⱶ[ 1, 2, 2, 3 ]→ [ 1, 2, 3 ]
+{ 1,..., 4 } ⱶ[ 1, 2, 2, 3 ]→ { 1, 2, 3 }
 
 julia> PreCompose( f, pi ) == PreCompose( g, pi )
 true
@@ -75,7 +75,7 @@ julia> phi = UniversalMorphismFromCoequalizer( D, tau )
 |3| → |2|
 
 julia> Display( phi )
-[ 1, 2, 3 ] ⱶ[ 1, 2, 1 ]→ [ 1, 2 ]
+{ 1, 2, 3 } ⱶ[ 1, 2, 1 ]→ { 1, 2 }
 
 julia> PreCompose( pi, phi ) == tau
 true

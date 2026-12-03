@@ -41,9 +41,9 @@ julia> PreCompose( pi, iota ) == phi
 true
 
 julia> Display( iota )
-[ 1, 2 ] ⱶ[ 2, 1 ]→ [ 1, 2, 3 ]
+{ 1, 2 } ⱶ[ 2, 1 ]→ { 1, 2, 3 }
 
 julia> Display( ImageEmbedding( phi ) )
-[ 1, 2 ] ⱶ[ 1, 2 ]→ [ 1, 2, 3 ]
+{ 1, 2 } ⱶ[ 1, 2 ]→ { 1, 2, 3 }
 
 ```

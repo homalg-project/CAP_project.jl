@@ -13,7 +13,7 @@ julia> a = FinSet1( 3 )
 julia> sa = SingletonMorphism( a );
 
 julia> Display( sa )
-[ 1, 2, 3 ] ⱶ[ 2, 3, 5 ]→ [ 1,..., 8 ]
+{ 1, 2, 3 } ⱶ[ 2, 3, 5 ]→ { 1,..., 8 }
 
 julia> sa == LowerSegmentOfRelation( a, a, CartesianDiagonal( a, 2 ) )
 true

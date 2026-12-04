@@ -2,8 +2,6 @@
 ```jldoctest Skeletal1ExactCoverWithGlobalElements.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Skeletal1ExactCoverWithGlobalElements.g
-
 julia> true
 true
 

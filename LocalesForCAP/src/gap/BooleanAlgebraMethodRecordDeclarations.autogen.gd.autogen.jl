@@ -16,7 +16,7 @@
 #! to the category for the basic operation `MorphismFromDoubleNegation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismFromDoubleNegation](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismFromDoubleNegation}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromDoubleNegation",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `MorphismFromDoubleNegationWithGivenDoubleNegation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[MorphismFromDoubleNegationWithGivenDoubleNegation](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{MorphismFromDoubleNegationWithGivenDoubleNegation}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromDoubleNegationWithGivenDoubleNegation",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `MorphismToDoubleConegation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismToDoubleConegation](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismToDoubleConegation}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismToDoubleConegation",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `MorphismToDoubleConegationWithGivenDoubleConegation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[MorphismToDoubleConegationWithGivenDoubleConegation](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{MorphismToDoubleConegationWithGivenDoubleConegation}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismToDoubleConegationWithGivenDoubleConegation",

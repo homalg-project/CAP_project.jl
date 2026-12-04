@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CoevaluationForDual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CoevaluationForDual](a)$.
+#! $F: ( a ) \mapsto \mathtt{CoevaluationForDual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoevaluationForDual",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `CoevaluationForDualWithGivenTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, r ) \mapsto \mathtt[CoevaluationForDualWithGivenTensorProduct](s, a, r)$.
+#! $F: ( s, a, r ) \mapsto \mathtt{CoevaluationForDualWithGivenTensorProduct}(s, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoevaluationForDualWithGivenTensorProduct",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `IsomorphismFromInternalHomToTensorProductWithDualObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[IsomorphismFromInternalHomToTensorProductWithDualObject](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{IsomorphismFromInternalHomToTensorProductWithDualObject}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromInternalHomToTensorProductWithDualObject",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `IsomorphismFromTensorProductWithDualObjectToInternalHom`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[IsomorphismFromTensorProductWithDualObjectToInternalHom](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{IsomorphismFromTensorProductWithDualObjectToInternalHom}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromTensorProductWithDualObjectToInternalHom",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `MorphismFromBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismFromBidual](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismFromBidual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromBidual",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `MorphismFromBidualWithGivenBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[MorphismFromBidualWithGivenBidual](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{MorphismFromBidualWithGivenBidual}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromBidualWithGivenBidual",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `MorphismFromInternalHomToTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[MorphismFromInternalHomToTensorProduct](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{MorphismFromInternalHomToTensorProduct}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromInternalHomToTensorProduct",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `MorphismFromInternalHomToTensorProductWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[MorphismFromInternalHomToTensorProductWithGivenObjects](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{MorphismFromInternalHomToTensorProductWithGivenObjects}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromInternalHomToTensorProductWithGivenObjects",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `RankMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RankMorphism](a)$.
+#! $F: ( a ) \mapsto \mathtt{RankMorphism}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRankMorphism",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `TensorProductInternalHomCompatibilityMorphismInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( list ) \mapsto \mathtt[TensorProductInternalHomCompatibilityMorphismInverse](list)$.
+#! $F: ( list ) \mapsto \mathtt{TensorProductInternalHomCompatibilityMorphismInverse}(list)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductInternalHomCompatibilityMorphismInverse",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `TensorProductInternalHomCompatibilityMorphismInverseWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( source, list, range ) \mapsto \mathtt[TensorProductInternalHomCompatibilityMorphismInverseWithGivenObjects](source, list, range)$.
+#! $F: ( source, list, range ) \mapsto \mathtt{TensorProductInternalHomCompatibilityMorphismInverseWithGivenObjects}(source, list, range)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductInternalHomCompatibilityMorphismInverseWithGivenObjects",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `TraceMap`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[TraceMap](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{TraceMap}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTraceMap",

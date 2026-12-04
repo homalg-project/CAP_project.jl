@@ -16,7 +16,7 @@
 #! to the category for the basic operation `AreIsomorphicForObjectsIfIsHomSetInhabited`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[AreIsomorphicForObjectsIfIsHomSetInhabited](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{AreIsomorphicForObjectsIfIsHomSetInhabited}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddAreIsomorphicForObjectsIfIsHomSetInhabited",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `UniqueMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( A, B ) \mapsto \mathtt[UniqueMorphism](A, B)$.
+#! $F: ( A, B ) \mapsto \mathtt{UniqueMorphism}(A, B)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniqueMorphism",

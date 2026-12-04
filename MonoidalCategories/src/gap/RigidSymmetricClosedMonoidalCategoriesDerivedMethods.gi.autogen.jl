@@ -570,11 +570,11 @@ AddDerivationToCAP( DualOnMorphismsWithGivenDuals,
     #   v
     # b^v ⊗ 1
     #   |
-    #   | id_[b^v] ⊗ coev_a
+    #   | id_{b^v} ⊗ coev_a
     #   v
     # b^v ⊗ (a ⊗ a^v)
     #   |
-    #   | id_[b^v] ⊗ (α ⊗ id_[a^v])
+    #   | id_{b^v} ⊗ (α ⊗ id_{a^v})
     #   v
     # b^v ⊗ (b ⊗ a^v)
     #   |
@@ -582,7 +582,7 @@ AddDerivationToCAP( DualOnMorphismsWithGivenDuals,
     #   v
     # (b^v ⊗ b) ⊗ a^v
     #   |
-    #   | ev_b ⊗ id_[a^v]
+    #   | ev_b ⊗ id_{a^v}
     #   v
     # 1 ⊗ a^v
     #   |

@@ -67,7 +67,7 @@
     
     Add( L, [ "tensor product", key_val_rec.tensorSproduct ] );
     Add( L, [ "tensor hom", key_val_rec.tensor_hom ] );
-    Add( L, [ "\\underline[Hom]_\\ell", key_val_rec.Hom ] );
+    Add( L, [ "\\underline{Hom}_\\ell", key_val_rec.Hom ] );
     
     if (@IsBound( key_val_rec.replace ))
         Append( L, key_val_rec.replace );

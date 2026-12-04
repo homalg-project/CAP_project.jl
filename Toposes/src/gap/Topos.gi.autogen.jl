@@ -29,9 +29,9 @@ CATEGORIES_LOGIC_FILES.Predicates.IsElementaryTopos =
     PB = PowerObject( C, B );
     
     ## the preimage of singletons:
-    ## [⋅]_B Pf: B → PA, b ↦ f⁻¹(b) ∈ PA
+    ## {⋅}_B Pf: B → PA, b ↦ f⁻¹(b) ∈ PA
     f_ = PreCompose( C,
-                  ## [⋅]_B: B ↪ PB
+                  ## {⋅}_B: B ↪ PB
                   SingletonMorphism( C, B ),
                   ## Pf: PB → PA
                   PowerObjectFunctorialWithGivenPowerObjects( C, PB, f, PA ) );
@@ -43,7 +43,7 @@ CATEGORIES_LOGIC_FILES.Predicates.IsElementaryTopos =
     
     ## n: PA × B → PA, (T, b) ↦ T ∩ f⁻¹(b)
     return PreCompose( C,
-                   ## 1_PA × ([⋅]_B Pf): PA × B → PA × PA, (T, b) ↦ (T, f⁻¹(b))
+                   ## 1_PA × ({⋅}_B Pf): PA × B → PA × PA, (T, b) ↦ (T, f⁻¹(b))
                    DirectProductFunctorialWithGivenDirectProducts( C,
                            ## PA × B
                            PAxB,
@@ -51,7 +51,7 @@ CATEGORIES_LOGIC_FILES.Predicates.IsElementaryTopos =
                            PA_B,
                            [ ## 1_PA
                              IdentityMorphism( C, PA ),
-                             ## [⋅]_B Pf: B → PA
+                             ## {⋅}_B Pf: B → PA
                              f_ ],
                            ## [ PA, PA ]
                            PA_PA,
@@ -105,7 +105,7 @@ end );
                     PAxB );
     
     ## the powers objects of fibers of f: A → B:
-    ## e: P_fA == [ (T, b) |  T ⊆ f⁻¹(b) ] ↪ PA × B, (T, b) ↦ (T, b)
+    ## e: P_fA == { (T, b) |  T ⊆ f⁻¹(b) } ↪ PA × B, (T, b) ↦ (T, b)
     e = EmbeddingOfEqualizer( C,
                  PAxB,
                  [ n, pi_1 ] );

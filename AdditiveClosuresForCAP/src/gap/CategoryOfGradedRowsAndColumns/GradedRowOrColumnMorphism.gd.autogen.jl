@@ -46,14 +46,14 @@
 #! over a homalg graded ring $R$, a homalg matrix $M$ over $R$ and another graded row or column $T$
 #! over $R$. The output is the morphism $S \rightarrow T$ in the category
 #! of graded rows and columns over $R$, whose underlying matrix is given by $M$.
-#! @Returns a morphism in $\mathrm[Hom](S,T)$
+#! @Returns a morphism in $\mathrm{Hom}(S,T)$
 #! @Arguments S, M, T
 @DeclareOperation( "GradedRowOrColumnMorphism",
                [ IsGradedRowOrColumn, IsHomalgMatrix, IsGradedRowOrColumn ] );
 
 #! @Description
 #! As 'GradedRowOrColumnMorphism', but carries a fourth input parameter. If this boolean is set to false, then no checks on the input a performed. That option is therefore better suited for high performance applications.
-#! @Returns a morphism in $\mathrm[Hom](S,T)$
+#! @Returns a morphism in $\mathrm{Hom}(S,T)$
 #! @Arguments S, M, T
 @DeclareOperation( "GradedRowOrColumnMorphism",
                [ IsGradedRowOrColumn, IsHomalgMatrix, IsGradedRowOrColumn, IsBool ] );

@@ -16,7 +16,7 @@
 #! to the category for the basic operation `AssociatorLeftToRight`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[AssociatorLeftToRight](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{AssociatorLeftToRight}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddAssociatorLeftToRight",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `AssociatorLeftToRightWithGivenTensorProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[AssociatorLeftToRightWithGivenTensorProducts](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{AssociatorLeftToRightWithGivenTensorProducts}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddAssociatorLeftToRightWithGivenTensorProducts",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `AssociatorRightToLeft`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[AssociatorRightToLeft](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{AssociatorRightToLeft}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddAssociatorRightToLeft",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `AssociatorRightToLeftWithGivenTensorProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[AssociatorRightToLeftWithGivenTensorProducts](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{AssociatorRightToLeftWithGivenTensorProducts}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddAssociatorRightToLeftWithGivenTensorProducts",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `LeftUnitor`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[LeftUnitor](a)$.
+#! $F: ( a ) \mapsto \mathtt{LeftUnitor}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftUnitor",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `LeftUnitorInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[LeftUnitorInverse](a)$.
+#! $F: ( a ) \mapsto \mathtt{LeftUnitorInverse}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftUnitorInverse",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `LeftUnitorInverseWithGivenTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[LeftUnitorInverseWithGivenTensorProduct](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{LeftUnitorInverseWithGivenTensorProduct}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftUnitorInverseWithGivenTensorProduct",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `LeftUnitorWithGivenTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[LeftUnitorWithGivenTensorProduct](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{LeftUnitorWithGivenTensorProduct}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftUnitorWithGivenTensorProduct",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `RightUnitor`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RightUnitor](a)$.
+#! $F: ( a ) \mapsto \mathtt{RightUnitor}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightUnitor",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `RightUnitorInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RightUnitorInverse](a)$.
+#! $F: ( a ) \mapsto \mathtt{RightUnitorInverse}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightUnitorInverse",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `RightUnitorInverseWithGivenTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[RightUnitorInverseWithGivenTensorProduct](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{RightUnitorInverseWithGivenTensorProduct}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightUnitorInverseWithGivenTensorProduct",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `RightUnitorWithGivenTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[RightUnitorWithGivenTensorProduct](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{RightUnitorWithGivenTensorProduct}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightUnitorWithGivenTensorProduct",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `TensorProductOnMorphismAndObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, b ) \mapsto \mathtt[TensorProductOnMorphismAndObject](alpha, b)$.
+#! $F: ( alpha, b ) \mapsto \mathtt{TensorProductOnMorphismAndObject}(alpha, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductOnMorphismAndObject",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `TensorProductOnMorphismAndObjectWithGivenTensorProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, b, r ) \mapsto \mathtt[TensorProductOnMorphismAndObjectWithGivenTensorProducts](s, alpha, b, r)$.
+#! $F: ( s, alpha, b, r ) \mapsto \mathtt{TensorProductOnMorphismAndObjectWithGivenTensorProducts}(s, alpha, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductOnMorphismAndObjectWithGivenTensorProducts",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `TensorProductOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, beta ) \mapsto \mathtt[TensorProductOnMorphisms](alpha, beta)$.
+#! $F: ( alpha, beta ) \mapsto \mathtt{TensorProductOnMorphisms}(alpha, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductOnMorphisms",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `TensorProductOnMorphismsWithGivenTensorProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, beta, r ) \mapsto \mathtt[TensorProductOnMorphismsWithGivenTensorProducts](s, alpha, beta, r)$.
+#! $F: ( s, alpha, beta, r ) \mapsto \mathtt{TensorProductOnMorphismsWithGivenTensorProducts}(s, alpha, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductOnMorphismsWithGivenTensorProducts",
@@ -320,7 +320,7 @@
 #! to the category for the basic operation `TensorProductOnObjectAndMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, beta ) \mapsto \mathtt[TensorProductOnObjectAndMorphism](a, beta)$.
+#! $F: ( a, beta ) \mapsto \mathtt{TensorProductOnObjectAndMorphism}(a, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductOnObjectAndMorphism",
@@ -339,7 +339,7 @@
 #! to the category for the basic operation `TensorProductOnObjectAndMorphismWithGivenTensorProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, beta, r ) \mapsto \mathtt[TensorProductOnObjectAndMorphismWithGivenTensorProducts](s, a, beta, r)$.
+#! $F: ( s, a, beta, r ) \mapsto \mathtt{TensorProductOnObjectAndMorphismWithGivenTensorProducts}(s, a, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductOnObjectAndMorphismWithGivenTensorProducts",

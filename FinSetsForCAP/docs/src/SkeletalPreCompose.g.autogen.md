@@ -2,8 +2,6 @@
 ```jldoctest SkeletalPreCompose.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalPreCompose.g
-
 julia> true
 true
 

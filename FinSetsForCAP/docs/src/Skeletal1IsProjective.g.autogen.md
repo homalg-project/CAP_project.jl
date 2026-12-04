@@ -2,8 +2,6 @@
 ```jldoctest Skeletal1IsProjective.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Skeletal1IsProjective.g
-
 julia> true
 true
 

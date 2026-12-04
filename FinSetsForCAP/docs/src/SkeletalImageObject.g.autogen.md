@@ -2,8 +2,6 @@
 ```jldoctest SkeletalImageObject.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalImageObject.g
-
 julia> true
 true
 

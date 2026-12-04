@@ -2,8 +2,6 @@
 ```jldoctest SkeletalCoastrictionToImage.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalCoastrictionToImage.g
-
 julia> true
 true
 

@@ -2,8 +2,6 @@
 ```jldoctest Skeletal1MapOfFinSets.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/doc/Skeletal1MapOfFinSets.g
-
 julia> true
 true
 

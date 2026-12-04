@@ -16,8 +16,8 @@
 #! * a morphism $\beta: c \rightarrow d$
 #! * a morphism $\gamma: a \otimes b \rightarrow 1$
 #! * a morphism $\delta: c \otimes d \rightarrow 1$
-#! * a morphism $\epsilon: 1 \rightarrow \mathrm[Hom](a,b)$
-#! * a morphism $\zeta: 1 \rightarrow \mathrm[Hom](c,d)$
+#! * a morphism $\epsilon: 1 \rightarrow \mathrm{Hom}(a,b)$
+#! * a morphism $\zeta: 1 \rightarrow \mathrm{Hom}(c,d)$
 #! This function checks for every operation
 #! declared in LeftClosedMonoidalCategories.gd
 #! if it is computable in the CAP category $cat$.

@@ -128,7 +128,7 @@ end );
 #! The output is the embedding of the annihilator $I$ of $A$
 #! into the free module $F$ of rank $1$.
 #! In particular, the annihilator itself is seen as a left or right presentation.
-#! @Returns a morphism in $\mathrm[Hom](I, F)$
+#! @Returns a morphism in $\mathrm{Hom}(I, F)$
 #! @Arguments A
 @DeclareAttribute( "Annihilator",
                   IsLeftOrRightPresentation );

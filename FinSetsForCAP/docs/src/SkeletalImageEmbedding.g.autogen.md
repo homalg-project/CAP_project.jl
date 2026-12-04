@@ -2,8 +2,6 @@
 ```jldoctest SkeletalImageEmbedding.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalImageEmbedding.g
-
 julia> true
 true
 

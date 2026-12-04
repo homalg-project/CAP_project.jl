@@ -2,8 +2,6 @@
 ```jldoctest SkeletalHeytingAlgebraOfSubobjects.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalHeytingAlgebraOfSubobjects.g
-
 julia> true
 true
 

@@ -6,8 +6,8 @@
 
 #! @Chapter Generalized Morphism Category
 
-#! Let $\mathbf[A]$ be an abelian category.
-#! We denote its generalized morphism category by $\mathbf[G(A)]$.
+#! Let $\mathbf{A}$ be an abelian category.
+#! We denote its generalized morphism category by $\mathbf{G(A)}$.
 
 ####################################
 ##
@@ -45,79 +45,79 @@
 #! @Description
 #! The argument is an object $a$ in the generalized morphism category.
 #! The output is its underlying honest object
-#! @Returns an object in $\mathbf[A]$
+#! @Returns an object in $\mathbf{A}$
 #! @Arguments a
 @DeclareAttribute( "UnderlyingHonestObject",
                   IsGeneralizedMorphismCategoryObject );
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its domain $d \hookrightarrow a \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( d, a )$
+#! The output is its domain $d \hookrightarrow a \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( d, a )$
 #! @Arguments alpha
 @DeclareAttribute( "DomainEmbedding",
                   IsGeneralizedMorphism );
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its generalized image $i \hookrightarrow b \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( i, b )$
+#! The output is its generalized image $i \hookrightarrow b \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( i, b )$
 #! @Arguments alpha
 @DeclareAttribute( "GeneralizedImageEmbedding",
                   IsGeneralizedMorphism );
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its defect $d \hookrightarrow b \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( d, b )$
+#! The output is its defect $d \hookrightarrow b \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( d, b )$
 #! @Arguments alpha
 @DeclareAttribute( "DefectEmbedding",
                   IsGeneralizedMorphism );
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its generalized kernel $k \hookrightarrow a \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( k, a )$
+#! The output is its generalized kernel $k \hookrightarrow a \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( k, a )$
 #! @Arguments alpha
 @DeclareAttribute( "GeneralizedKernelEmbedding",
                   IsGeneralizedMorphism );
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its codomain $b \twoheadrightarrow c \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( b, c )$
+#! The output is its codomain $b \twoheadrightarrow c \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( b, c )$
 #! @Arguments alpha
 @DeclareAttribute( "CodomainProjection",
                   IsGeneralizedMorphism );
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its generalized cokernel $b \twoheadrightarrow c \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( b, c )$
+#! The output is its generalized cokernel $b \twoheadrightarrow c \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( b, c )$
 #! @Arguments alpha
 @DeclareAttribute( "GeneralizedCokernelProjection",
                   IsGeneralizedMorphism );
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its codefect $a \twoheadrightarrow c \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( a, c )$
+#! The output is its codefect $a \twoheadrightarrow c \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( a, c )$
 #! @Arguments alpha
 @DeclareAttribute( "CodefectProjection",
                   IsGeneralizedMorphism );
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its generalized coimage $a \twoheadrightarrow c \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( a, c )$
+#! The output is its generalized coimage $a \twoheadrightarrow c \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( a, c )$
 #! @Arguments alpha
 @DeclareAttribute( "GeneralizedCoimageProjection",
                   IsGeneralizedMorphism );
                   
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is its associated morphism $d \rightarrow c \in \mathbf[A]$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( d, c )$
+#! The output is its associated morphism $d \rightarrow c \in \mathbf{A}$.
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( d, c )$
 #! @Arguments alpha
 @DeclareAttribute( "AssociatedMorphism",
                   IsGeneralizedMorphism );
@@ -127,7 +127,7 @@
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
 #! The output is a triple $( d \hookrightarrow a, d \rightarrow c, b \twoheadrightarrow c )$
 #! consisting of its domain, associated morphism, and codomain.
-#! @Returns a triple of morphisms in $\mathbf[A]$
+#! @Returns a triple of morphisms in $\mathbf{A}$
 #! @Arguments alpha
 @DeclareAttribute( "DomainAssociatedMorphismCodomainTriple",
                   IsGeneralizedMorphism );
@@ -137,9 +137,9 @@
 
 #! @Description
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$.
-#! The output is the honest representative in $\mathbf[A]$ of $\alpha$,
+#! The output is the honest representative in $\mathbf{A}$ of $\alpha$,
 #! if it exists, otherwise an error is thrown.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]]( a, b )$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}( a, b )$
 #! @Arguments alpha
 @DeclareAttribute( "HonestRepresentative",
                   IsGeneralizedMorphism );
@@ -148,34 +148,34 @@
 ## When calling this method on a generalized morphism, the effect
 ## differs from the effect of PseudoInverse.
 #! @Description
-#! The argument is a morphism $\alpha: a \rightarrow b \in \mathbf[A]$.
+#! The argument is a morphism $\alpha: a \rightarrow b \in \mathbf{A}$.
 #! The output is its generalized inverse $b \rightarrow a$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](b,a)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(b,a)$
 #! @Arguments alpha
 @DeclareOperation( "GeneralizedInverse",
                   [ IsCapCategoryMorphism ] );
 
 #! @Description
-#! The argument is a subobject $\alpha: a \hookrightarrow b \in \mathbf[A]$.
-#! The output is the idempotent $b \rightarrow b \in \mathbf[G(A)]$
+#! The argument is a subobject $\alpha: a \hookrightarrow b \in \mathbf{A}$.
+#! The output is the idempotent $b \rightarrow b \in \mathbf{G(A)}$
 #! defined by $\alpha$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](b,b)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(b,b)$
 #! @Arguments alpha
 @DeclareOperation( "IdempotentDefinedBySubobject",
                   [ IsCapCategoryMorphism ] );
 
 #! @Description
-#! The argument is a factorobject $\alpha: b \twoheadrightarrow a \in \mathbf[A]$.
-#! The output is the idempotent $b \rightarrow b \in \mathbf[G(A)]$
+#! The argument is a factorobject $\alpha: b \twoheadrightarrow a \in \mathbf{A}$.
+#! The output is the idempotent $b \rightarrow b \in \mathbf{G(A)}$
 #! defined by $\alpha$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](b,b)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(b,b)$
 #! @Arguments alpha
 @DeclareOperation( "IdempotentDefinedByFactorobject",
                   [ IsCapCategoryMorphism ] );
 
 #! @Description
-#! The argument is a generalized morphism category $C == \mathbf[G(A)]$.
-#! The output is $\mathbf[A]$.
+#! The argument is a generalized morphism category $C == \mathbf{G(A)}$.
+#! The output is $\mathbf{A}$.
 #! @Returns a category
 #! @Arguments C
 @DeclareAttribute( "UnderlyingHonestCategory",
@@ -191,7 +191,7 @@
 #! The arguments are a a factorobject $\beta: b \twoheadrightarrow c$,
 #! and a subobject $\alpha: a \hookrightarrow b$.
 #! The output is the generalized morphism from the factorobject to the subobject.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](c,a)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(c,a)$
 #! @Arguments beta, alpha
 @DeclareOperation( "GeneralizedMorphismFromFactorToSubobject",
                   [ IsCapCategoryMorphism, IsCapCategoryMorphism ] );
@@ -214,9 +214,9 @@
 #! (with same data structures).
 #! The output is their concatenation product, i.e.,
 #! a generalized morphism $\alpha$ with
-#! $\mathrm[UnderlyingHonestObject]( \mathrm[Source]( \alpha ) ) == \bigoplus_[i=1]^n \mathrm[UnderlyingHonestObject]( \mathrm[Source]( \alpha_i ) )$,
+#! $\mathrm{UnderlyingHonestObject}( \mathrm{Source}( \alpha ) ) == \bigoplus_{i=1}^n \mathrm{UnderlyingHonestObject}( \mathrm{Source}( \alpha_i ) )$,
 #! and
-#! $\mathrm[UnderlyingHonestObject]( \mathrm[Range]( \alpha ) ) == \bigoplus_[i=1]^n \mathrm[UnderlyingHonestObject]( \mathrm[Range]( \alpha_i ) )$,
+#! $\mathrm{UnderlyingHonestObject}( \mathrm{Range}( \alpha ) ) == \bigoplus_{i=1}^n \mathrm{UnderlyingHonestObject}( \mathrm{Range}( \alpha_i ) )$,
 #! and with morphisms in the representation of $\alpha$ given
 #! as the direct sums of the corresponding morphisms of the $\alpha_i$.
 #! @Returns a generalized moprhism

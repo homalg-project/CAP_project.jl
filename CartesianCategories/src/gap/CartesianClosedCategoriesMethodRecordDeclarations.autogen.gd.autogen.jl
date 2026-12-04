@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CartesianDualOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[CartesianDualOnMorphisms](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{CartesianDualOnMorphisms}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianDualOnMorphisms",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `CartesianDualOnMorphismsWithGivenCartesianDuals`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, r ) \mapsto \mathtt[CartesianDualOnMorphismsWithGivenCartesianDuals](s, alpha, r)$.
+#! $F: ( s, alpha, r ) \mapsto \mathtt{CartesianDualOnMorphismsWithGivenCartesianDuals}(s, alpha, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianDualOnMorphismsWithGivenCartesianDuals",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `CartesianDualOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CartesianDualOnObjects](a)$.
+#! $F: ( a ) \mapsto \mathtt{CartesianDualOnObjects}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianDualOnObjects",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `CartesianEvaluationForCartesianDual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CartesianEvaluationForCartesianDual](a)$.
+#! $F: ( a ) \mapsto \mathtt{CartesianEvaluationForCartesianDual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianEvaluationForCartesianDual",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `CartesianEvaluationForCartesianDualWithGivenDirectProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, r ) \mapsto \mathtt[CartesianEvaluationForCartesianDualWithGivenDirectProduct](s, a, r)$.
+#! $F: ( s, a, r ) \mapsto \mathtt{CartesianEvaluationForCartesianDualWithGivenDirectProduct}(s, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianEvaluationForCartesianDualWithGivenDirectProduct",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `CartesianLambdaElimination`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, alpha ) \mapsto \mathtt[CartesianLambdaElimination](a, b, alpha)$.
+#! $F: ( a, b, alpha ) \mapsto \mathtt{CartesianLambdaElimination}(a, b, alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLambdaElimination",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `CartesianLambdaIntroduction`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[CartesianLambdaIntroduction](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{CartesianLambdaIntroduction}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLambdaIntroduction",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `CartesianLeftCoevaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CartesianLeftCoevaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CartesianLeftCoevaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLeftCoevaluationMorphism",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `CartesianLeftCoevaluationMorphismWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, r ) \mapsto \mathtt[CartesianLeftCoevaluationMorphismWithGivenRange](a, b, r)$.
+#! $F: ( a, b, r ) \mapsto \mathtt{CartesianLeftCoevaluationMorphismWithGivenRange}(a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLeftCoevaluationMorphismWithGivenRange",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `CartesianLeftEvaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CartesianLeftEvaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CartesianLeftEvaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLeftEvaluationMorphism",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `CartesianLeftEvaluationMorphismWithGivenSource`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, s ) \mapsto \mathtt[CartesianLeftEvaluationMorphismWithGivenSource](a, b, s)$.
+#! $F: ( a, b, s ) \mapsto \mathtt{CartesianLeftEvaluationMorphismWithGivenSource}(a, b, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLeftEvaluationMorphismWithGivenSource",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `CartesianPostComposeMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[CartesianPostComposeMorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{CartesianPostComposeMorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianPostComposeMorphism",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `CartesianPostComposeMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[CartesianPostComposeMorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{CartesianPostComposeMorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianPostComposeMorphismWithGivenObjects",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `CartesianPreComposeMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[CartesianPreComposeMorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{CartesianPreComposeMorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianPreComposeMorphism",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `CartesianPreComposeMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[CartesianPreComposeMorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{CartesianPreComposeMorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianPreComposeMorphismWithGivenObjects",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `CartesianRightCoevaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CartesianRightCoevaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CartesianRightCoevaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianRightCoevaluationMorphism",
@@ -320,7 +320,7 @@
 #! to the category for the basic operation `CartesianRightCoevaluationMorphismWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, r ) \mapsto \mathtt[CartesianRightCoevaluationMorphismWithGivenRange](a, b, r)$.
+#! $F: ( a, b, r ) \mapsto \mathtt{CartesianRightCoevaluationMorphismWithGivenRange}(a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianRightCoevaluationMorphismWithGivenRange",
@@ -339,7 +339,7 @@
 #! to the category for the basic operation `CartesianRightEvaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CartesianRightEvaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CartesianRightEvaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianRightEvaluationMorphism",
@@ -358,7 +358,7 @@
 #! to the category for the basic operation `CartesianRightEvaluationMorphismWithGivenSource`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, s ) \mapsto \mathtt[CartesianRightEvaluationMorphismWithGivenSource](a, b, s)$.
+#! $F: ( a, b, s ) \mapsto \mathtt{CartesianRightEvaluationMorphismWithGivenSource}(a, b, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianRightEvaluationMorphismWithGivenSource",
@@ -377,7 +377,7 @@
 #! to the category for the basic operation `DirectProductCartesianDualityCompatibilityMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[DirectProductCartesianDualityCompatibilityMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{DirectProductCartesianDualityCompatibilityMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductCartesianDualityCompatibilityMorphism",
@@ -396,7 +396,7 @@
 #! to the category for the basic operation `DirectProductCartesianDualityCompatibilityMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[DirectProductCartesianDualityCompatibilityMorphismWithGivenObjects](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{DirectProductCartesianDualityCompatibilityMorphismWithGivenObjects}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductCartesianDualityCompatibilityMorphismWithGivenObjects",
@@ -415,7 +415,7 @@
 #! to the category for the basic operation `DirectProductExponentialCompatibilityMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( list ) \mapsto \mathtt[DirectProductExponentialCompatibilityMorphism](list)$.
+#! $F: ( list ) \mapsto \mathtt{DirectProductExponentialCompatibilityMorphism}(list)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductExponentialCompatibilityMorphism",
@@ -434,7 +434,7 @@
 #! to the category for the basic operation `DirectProductExponentialCompatibilityMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( source, list, range ) \mapsto \mathtt[DirectProductExponentialCompatibilityMorphismWithGivenObjects](source, list, range)$.
+#! $F: ( source, list, range ) \mapsto \mathtt{DirectProductExponentialCompatibilityMorphismWithGivenObjects}(source, list, range)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductExponentialCompatibilityMorphismWithGivenObjects",
@@ -453,7 +453,7 @@
 #! to the category for the basic operation `DirectProductToExponentialLeftAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f ) \mapsto \mathtt[DirectProductToExponentialLeftAdjunctMorphism](a, b, f)$.
+#! $F: ( a, b, f ) \mapsto \mathtt{DirectProductToExponentialLeftAdjunctMorphism}(a, b, f)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductToExponentialLeftAdjunctMorphism",
@@ -472,7 +472,7 @@
 #! to the category for the basic operation `DirectProductToExponentialLeftAdjunctMorphismWithGivenExponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f, i ) \mapsto \mathtt[DirectProductToExponentialLeftAdjunctMorphismWithGivenExponential](a, b, f, i)$.
+#! $F: ( a, b, f, i ) \mapsto \mathtt{DirectProductToExponentialLeftAdjunctMorphismWithGivenExponential}(a, b, f, i)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductToExponentialLeftAdjunctMorphismWithGivenExponential",
@@ -491,7 +491,7 @@
 #! to the category for the basic operation `DirectProductToExponentialLeftAdjunctionIsomorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[DirectProductToExponentialLeftAdjunctionIsomorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{DirectProductToExponentialLeftAdjunctionIsomorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductToExponentialLeftAdjunctionIsomorphism",
@@ -510,7 +510,7 @@
 #! to the category for the basic operation `DirectProductToExponentialLeftAdjunctionIsomorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[DirectProductToExponentialLeftAdjunctionIsomorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{DirectProductToExponentialLeftAdjunctionIsomorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductToExponentialLeftAdjunctionIsomorphismWithGivenObjects",
@@ -529,7 +529,7 @@
 #! to the category for the basic operation `DirectProductToExponentialRightAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f ) \mapsto \mathtt[DirectProductToExponentialRightAdjunctMorphism](a, b, f)$.
+#! $F: ( a, b, f ) \mapsto \mathtt{DirectProductToExponentialRightAdjunctMorphism}(a, b, f)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductToExponentialRightAdjunctMorphism",
@@ -548,7 +548,7 @@
 #! to the category for the basic operation `DirectProductToExponentialRightAdjunctMorphismWithGivenExponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f, i ) \mapsto \mathtt[DirectProductToExponentialRightAdjunctMorphismWithGivenExponential](a, b, f, i)$.
+#! $F: ( a, b, f, i ) \mapsto \mathtt{DirectProductToExponentialRightAdjunctMorphismWithGivenExponential}(a, b, f, i)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductToExponentialRightAdjunctMorphismWithGivenExponential",
@@ -567,7 +567,7 @@
 #! to the category for the basic operation `DirectProductToExponentialRightAdjunctionIsomorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[DirectProductToExponentialRightAdjunctionIsomorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{DirectProductToExponentialRightAdjunctionIsomorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductToExponentialRightAdjunctionIsomorphism",
@@ -586,7 +586,7 @@
 #! to the category for the basic operation `DirectProductToExponentialRightAdjunctionIsomorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[DirectProductToExponentialRightAdjunctionIsomorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{DirectProductToExponentialRightAdjunctionIsomorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductToExponentialRightAdjunctionIsomorphismWithGivenObjects",
@@ -605,7 +605,7 @@
 #! to the category for the basic operation `ExponentialOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, beta ) \mapsto \mathtt[ExponentialOnMorphisms](alpha, beta)$.
+#! $F: ( alpha, beta ) \mapsto \mathtt{ExponentialOnMorphisms}(alpha, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialOnMorphisms",
@@ -624,7 +624,7 @@
 #! to the category for the basic operation `ExponentialOnMorphismsWithGivenExponentials`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, beta, r ) \mapsto \mathtt[ExponentialOnMorphismsWithGivenExponentials](s, alpha, beta, r)$.
+#! $F: ( s, alpha, beta, r ) \mapsto \mathtt{ExponentialOnMorphismsWithGivenExponentials}(s, alpha, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialOnMorphismsWithGivenExponentials",
@@ -643,7 +643,7 @@
 #! to the category for the basic operation `ExponentialOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[ExponentialOnObjects](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{ExponentialOnObjects}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialOnObjects",
@@ -662,7 +662,7 @@
 #! to the category for the basic operation `ExponentialToDirectProductLeftAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c, g ) \mapsto \mathtt[ExponentialToDirectProductLeftAdjunctMorphism](b, c, g)$.
+#! $F: ( b, c, g ) \mapsto \mathtt{ExponentialToDirectProductLeftAdjunctMorphism}(b, c, g)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialToDirectProductLeftAdjunctMorphism",
@@ -681,7 +681,7 @@
 #! to the category for the basic operation `ExponentialToDirectProductLeftAdjunctMorphismWithGivenDirectProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c, g, s ) \mapsto \mathtt[ExponentialToDirectProductLeftAdjunctMorphismWithGivenDirectProduct](b, c, g, s)$.
+#! $F: ( b, c, g, s ) \mapsto \mathtt{ExponentialToDirectProductLeftAdjunctMorphismWithGivenDirectProduct}(b, c, g, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialToDirectProductLeftAdjunctMorphismWithGivenDirectProduct",
@@ -700,7 +700,7 @@
 #! to the category for the basic operation `ExponentialToDirectProductLeftAdjunctionIsomorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[ExponentialToDirectProductLeftAdjunctionIsomorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{ExponentialToDirectProductLeftAdjunctionIsomorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialToDirectProductLeftAdjunctionIsomorphism",
@@ -719,7 +719,7 @@
 #! to the category for the basic operation `ExponentialToDirectProductLeftAdjunctionIsomorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[ExponentialToDirectProductLeftAdjunctionIsomorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{ExponentialToDirectProductLeftAdjunctionIsomorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialToDirectProductLeftAdjunctionIsomorphismWithGivenObjects",
@@ -738,7 +738,7 @@
 #! to the category for the basic operation `ExponentialToDirectProductRightAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, c, g ) \mapsto \mathtt[ExponentialToDirectProductRightAdjunctMorphism](a, c, g)$.
+#! $F: ( a, c, g ) \mapsto \mathtt{ExponentialToDirectProductRightAdjunctMorphism}(a, c, g)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialToDirectProductRightAdjunctMorphism",
@@ -757,7 +757,7 @@
 #! to the category for the basic operation `ExponentialToDirectProductRightAdjunctMorphismWithGivenDirectProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, c, g, s ) \mapsto \mathtt[ExponentialToDirectProductRightAdjunctMorphismWithGivenDirectProduct](a, c, g, s)$.
+#! $F: ( a, c, g, s ) \mapsto \mathtt{ExponentialToDirectProductRightAdjunctMorphismWithGivenDirectProduct}(a, c, g, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialToDirectProductRightAdjunctMorphismWithGivenDirectProduct",
@@ -776,7 +776,7 @@
 #! to the category for the basic operation `ExponentialToDirectProductRightAdjunctionIsomorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[ExponentialToDirectProductRightAdjunctionIsomorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{ExponentialToDirectProductRightAdjunctionIsomorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialToDirectProductRightAdjunctionIsomorphism",
@@ -795,7 +795,7 @@
 #! to the category for the basic operation `ExponentialToDirectProductRightAdjunctionIsomorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[ExponentialToDirectProductRightAdjunctionIsomorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{ExponentialToDirectProductRightAdjunctionIsomorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExponentialToDirectProductRightAdjunctionIsomorphismWithGivenObjects",
@@ -814,7 +814,7 @@
 #! to the category for the basic operation `IsomorphismFromCartesianDualObjectToExponentialIntoTerminalObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromCartesianDualObjectToExponentialIntoTerminalObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromCartesianDualObjectToExponentialIntoTerminalObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromCartesianDualObjectToExponentialIntoTerminalObject",
@@ -833,7 +833,7 @@
 #! to the category for the basic operation `IsomorphismFromExponentialIntoTerminalObjectToCartesianDualObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromExponentialIntoTerminalObjectToCartesianDualObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromExponentialIntoTerminalObjectToCartesianDualObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromExponentialIntoTerminalObjectToCartesianDualObject",
@@ -852,7 +852,7 @@
 #! to the category for the basic operation `IsomorphismFromExponentialToObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromExponentialToObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromExponentialToObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromExponentialToObject",
@@ -871,7 +871,7 @@
 #! to the category for the basic operation `IsomorphismFromExponentialToObjectWithGivenExponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[IsomorphismFromExponentialToObjectWithGivenExponential](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{IsomorphismFromExponentialToObjectWithGivenExponential}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromExponentialToObjectWithGivenExponential",
@@ -890,7 +890,7 @@
 #! to the category for the basic operation `IsomorphismFromObjectToExponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromObjectToExponential](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromObjectToExponential}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromObjectToExponential",
@@ -909,7 +909,7 @@
 #! to the category for the basic operation `IsomorphismFromObjectToExponentialWithGivenExponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[IsomorphismFromObjectToExponentialWithGivenExponential](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{IsomorphismFromObjectToExponentialWithGivenExponential}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromObjectToExponentialWithGivenExponential",
@@ -928,7 +928,7 @@
 #! to the category for the basic operation `MorphismFromDirectProductToExponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[MorphismFromDirectProductToExponential](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{MorphismFromDirectProductToExponential}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromDirectProductToExponential",
@@ -947,7 +947,7 @@
 #! to the category for the basic operation `MorphismFromDirectProductToExponentialWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[MorphismFromDirectProductToExponentialWithGivenObjects](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{MorphismFromDirectProductToExponentialWithGivenObjects}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromDirectProductToExponentialWithGivenObjects",
@@ -966,7 +966,7 @@
 #! to the category for the basic operation `MorphismToCartesianBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismToCartesianBidual](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismToCartesianBidual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismToCartesianBidual",
@@ -985,7 +985,7 @@
 #! to the category for the basic operation `MorphismToCartesianBidualWithGivenCartesianBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[MorphismToCartesianBidualWithGivenCartesianBidual](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{MorphismToCartesianBidualWithGivenCartesianBidual}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismToCartesianBidualWithGivenCartesianBidual",
@@ -1004,7 +1004,7 @@
 #! to the category for the basic operation `UniversalPropertyOfCartesianDual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( t, a, alpha ) \mapsto \mathtt[UniversalPropertyOfCartesianDual](t, a, alpha)$.
+#! $F: ( t, a, alpha ) \mapsto \mathtt{UniversalPropertyOfCartesianDual}(t, a, alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalPropertyOfCartesianDual",

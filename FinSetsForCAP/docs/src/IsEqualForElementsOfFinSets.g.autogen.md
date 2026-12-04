@@ -2,8 +2,6 @@
 ```jldoctest IsEqualForElementsOfFinSets.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/doc/IsEqualForElementsOfFinSets.g
-
 julia> true
 true
 

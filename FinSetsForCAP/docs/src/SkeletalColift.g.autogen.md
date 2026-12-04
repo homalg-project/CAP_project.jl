@@ -2,8 +2,6 @@
 ```jldoctest SkeletalColift.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalColift.g
-
 julia> true
 true
 

@@ -2,8 +2,6 @@
 ```jldoctest SkeletalRandomMethods.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalRandomMethods.g
-
 julia> true
 true
 

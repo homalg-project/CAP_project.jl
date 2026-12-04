@@ -8,7 +8,7 @@ authors = [
 ]
 
 # Transpiled from GAP's Toposes v2026.12-01
-version = "0.1.28"
+version = "0.1.29"
 
 # Current dependencies of GAP's Toposes v2026.12-01
 # NeededOtherPackages:
@@ -31,7 +31,7 @@ CartesianCategories = "c5961c08-7b59-43f4-a15e-02b3e7c87ab8"
 julia = "1.11"
 CAP = "0.8"
 CartesianCategories = "0.2, 0.3, 0.4"
-FinSetsForCAP = "~0.3.12"
+FinSetsForCAP = "0.4"
 
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"

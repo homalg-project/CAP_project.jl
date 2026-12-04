@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CartesianBraiding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CartesianBraiding](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CartesianBraiding}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianBraiding",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `CartesianBraidingInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CartesianBraidingInverse](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CartesianBraidingInverse}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianBraidingInverse",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `CartesianBraidingInverseWithGivenDirectProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[CartesianBraidingInverseWithGivenDirectProducts](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{CartesianBraidingInverseWithGivenDirectProducts}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianBraidingInverseWithGivenDirectProducts",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `CartesianBraidingWithGivenDirectProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[CartesianBraidingWithGivenDirectProducts](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{CartesianBraidingWithGivenDirectProducts}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianBraidingWithGivenDirectProducts",

@@ -2,8 +2,6 @@
 ```jldoctest FiberProduct.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/FiberProduct.g
-
 julia> true
 true
 

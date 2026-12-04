@@ -908,7 +908,7 @@ end );
     ######################################################################
     #
     # @Section Add Symmetric Monoidal Structure 
-    # (i.e. braiding and the inverse is given by B_a,b^[-1] == B_[b,a]
+    # (i.e. braiding and the inverse is given by B_a,b^{-1} == B_{b,a}
     #
     ######################################################################
 

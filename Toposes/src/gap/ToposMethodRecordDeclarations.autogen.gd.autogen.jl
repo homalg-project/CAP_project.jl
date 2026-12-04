@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CartesianSquareOfSubobjectClassifier`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[CartesianSquareOfSubobjectClassifier]()$.
+#! $F: (  ) \mapsto \mathtt{CartesianSquareOfSubobjectClassifier}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianSquareOfSubobjectClassifier",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `ClassifyingMorphismOfSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[ClassifyingMorphismOfSubobject](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{ClassifyingMorphismOfSubobject}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddClassifyingMorphismOfSubobject",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `ClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, Omega ) \mapsto \mathtt[ClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier](alpha, Omega)$.
+#! $F: ( alpha, Omega ) \mapsto \mathtt{ClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier}(alpha, Omega)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddClassifyingMorphismOfSubobjectWithGivenSubobjectClassifier",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `CoproductComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota ) \mapsto \mathtt[CoproductComplement](iota)$.
+#! $F: ( iota ) \mapsto \mathtt{CoproductComplement}(iota)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductComplement",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `DirectProductComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( pi ) \mapsto \mathtt[DirectProductComplement](pi)$.
+#! $F: ( pi ) \mapsto \mathtt{DirectProductComplement}(pi)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductComplement",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `EmbeddingOfIntersectionSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota1, iota2 ) \mapsto \mathtt[EmbeddingOfIntersectionSubobject](iota1, iota2)$.
+#! $F: ( iota1, iota2 ) \mapsto \mathtt{EmbeddingOfIntersectionSubobject}(iota1, iota2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEmbeddingOfIntersectionSubobject",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `EmbeddingOfIntersectionSubobjectWithGivenIntersection`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota1, iota2, intersection ) \mapsto \mathtt[EmbeddingOfIntersectionSubobjectWithGivenIntersection](iota1, iota2, intersection)$.
+#! $F: ( iota1, iota2, intersection ) \mapsto \mathtt{EmbeddingOfIntersectionSubobjectWithGivenIntersection}(iota1, iota2, intersection)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEmbeddingOfIntersectionSubobjectWithGivenIntersection",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `EmbeddingOfPseudoComplementSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota ) \mapsto \mathtt[EmbeddingOfPseudoComplementSubobject](iota)$.
+#! $F: ( iota ) \mapsto \mathtt{EmbeddingOfPseudoComplementSubobject}(iota)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEmbeddingOfPseudoComplementSubobject",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `EmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota, complement ) \mapsto \mathtt[EmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement](iota, complement)$.
+#! $F: ( iota, complement ) \mapsto \mathtt{EmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement}(iota, complement)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEmbeddingOfPseudoComplementSubobjectWithGivenPseudoComplement",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `EmbeddingOfRelativePseudoComplementSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota1, iota2 ) \mapsto \mathtt[EmbeddingOfRelativePseudoComplementSubobject](iota1, iota2)$.
+#! $F: ( iota1, iota2 ) \mapsto \mathtt{EmbeddingOfRelativePseudoComplementSubobject}(iota1, iota2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEmbeddingOfRelativePseudoComplementSubobject",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `EmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota1, iota2, implication ) \mapsto \mathtt[EmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication](iota1, iota2, implication)$.
+#! $F: ( iota1, iota2, implication ) \mapsto \mathtt{EmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication}(iota1, iota2, implication)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEmbeddingOfRelativePseudoComplementSubobjectWithGivenImplication",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `EmbeddingOfUnionSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota1, iota2 ) \mapsto \mathtt[EmbeddingOfUnionSubobject](iota1, iota2)$.
+#! $F: ( iota1, iota2 ) \mapsto \mathtt{EmbeddingOfUnionSubobject}(iota1, iota2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEmbeddingOfUnionSubobject",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `EmbeddingOfUnionSubobjectWithGivenUnion`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota1, iota2, union ) \mapsto \mathtt[EmbeddingOfUnionSubobjectWithGivenUnion](iota1, iota2, union)$.
+#! $F: ( iota1, iota2, union ) \mapsto \mathtt{EmbeddingOfUnionSubobjectWithGivenUnion}(iota1, iota2, union)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddEmbeddingOfUnionSubobjectWithGivenUnion",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `ExactCoverWithGlobalElements`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[ExactCoverWithGlobalElements](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{ExactCoverWithGlobalElements}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddExactCoverWithGlobalElements",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `HasPushoutComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[HasPushoutComplement](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{HasPushoutComplement}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddHasPushoutComplement",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `IndexOfNonliftableMorphismFromDistinguishedObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota ) \mapsto \mathtt[IndexOfNonliftableMorphismFromDistinguishedObject](iota)$.
+#! $F: ( iota ) \mapsto \mathtt{IndexOfNonliftableMorphismFromDistinguishedObject}(iota)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIndexOfNonliftableMorphismFromDistinguishedObject",
@@ -320,7 +320,7 @@
 #! to the category for the basic operation `InjectionOfCoproductComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota ) \mapsto \mathtt[InjectionOfCoproductComplement](iota)$.
+#! $F: ( iota ) \mapsto \mathtt{InjectionOfCoproductComplement}(iota)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInjectionOfCoproductComplement",
@@ -339,7 +339,7 @@
 #! to the category for the basic operation `InjectionOfCoproductComplementWithGivenCoproductComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota, complement ) \mapsto \mathtt[InjectionOfCoproductComplementWithGivenCoproductComplement](iota, complement)$.
+#! $F: ( iota, complement ) \mapsto \mathtt{InjectionOfCoproductComplementWithGivenCoproductComplement}(iota, complement)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInjectionOfCoproductComplementWithGivenCoproductComplement",
@@ -358,7 +358,7 @@
 #! to the category for the basic operation `IntersectionSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[IntersectionSubobject](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{IntersectionSubobject}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIntersectionSubobject",
@@ -377,7 +377,7 @@
 #! to the category for the basic operation `IsomorphismOntoCartesianSquareOfPowerObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismOntoCartesianSquareOfPowerObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismOntoCartesianSquareOfPowerObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismOntoCartesianSquareOfPowerObject",
@@ -396,7 +396,7 @@
 #! to the category for the basic operation `IsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( ExpaOmega2, a, PaxPa ) \mapsto \mathtt[IsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects](ExpaOmega2, a, PaxPa)$.
+#! $F: ( ExpaOmega2, a, PaxPa ) \mapsto \mathtt{IsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects}(ExpaOmega2, a, PaxPa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismOntoCartesianSquareOfPowerObjectWithGivenObjects",
@@ -415,7 +415,7 @@
 #! to the category for the basic operation `LawvereTierneyEmbeddingsOfSubobjectClassifiers`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[LawvereTierneyEmbeddingsOfSubobjectClassifiers]()$.
+#! $F: (  ) \mapsto \mathtt{LawvereTierneyEmbeddingsOfSubobjectClassifiers}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLawvereTierneyEmbeddingsOfSubobjectClassifiers",
@@ -434,7 +434,7 @@
 #! to the category for the basic operation `LawvereTierneyLocalModalityOperators`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[LawvereTierneyLocalModalityOperators]()$.
+#! $F: (  ) \mapsto \mathtt{LawvereTierneyLocalModalityOperators}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLawvereTierneyLocalModalityOperators",
@@ -453,7 +453,7 @@
 #! to the category for the basic operation `LawvereTierneySubobjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[LawvereTierneySubobjects]()$.
+#! $F: (  ) \mapsto \mathtt{LawvereTierneySubobjects}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLawvereTierneySubobjects",
@@ -472,7 +472,7 @@
 #! to the category for the basic operation `LeftFiberMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c ) \mapsto \mathtt[LeftFiberMorphism](b, c)$.
+#! $F: ( b, c ) \mapsto \mathtt{LeftFiberMorphism}(b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftFiberMorphism",
@@ -491,7 +491,7 @@
 #! to the category for the basic operation `LeftFiberMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( Pbxc_b, b, c, Pc ) \mapsto \mathtt[LeftFiberMorphismWithGivenObjects](Pbxc_b, b, c, Pc)$.
+#! $F: ( Pbxc_b, b, c, Pc ) \mapsto \mathtt{LeftFiberMorphismWithGivenObjects}(Pbxc_b, b, c, Pc)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftFiberMorphismWithGivenObjects",
@@ -510,7 +510,7 @@
 #! to the category for the basic operation `ListOfSubobjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[ListOfSubobjects](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{ListOfSubobjects}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddListOfSubobjects",
@@ -529,7 +529,7 @@
 #! to the category for the basic operation `LowerSegmentOfRelation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, mu ) \mapsto \mathtt[LowerSegmentOfRelation](a, b, mu)$.
+#! $F: ( a, b, mu ) \mapsto \mathtt{LowerSegmentOfRelation}(a, b, mu)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLowerSegmentOfRelation",
@@ -548,7 +548,7 @@
 #! to the category for the basic operation `LowerSegmentOfRelationWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, mu, Pa ) \mapsto \mathtt[LowerSegmentOfRelationWithGivenRange](a, b, mu, Pa)$.
+#! $F: ( a, b, mu, Pa ) \mapsto \mathtt{LowerSegmentOfRelationWithGivenRange}(a, b, mu, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLowerSegmentOfRelationWithGivenRange",
@@ -567,7 +567,7 @@
 #! to the category for the basic operation `NonliftableMorphismFromDistinguishedObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( iota ) \mapsto \mathtt[NonliftableMorphismFromDistinguishedObject](iota)$.
+#! $F: ( iota ) \mapsto \mathtt{NonliftableMorphismFromDistinguishedObject}(iota)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddNonliftableMorphismFromDistinguishedObject",
@@ -586,7 +586,7 @@
 #! to the category for the basic operation `PLeftTransposeMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f ) \mapsto \mathtt[PLeftTransposeMorphism](a, b, f)$.
+#! $F: ( a, b, f ) \mapsto \mathtt{PLeftTransposeMorphism}(a, b, f)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPLeftTransposeMorphism",
@@ -605,7 +605,7 @@
 #! to the category for the basic operation `PLeftTransposeMorphismWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f, Pb ) \mapsto \mathtt[PLeftTransposeMorphismWithGivenRange](a, b, f, Pb)$.
+#! $F: ( a, b, f, Pb ) \mapsto \mathtt{PLeftTransposeMorphismWithGivenRange}(a, b, f, Pb)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPLeftTransposeMorphismWithGivenRange",
@@ -624,7 +624,7 @@
 #! to the category for the basic operation `PRightTransposeMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f ) \mapsto \mathtt[PRightTransposeMorphism](a, b, f)$.
+#! $F: ( a, b, f ) \mapsto \mathtt{PRightTransposeMorphism}(a, b, f)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPRightTransposeMorphism",
@@ -643,7 +643,7 @@
 #! to the category for the basic operation `PRightTransposeMorphismWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f, Pa ) \mapsto \mathtt[PRightTransposeMorphismWithGivenRange](a, b, f, Pa)$.
+#! $F: ( a, b, f, Pa ) \mapsto \mathtt{PRightTransposeMorphismWithGivenRange}(a, b, f, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPRightTransposeMorphismWithGivenRange",
@@ -662,7 +662,7 @@
 #! to the category for the basic operation `PowerObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[PowerObject](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{PowerObject}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPowerObject",
@@ -681,7 +681,7 @@
 #! to the category for the basic operation `PowerObjectFunctorial`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( f ) \mapsto \mathtt[PowerObjectFunctorial](f)$.
+#! $F: ( f ) \mapsto \mathtt{PowerObjectFunctorial}(f)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPowerObjectFunctorial",
@@ -700,7 +700,7 @@
 #! to the category for the basic operation `PowerObjectFunctorialWithGivenPowerObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( Pb, f, Pa ) \mapsto \mathtt[PowerObjectFunctorialWithGivenPowerObjects](Pb, f, Pa)$.
+#! $F: ( Pb, f, Pa ) \mapsto \mathtt{PowerObjectFunctorialWithGivenPowerObjects}(Pb, f, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPowerObjectFunctorialWithGivenPowerObjects",
@@ -719,7 +719,7 @@
 #! to the category for the basic operation `PowerObjectLeftEvaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[PowerObjectLeftEvaluationMorphism](a)$.
+#! $F: ( a ) \mapsto \mathtt{PowerObjectLeftEvaluationMorphism}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPowerObjectLeftEvaluationMorphism",
@@ -738,7 +738,7 @@
 #! to the category for the basic operation `PowerObjectLeftEvaluationMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( Pa_xa, a, Omega ) \mapsto \mathtt[PowerObjectLeftEvaluationMorphismWithGivenObjects](Pa_xa, a, Omega)$.
+#! $F: ( Pa_xa, a, Omega ) \mapsto \mathtt{PowerObjectLeftEvaluationMorphismWithGivenObjects}(Pa_xa, a, Omega)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPowerObjectLeftEvaluationMorphismWithGivenObjects",
@@ -757,7 +757,7 @@
 #! to the category for the basic operation `PowerObjectRightEvaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[PowerObjectRightEvaluationMorphism](a)$.
+#! $F: ( a ) \mapsto \mathtt{PowerObjectRightEvaluationMorphism}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPowerObjectRightEvaluationMorphism",
@@ -776,7 +776,7 @@
 #! to the category for the basic operation `PowerObjectRightEvaluationMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( axPa, a, Omega ) \mapsto \mathtt[PowerObjectRightEvaluationMorphismWithGivenObjects](axPa, a, Omega)$.
+#! $F: ( axPa, a, Omega ) \mapsto \mathtt{PowerObjectRightEvaluationMorphismWithGivenObjects}(axPa, a, Omega)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPowerObjectRightEvaluationMorphismWithGivenObjects",
@@ -795,7 +795,7 @@
 #! to the category for the basic operation `ProjectionInDirectProductComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( pi ) \mapsto \mathtt[ProjectionInDirectProductComplement](pi)$.
+#! $F: ( pi ) \mapsto \mathtt{ProjectionInDirectProductComplement}(pi)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddProjectionInDirectProductComplement",
@@ -814,7 +814,7 @@
 #! to the category for the basic operation `ProjectionInDirectProductComplementWithGivenDirectProductComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( pi, complement ) \mapsto \mathtt[ProjectionInDirectProductComplementWithGivenDirectProductComplement](pi, complement)$.
+#! $F: ( pi, complement ) \mapsto \mathtt{ProjectionInDirectProductComplementWithGivenDirectProductComplement}(pi, complement)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddProjectionInDirectProductComplementWithGivenDirectProductComplement",
@@ -833,7 +833,7 @@
 #! to the category for the basic operation `PseudoComplementSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[PseudoComplementSubobject](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{PseudoComplementSubobject}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPseudoComplementSubobject",
@@ -852,7 +852,7 @@
 #! to the category for the basic operation `PushoutComplement`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( l, m ) \mapsto \mathtt[PushoutComplement](l, m)$.
+#! $F: ( l, m ) \mapsto \mathtt{PushoutComplement}(l, m)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddPushoutComplement",
@@ -871,7 +871,7 @@
 #! to the category for the basic operation `RelativePseudoComplementSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[RelativePseudoComplementSubobject](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{RelativePseudoComplementSubobject}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativePseudoComplementSubobject",
@@ -890,7 +890,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfAnd`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RelativeTruthMorphismOfAnd](a)$.
+#! $F: ( a ) \mapsto \mathtt{RelativeTruthMorphismOfAnd}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfAnd",
@@ -909,7 +909,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfAndWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( PaxPa, a, Pa ) \mapsto \mathtt[RelativeTruthMorphismOfAndWithGivenObjects](PaxPa, a, Pa)$.
+#! $F: ( PaxPa, a, Pa ) \mapsto \mathtt{RelativeTruthMorphismOfAndWithGivenObjects}(PaxPa, a, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfAndWithGivenObjects",
@@ -928,7 +928,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfFalse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RelativeTruthMorphismOfFalse](a)$.
+#! $F: ( a ) \mapsto \mathtt{RelativeTruthMorphismOfFalse}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfFalse",
@@ -947,7 +947,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfFalseWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( T, a, Pa ) \mapsto \mathtt[RelativeTruthMorphismOfFalseWithGivenObjects](T, a, Pa)$.
+#! $F: ( T, a, Pa ) \mapsto \mathtt{RelativeTruthMorphismOfFalseWithGivenObjects}(T, a, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfFalseWithGivenObjects",
@@ -966,7 +966,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfImplies`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RelativeTruthMorphismOfImplies](a)$.
+#! $F: ( a ) \mapsto \mathtt{RelativeTruthMorphismOfImplies}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfImplies",
@@ -985,7 +985,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfImpliesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( PaxPa, a, Pa ) \mapsto \mathtt[RelativeTruthMorphismOfImpliesWithGivenObjects](PaxPa, a, Pa)$.
+#! $F: ( PaxPa, a, Pa ) \mapsto \mathtt{RelativeTruthMorphismOfImpliesWithGivenObjects}(PaxPa, a, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfImpliesWithGivenObjects",
@@ -1004,7 +1004,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfNot`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RelativeTruthMorphismOfNot](a)$.
+#! $F: ( a ) \mapsto \mathtt{RelativeTruthMorphismOfNot}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfNot",
@@ -1023,7 +1023,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfNotWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( Pa, a, Pa1 ) \mapsto \mathtt[RelativeTruthMorphismOfNotWithGivenObjects](Pa, a, Pa1)$.
+#! $F: ( Pa, a, Pa1 ) \mapsto \mathtt{RelativeTruthMorphismOfNotWithGivenObjects}(Pa, a, Pa1)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfNotWithGivenObjects",
@@ -1042,7 +1042,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfOr`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RelativeTruthMorphismOfOr](a)$.
+#! $F: ( a ) \mapsto \mathtt{RelativeTruthMorphismOfOr}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfOr",
@@ -1061,7 +1061,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfOrWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( PaxPa, a, Pa ) \mapsto \mathtt[RelativeTruthMorphismOfOrWithGivenObjects](PaxPa, a, Pa)$.
+#! $F: ( PaxPa, a, Pa ) \mapsto \mathtt{RelativeTruthMorphismOfOrWithGivenObjects}(PaxPa, a, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfOrWithGivenObjects",
@@ -1080,7 +1080,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfTrue`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[RelativeTruthMorphismOfTrue](a)$.
+#! $F: ( a ) \mapsto \mathtt{RelativeTruthMorphismOfTrue}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfTrue",
@@ -1099,7 +1099,7 @@
 #! to the category for the basic operation `RelativeTruthMorphismOfTrueWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( T, a, Pa ) \mapsto \mathtt[RelativeTruthMorphismOfTrueWithGivenObjects](T, a, Pa)$.
+#! $F: ( T, a, Pa ) \mapsto \mathtt{RelativeTruthMorphismOfTrueWithGivenObjects}(T, a, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRelativeTruthMorphismOfTrueWithGivenObjects",
@@ -1118,7 +1118,7 @@
 #! to the category for the basic operation `RightFiberMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c ) \mapsto \mathtt[RightFiberMorphism](b, c)$.
+#! $F: ( b, c ) \mapsto \mathtt{RightFiberMorphism}(b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightFiberMorphism",
@@ -1137,7 +1137,7 @@
 #! to the category for the basic operation `RightFiberMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( cxPbxc, b, c, Pb ) \mapsto \mathtt[RightFiberMorphismWithGivenObjects](cxPbxc, b, c, Pb)$.
+#! $F: ( cxPbxc, b, c, Pb ) \mapsto \mathtt{RightFiberMorphismWithGivenObjects}(cxPbxc, b, c, Pb)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightFiberMorphismWithGivenObjects",
@@ -1156,7 +1156,7 @@
 #! to the category for the basic operation `SingletonMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[SingletonMorphism](a)$.
+#! $F: ( a ) \mapsto \mathtt{SingletonMorphism}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddSingletonMorphism",
@@ -1175,7 +1175,7 @@
 #! to the category for the basic operation `SingletonMorphismWithGivenPowerObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, Pa ) \mapsto \mathtt[SingletonMorphismWithGivenPowerObject](a, Pa)$.
+#! $F: ( a, Pa ) \mapsto \mathtt{SingletonMorphismWithGivenPowerObject}(a, Pa)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddSingletonMorphismWithGivenPowerObject",
@@ -1194,7 +1194,7 @@
 #! to the category for the basic operation `SubobjectClassifier`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[SubobjectClassifier]()$.
+#! $F: (  ) \mapsto \mathtt{SubobjectClassifier}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddSubobjectClassifier",
@@ -1213,7 +1213,7 @@
 #! to the category for the basic operation `SubobjectOfClassifyingMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[SubobjectOfClassifyingMorphism](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{SubobjectOfClassifyingMorphism}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddSubobjectOfClassifyingMorphism",
@@ -1232,7 +1232,7 @@
 #! to the category for the basic operation `TruthMorphismOfAnd`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[TruthMorphismOfAnd]()$.
+#! $F: (  ) \mapsto \mathtt{TruthMorphismOfAnd}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfAnd",
@@ -1251,7 +1251,7 @@
 #! to the category for the basic operation `TruthMorphismOfAndWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( Omega2, Omega ) \mapsto \mathtt[TruthMorphismOfAndWithGivenObjects](Omega2, Omega)$.
+#! $F: ( Omega2, Omega ) \mapsto \mathtt{TruthMorphismOfAndWithGivenObjects}(Omega2, Omega)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfAndWithGivenObjects",
@@ -1270,7 +1270,7 @@
 #! to the category for the basic operation `TruthMorphismOfFalse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[TruthMorphismOfFalse]()$.
+#! $F: (  ) \mapsto \mathtt{TruthMorphismOfFalse}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfFalse",
@@ -1289,7 +1289,7 @@
 #! to the category for the basic operation `TruthMorphismOfFalseWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( T, Omega ) \mapsto \mathtt[TruthMorphismOfFalseWithGivenObjects](T, Omega)$.
+#! $F: ( T, Omega ) \mapsto \mathtt{TruthMorphismOfFalseWithGivenObjects}(T, Omega)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfFalseWithGivenObjects",
@@ -1308,7 +1308,7 @@
 #! to the category for the basic operation `TruthMorphismOfImplies`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[TruthMorphismOfImplies]()$.
+#! $F: (  ) \mapsto \mathtt{TruthMorphismOfImplies}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfImplies",
@@ -1327,7 +1327,7 @@
 #! to the category for the basic operation `TruthMorphismOfImpliesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( Omega2, Omega ) \mapsto \mathtt[TruthMorphismOfImpliesWithGivenObjects](Omega2, Omega)$.
+#! $F: ( Omega2, Omega ) \mapsto \mathtt{TruthMorphismOfImpliesWithGivenObjects}(Omega2, Omega)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfImpliesWithGivenObjects",
@@ -1346,7 +1346,7 @@
 #! to the category for the basic operation `TruthMorphismOfNot`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[TruthMorphismOfNot]()$.
+#! $F: (  ) \mapsto \mathtt{TruthMorphismOfNot}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfNot",
@@ -1365,7 +1365,7 @@
 #! to the category for the basic operation `TruthMorphismOfNotWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( Omega, Omega1 ) \mapsto \mathtt[TruthMorphismOfNotWithGivenObjects](Omega, Omega1)$.
+#! $F: ( Omega, Omega1 ) \mapsto \mathtt{TruthMorphismOfNotWithGivenObjects}(Omega, Omega1)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfNotWithGivenObjects",
@@ -1384,7 +1384,7 @@
 #! to the category for the basic operation `TruthMorphismOfOr`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[TruthMorphismOfOr]()$.
+#! $F: (  ) \mapsto \mathtt{TruthMorphismOfOr}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfOr",
@@ -1403,7 +1403,7 @@
 #! to the category for the basic operation `TruthMorphismOfOrWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( Omega2, Omega ) \mapsto \mathtt[TruthMorphismOfOrWithGivenObjects](Omega2, Omega)$.
+#! $F: ( Omega2, Omega ) \mapsto \mathtt{TruthMorphismOfOrWithGivenObjects}(Omega2, Omega)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfOrWithGivenObjects",
@@ -1422,7 +1422,7 @@
 #! to the category for the basic operation `TruthMorphismOfTrue`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[TruthMorphismOfTrue]()$.
+#! $F: (  ) \mapsto \mathtt{TruthMorphismOfTrue}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfTrue",
@@ -1441,7 +1441,7 @@
 #! to the category for the basic operation `TruthMorphismOfTrueWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( T, Omega ) \mapsto \mathtt[TruthMorphismOfTrueWithGivenObjects](T, Omega)$.
+#! $F: ( T, Omega ) \mapsto \mathtt{TruthMorphismOfTrueWithGivenObjects}(T, Omega)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTruthMorphismOfTrueWithGivenObjects",
@@ -1460,7 +1460,7 @@
 #! to the category for the basic operation `UnionSubobject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[UnionSubobject](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{UnionSubobject}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUnionSubobject",
@@ -1479,7 +1479,7 @@
 #! to the category for the basic operation `UpperSegmentOfRelation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, mu ) \mapsto \mathtt[UpperSegmentOfRelation](a, b, mu)$.
+#! $F: ( a, b, mu ) \mapsto \mathtt{UpperSegmentOfRelation}(a, b, mu)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUpperSegmentOfRelation",
@@ -1498,7 +1498,7 @@
 #! to the category for the basic operation `UpperSegmentOfRelationWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, mu, Pb ) \mapsto \mathtt[UpperSegmentOfRelationWithGivenRange](a, b, mu, Pb)$.
+#! $F: ( a, b, mu, Pb ) \mapsto \mathtt{UpperSegmentOfRelationWithGivenRange}(a, b, mu, Pb)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUpperSegmentOfRelationWithGivenRange",

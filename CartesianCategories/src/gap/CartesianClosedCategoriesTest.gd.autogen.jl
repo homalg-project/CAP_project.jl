@@ -17,7 +17,7 @@
 #! The output is true if the zigzag rule
 #! $L(b) \to (LRL)(b) \to L(b) == id_b$ is satisfied for
 #! * $L == a \times -$,
-#! * $R == \mathrm[Hom](a, -)$.
+#! * $R == \mathrm{Hom}(a, -)$.
 #! @Returns a boolean
 #! @Arguments cat, a, b
 @DeclareOperation( "TestZigzagOfCartesianRightDirectProduct",
@@ -29,7 +29,7 @@
 #! The output is true if the zigzag rule
 #! $R(b) \to (RLR)(b) \to R(b) == id_b$ is satisfied for
 #! * $L == a \times -$,
-#! * $R == \mathrm[Hom](a, -)$.
+#! * $R == \mathrm{Hom}(a, -)$.
 #! @Returns a boolean
 #! @Arguments cat, a, b
 @DeclareOperation( "TestZigzagOfCartesianRightExponential",
@@ -41,7 +41,7 @@
 #! The output is true if the zigzag rule
 #! $L(b) \to (LRL)(b) \to L(b) == id_b$ is satisfied for
 #! * $L == - \times a$,
-#! * $R == \mathrm[Hom](a, -)$.
+#! * $R == \mathrm{Hom}(a, -)$.
 #! @Returns a boolean
 #! @Arguments cat, a, b
 @DeclareOperation( "TestZigzagOfCartesianLeftDirectProduct",
@@ -53,7 +53,7 @@
 #! The output is true if the zigzag rule
 #! $R(b) \to (RLR)(b) \to R(b) == id_b$ is satisfied for
 #! * $L == - \times a$,
-#! * $R == \mathrm[Hom](a, -)$.
+#! * $R == \mathrm{Hom}(a, -)$.
 #! @Returns a boolean
 #! @Arguments cat, a, b
 @DeclareOperation( "TestZigzagOfCartesianLeftExponential",
@@ -67,8 +67,8 @@
 #! * a morphism $\beta: c \rightarrow d$
 #! * a morphism $\gamma: a \times b \rightarrow 1$
 #! * a morphism $\delta: c \times d \rightarrow 1$
-#! * a morphism $\epsilon: 1 \rightarrow \mathrm[Hom](a,b)$
-#! * a morphism $\zeta: 1 \rightarrow \mathrm[Hom](c,d)$
+#! * a morphism $\epsilon: 1 \rightarrow \mathrm{Hom}(a,b)$
+#! * a morphism $\zeta: 1 \rightarrow \mathrm{Hom}(c,d)$
 #! This function checks for every operation
 #! declared in CartesianClosedCategories.gd
 #! if it is computable in the CAP category $cat$.

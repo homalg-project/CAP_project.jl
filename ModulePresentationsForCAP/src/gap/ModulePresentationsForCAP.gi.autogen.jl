@@ -855,7 +855,7 @@ end );
         
         morphism = TensorProductOnMorphisms( morphism, IdentityMorphism( object_1 ) );
         
-        ## Computation of F^[\vee] \otimes F \rightarrow 1
+        ## Computation of F^{\vee} \otimes F \rightarrow 1
         column = [ ];
         
         zero_column = List( (1):(rank_1), i -> 0 );
@@ -912,7 +912,7 @@ end );
         
         morphism = TensorProductOnMorphisms( morphism, IdentityMorphism( object_1 ) );
         
-        ## Construction of F^[\vee] \otimes F \rightarrow 1
+        ## Construction of F^{\vee} \otimes F \rightarrow 1
         row = [ ];
         
         zero_row = List( (1):(rank_1), i -> 0 );
@@ -969,7 +969,7 @@ end );
         
         morphism = PreCompose( internal_hom_embedding, Braiding( free_module, object_1_tensored_object_2 ) );
         
-        ## Construction of 1 \rightarrow F \otimes F^[\vee]
+        ## Construction of 1 \rightarrow F \otimes F^{\vee}
         
         row = [ ];
         
@@ -1027,7 +1027,7 @@ end );
         
         morphism = PreCompose( internal_hom_embedding, Braiding( free_module, object_1_tensored_object_2 ) );
         
-        ## Construction of 1 \rightarrow F \otimes F^[\vee]
+        ## Construction of 1 \rightarrow F \otimes F^{\vee}
         
         column = [ ];
         

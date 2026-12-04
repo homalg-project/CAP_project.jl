@@ -180,7 +180,7 @@ end );
     out   = OutNeighbours( D );
     str   = "//dot\n";
     
-    Append( str, "digraph subobject_lattice[\n" );
+    Append( str, "digraph subobject_lattice{\n" );
     Append( str, "rankdir=\"TB\"\n" );
     Append( str, "minlen=0\n" );
     Append( str, "node [shape=circle width=0 height=0 fontsize=12 margin=0.01 fontname=\"DejaVu Serif,serif\"]\n" );
@@ -199,7 +199,7 @@ end );
       end;
   end;
   
-  Append( str, "]\n" );
+  Append( str, "}\n" );
   
   return str;
   

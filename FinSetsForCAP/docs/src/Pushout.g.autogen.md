@@ -2,8 +2,6 @@
 ```jldoctest Pushout.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Pushout.g
-
 julia> true
 true
 

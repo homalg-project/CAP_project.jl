@@ -16,7 +16,7 @@
 #! to the category for the basic operation `LeftCocartesianCodistributivityExpanding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L ) \mapsto \mathtt[LeftCocartesianCodistributivityExpanding](a, L)$.
+#! $F: ( a, L ) \mapsto \mathtt{LeftCocartesianCodistributivityExpanding}(a, L)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCocartesianCodistributivityExpanding",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `LeftCocartesianCodistributivityExpandingUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L, M ) \mapsto \mathtt[LeftCocartesianCodistributivityExpandingUsingMultiplicities](a, L, M)$.
+#! $F: ( a, L, M ) \mapsto \mathtt{LeftCocartesianCodistributivityExpandingUsingMultiplicities}(a, L, M)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCocartesianCodistributivityExpandingUsingMultiplicities",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, M, r ) \mapsto \mathtt[LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects](s, a, L, M, r)$.
+#! $F: ( s, a, L, M, r ) \mapsto \mathtt{LeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects}(s, a, L, M, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `LeftCocartesianCodistributivityExpandingWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, r ) \mapsto \mathtt[LeftCocartesianCodistributivityExpandingWithGivenObjects](s, a, L, r)$.
+#! $F: ( s, a, L, r ) \mapsto \mathtt{LeftCocartesianCodistributivityExpandingWithGivenObjects}(s, a, L, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCocartesianCodistributivityExpandingWithGivenObjects",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `LeftCocartesianCodistributivityFactoring`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L ) \mapsto \mathtt[LeftCocartesianCodistributivityFactoring](a, L)$.
+#! $F: ( a, L ) \mapsto \mathtt{LeftCocartesianCodistributivityFactoring}(a, L)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCocartesianCodistributivityFactoring",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `LeftCocartesianCodistributivityFactoringUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L, M ) \mapsto \mathtt[LeftCocartesianCodistributivityFactoringUsingMultiplicities](a, L, M)$.
+#! $F: ( a, L, M ) \mapsto \mathtt{LeftCocartesianCodistributivityFactoringUsingMultiplicities}(a, L, M)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCocartesianCodistributivityFactoringUsingMultiplicities",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, M, r ) \mapsto \mathtt[LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects](s, a, L, M, r)$.
+#! $F: ( s, a, L, M, r ) \mapsto \mathtt{LeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects}(s, a, L, M, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `LeftCocartesianCodistributivityFactoringWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, r ) \mapsto \mathtt[LeftCocartesianCodistributivityFactoringWithGivenObjects](s, a, L, r)$.
+#! $F: ( s, a, L, r ) \mapsto \mathtt{LeftCocartesianCodistributivityFactoringWithGivenObjects}(s, a, L, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCocartesianCodistributivityFactoringWithGivenObjects",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `RightCocartesianCodistributivityExpanding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, a ) \mapsto \mathtt[RightCocartesianCodistributivityExpanding](L, a)$.
+#! $F: ( L, a ) \mapsto \mathtt{RightCocartesianCodistributivityExpanding}(L, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCocartesianCodistributivityExpanding",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `RightCocartesianCodistributivityExpandingUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, M, a ) \mapsto \mathtt[RightCocartesianCodistributivityExpandingUsingMultiplicities](L, M, a)$.
+#! $F: ( L, M, a ) \mapsto \mathtt{RightCocartesianCodistributivityExpandingUsingMultiplicities}(L, M, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCocartesianCodistributivityExpandingUsingMultiplicities",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, M, a, r ) \mapsto \mathtt[RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects](s, L, M, a, r)$.
+#! $F: ( s, L, M, a, r ) \mapsto \mathtt{RightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects}(s, L, M, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCocartesianCodistributivityExpandingUsingMultiplicitiesWithGivenObjects",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `RightCocartesianCodistributivityExpandingWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, a, r ) \mapsto \mathtt[RightCocartesianCodistributivityExpandingWithGivenObjects](s, L, a, r)$.
+#! $F: ( s, L, a, r ) \mapsto \mathtt{RightCocartesianCodistributivityExpandingWithGivenObjects}(s, L, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCocartesianCodistributivityExpandingWithGivenObjects",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `RightCocartesianCodistributivityFactoring`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, a ) \mapsto \mathtt[RightCocartesianCodistributivityFactoring](L, a)$.
+#! $F: ( L, a ) \mapsto \mathtt{RightCocartesianCodistributivityFactoring}(L, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCocartesianCodistributivityFactoring",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `RightCocartesianCodistributivityFactoringUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, M, a ) \mapsto \mathtt[RightCocartesianCodistributivityFactoringUsingMultiplicities](L, M, a)$.
+#! $F: ( L, M, a ) \mapsto \mathtt{RightCocartesianCodistributivityFactoringUsingMultiplicities}(L, M, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCocartesianCodistributivityFactoringUsingMultiplicities",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, M, a, r ) \mapsto \mathtt[RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects](s, L, M, a, r)$.
+#! $F: ( s, L, M, a, r ) \mapsto \mathtt{RightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects}(s, L, M, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCocartesianCodistributivityFactoringUsingMultiplicitiesWithGivenObjects",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `RightCocartesianCodistributivityFactoringWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, a, r ) \mapsto \mathtt[RightCocartesianCodistributivityFactoringWithGivenObjects](s, L, a, r)$.
+#! $F: ( s, L, a, r ) \mapsto \mathtt{RightCocartesianCodistributivityFactoringWithGivenObjects}(s, L, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCocartesianCodistributivityFactoringWithGivenObjects",

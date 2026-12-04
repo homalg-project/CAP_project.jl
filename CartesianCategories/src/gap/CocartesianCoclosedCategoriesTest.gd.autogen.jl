@@ -19,8 +19,8 @@
 #! * a morphism $\beta: c \rightarrow d$
 #! * a morphism $\gamma: 1 \rightarrow a \sqcup b$
 #! * a morphism $\delta: 1 \rightarrow c \sqcup d$
-#! * a morphism $\epsilon: \mathrm[coHom](a,b) \rightarrow 1$
-#! * a morphism $\zeta: \mathrm[coHom](c,d) \rightarrow 1$
+#! * a morphism $\epsilon: \mathrm{coHom}(a,b) \rightarrow 1$
+#! * a morphism $\zeta: \mathrm{coHom}(c,d) \rightarrow 1$
 #! This function checks for every operation
 #! declared in CocartesianCoclosedCategories.gd
 #! if it is computable in the CAP category $cat$.

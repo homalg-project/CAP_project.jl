@@ -16,7 +16,7 @@
 #! to the category for the basic operation `Braiding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[Braiding](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{Braiding}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddBraiding",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `BraidingInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[BraidingInverse](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{BraidingInverse}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddBraidingInverse",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `BraidingInverseWithGivenTensorProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[BraidingInverseWithGivenTensorProducts](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{BraidingInverseWithGivenTensorProducts}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddBraidingInverseWithGivenTensorProducts",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `BraidingWithGivenTensorProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[BraidingWithGivenTensorProducts](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{BraidingWithGivenTensorProducts}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddBraidingWithGivenTensorProducts",

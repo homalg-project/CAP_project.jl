@@ -16,7 +16,7 @@
 #! to the category for the basic operation `BiasedWeakFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[BiasedWeakFiberProduct](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{BiasedWeakFiberProduct}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddBiasedWeakFiberProduct",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `BiasedWeakPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[BiasedWeakPushout](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{BiasedWeakPushout}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddBiasedWeakPushout",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `DirectSumMorphismToWeakBiPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, beta ) \mapsto \mathtt[DirectSumMorphismToWeakBiPushout](alpha, beta)$.
+#! $F: ( alpha, beta ) \mapsto \mathtt{DirectSumMorphismToWeakBiPushout}(alpha, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectSumMorphismToWeakBiPushout",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `InjectionOfBiasedWeakPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[InjectionOfBiasedWeakPushout](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{InjectionOfBiasedWeakPushout}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInjectionOfBiasedWeakPushout",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `InjectionOfBiasedWeakPushoutWithGivenBiasedWeakPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, P ) \mapsto \mathtt[InjectionOfBiasedWeakPushoutWithGivenBiasedWeakPushout](a, b, P)$.
+#! $F: ( a, b, P ) \mapsto \mathtt{InjectionOfBiasedWeakPushoutWithGivenBiasedWeakPushout}(a, b, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInjectionOfBiasedWeakPushoutWithGivenBiasedWeakPushout",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `InjectionOfFirstCofactorOfWeakBiPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[InjectionOfFirstCofactorOfWeakBiPushout](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{InjectionOfFirstCofactorOfWeakBiPushout}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInjectionOfFirstCofactorOfWeakBiPushout",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `InjectionOfFirstCofactorOfWeakBiPushoutWithGivenWeakBiPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, P ) \mapsto \mathtt[InjectionOfFirstCofactorOfWeakBiPushoutWithGivenWeakBiPushout](a, b, P)$.
+#! $F: ( a, b, P ) \mapsto \mathtt{InjectionOfFirstCofactorOfWeakBiPushoutWithGivenWeakBiPushout}(a, b, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInjectionOfFirstCofactorOfWeakBiPushoutWithGivenWeakBiPushout",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `InjectionOfSecondCofactorOfWeakBiPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[InjectionOfSecondCofactorOfWeakBiPushout](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{InjectionOfSecondCofactorOfWeakBiPushout}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInjectionOfSecondCofactorOfWeakBiPushout",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `InjectionOfSecondCofactorOfWeakBiPushoutWithGivenWeakBiPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, P ) \mapsto \mathtt[InjectionOfSecondCofactorOfWeakBiPushoutWithGivenWeakBiPushout](a, b, P)$.
+#! $F: ( a, b, P ) \mapsto \mathtt{InjectionOfSecondCofactorOfWeakBiPushoutWithGivenWeakBiPushout}(a, b, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInjectionOfSecondCofactorOfWeakBiPushoutWithGivenWeakBiPushout",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `ProjectionInFirstFactorOfWeakBiFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[ProjectionInFirstFactorOfWeakBiFiberProduct](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{ProjectionInFirstFactorOfWeakBiFiberProduct}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddProjectionInFirstFactorOfWeakBiFiberProduct",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `ProjectionInFirstFactorOfWeakBiFiberProductWithGivenWeakBiFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, P ) \mapsto \mathtt[ProjectionInFirstFactorOfWeakBiFiberProductWithGivenWeakBiFiberProduct](a, b, P)$.
+#! $F: ( a, b, P ) \mapsto \mathtt{ProjectionInFirstFactorOfWeakBiFiberProductWithGivenWeakBiFiberProduct}(a, b, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddProjectionInFirstFactorOfWeakBiFiberProductWithGivenWeakBiFiberProduct",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `ProjectionInSecondFactorOfWeakBiFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[ProjectionInSecondFactorOfWeakBiFiberProduct](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{ProjectionInSecondFactorOfWeakBiFiberProduct}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddProjectionInSecondFactorOfWeakBiFiberProduct",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `ProjectionInSecondFactorOfWeakBiFiberProductWithGivenWeakBiFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, P ) \mapsto \mathtt[ProjectionInSecondFactorOfWeakBiFiberProductWithGivenWeakBiFiberProduct](a, b, P)$.
+#! $F: ( a, b, P ) \mapsto \mathtt{ProjectionInSecondFactorOfWeakBiFiberProductWithGivenWeakBiFiberProduct}(a, b, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddProjectionInSecondFactorOfWeakBiFiberProductWithGivenWeakBiFiberProduct",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `ProjectionOfBiasedWeakFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[ProjectionOfBiasedWeakFiberProduct](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{ProjectionOfBiasedWeakFiberProduct}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddProjectionOfBiasedWeakFiberProduct",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `ProjectionOfBiasedWeakFiberProductWithGivenBiasedWeakFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, P ) \mapsto \mathtt[ProjectionOfBiasedWeakFiberProductWithGivenBiasedWeakFiberProduct](a, b, P)$.
+#! $F: ( a, b, P ) \mapsto \mathtt{ProjectionOfBiasedWeakFiberProductWithGivenBiasedWeakFiberProduct}(a, b, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddProjectionOfBiasedWeakFiberProductWithGivenBiasedWeakFiberProduct",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `UniversalMorphismFromBiasedWeakPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, t ) \mapsto \mathtt[UniversalMorphismFromBiasedWeakPushout](a, b, t)$.
+#! $F: ( a, b, t ) \mapsto \mathtt{UniversalMorphismFromBiasedWeakPushout}(a, b, t)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalMorphismFromBiasedWeakPushout",
@@ -320,7 +320,7 @@
 #! to the category for the basic operation `UniversalMorphismFromBiasedWeakPushoutWithGivenBiasedWeakPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, t, P ) \mapsto \mathtt[UniversalMorphismFromBiasedWeakPushoutWithGivenBiasedWeakPushout](a, b, t, P)$.
+#! $F: ( a, b, t, P ) \mapsto \mathtt{UniversalMorphismFromBiasedWeakPushoutWithGivenBiasedWeakPushout}(a, b, t, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalMorphismFromBiasedWeakPushoutWithGivenBiasedWeakPushout",
@@ -339,7 +339,7 @@
 #! to the category for the basic operation `UniversalMorphismFromWeakBiPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, t, s ) \mapsto \mathtt[UniversalMorphismFromWeakBiPushout](a, b, t, s)$.
+#! $F: ( a, b, t, s ) \mapsto \mathtt{UniversalMorphismFromWeakBiPushout}(a, b, t, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalMorphismFromWeakBiPushout",
@@ -358,7 +358,7 @@
 #! to the category for the basic operation `UniversalMorphismFromWeakBiPushoutWithGivenWeakBiPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, t, s, P ) \mapsto \mathtt[UniversalMorphismFromWeakBiPushoutWithGivenWeakBiPushout](a, b, t, s, P)$.
+#! $F: ( a, b, t, s, P ) \mapsto \mathtt{UniversalMorphismFromWeakBiPushoutWithGivenWeakBiPushout}(a, b, t, s, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalMorphismFromWeakBiPushoutWithGivenWeakBiPushout",
@@ -377,7 +377,7 @@
 #! to the category for the basic operation `UniversalMorphismIntoBiasedWeakFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, t ) \mapsto \mathtt[UniversalMorphismIntoBiasedWeakFiberProduct](a, b, t)$.
+#! $F: ( a, b, t ) \mapsto \mathtt{UniversalMorphismIntoBiasedWeakFiberProduct}(a, b, t)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalMorphismIntoBiasedWeakFiberProduct",
@@ -396,7 +396,7 @@
 #! to the category for the basic operation `UniversalMorphismIntoBiasedWeakFiberProductWithGivenBiasedWeakFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, t, P ) \mapsto \mathtt[UniversalMorphismIntoBiasedWeakFiberProductWithGivenBiasedWeakFiberProduct](a, b, t, P)$.
+#! $F: ( a, b, t, P ) \mapsto \mathtt{UniversalMorphismIntoBiasedWeakFiberProductWithGivenBiasedWeakFiberProduct}(a, b, t, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalMorphismIntoBiasedWeakFiberProductWithGivenBiasedWeakFiberProduct",
@@ -415,7 +415,7 @@
 #! to the category for the basic operation `UniversalMorphismIntoWeakBiFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, t, s ) \mapsto \mathtt[UniversalMorphismIntoWeakBiFiberProduct](a, b, t, s)$.
+#! $F: ( a, b, t, s ) \mapsto \mathtt{UniversalMorphismIntoWeakBiFiberProduct}(a, b, t, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalMorphismIntoWeakBiFiberProduct",
@@ -434,7 +434,7 @@
 #! to the category for the basic operation `UniversalMorphismIntoWeakBiFiberProductWithGivenWeakBiFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, t, s, P ) \mapsto \mathtt[UniversalMorphismIntoWeakBiFiberProductWithGivenWeakBiFiberProduct](a, b, t, s, P)$.
+#! $F: ( a, b, t, s, P ) \mapsto \mathtt{UniversalMorphismIntoWeakBiFiberProductWithGivenWeakBiFiberProduct}(a, b, t, s, P)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalMorphismIntoWeakBiFiberProductWithGivenWeakBiFiberProduct",
@@ -453,7 +453,7 @@
 #! to the category for the basic operation `WeakBiFiberProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[WeakBiFiberProduct](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{WeakBiFiberProduct}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakBiFiberProduct",
@@ -472,7 +472,7 @@
 #! to the category for the basic operation `WeakBiFiberProductMorphismToDirectSum`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, beta ) \mapsto \mathtt[WeakBiFiberProductMorphismToDirectSum](alpha, beta)$.
+#! $F: ( alpha, beta ) \mapsto \mathtt{WeakBiFiberProductMorphismToDirectSum}(alpha, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakBiFiberProductMorphismToDirectSum",
@@ -491,7 +491,7 @@
 #! to the category for the basic operation `WeakBiPushout`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[WeakBiPushout](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{WeakBiPushout}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakBiPushout",
@@ -510,7 +510,7 @@
 #! to the category for the basic operation `WeakCokernelColift`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, tau ) \mapsto \mathtt[WeakCokernelColift](alpha, tau)$.
+#! $F: ( alpha, tau ) \mapsto \mathtt{WeakCokernelColift}(alpha, tau)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakCokernelColift",
@@ -529,7 +529,7 @@
 #! to the category for the basic operation `WeakCokernelColiftWithGivenWeakCokernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, tau, K ) \mapsto \mathtt[WeakCokernelColiftWithGivenWeakCokernelObject](alpha, tau, K)$.
+#! $F: ( alpha, tau, K ) \mapsto \mathtt{WeakCokernelColiftWithGivenWeakCokernelObject}(alpha, tau, K)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakCokernelColiftWithGivenWeakCokernelObject",
@@ -548,7 +548,7 @@
 #! to the category for the basic operation `WeakCokernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[WeakCokernelObject](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{WeakCokernelObject}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakCokernelObject",
@@ -567,7 +567,7 @@
 #! to the category for the basic operation `WeakCokernelProjection`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[WeakCokernelProjection](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{WeakCokernelProjection}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakCokernelProjection",
@@ -586,7 +586,7 @@
 #! to the category for the basic operation `WeakCokernelProjectionWithGivenWeakCokernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, K ) \mapsto \mathtt[WeakCokernelProjectionWithGivenWeakCokernelObject](alpha, K)$.
+#! $F: ( alpha, K ) \mapsto \mathtt{WeakCokernelProjectionWithGivenWeakCokernelObject}(alpha, K)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakCokernelProjectionWithGivenWeakCokernelObject",
@@ -605,7 +605,7 @@
 #! to the category for the basic operation `WeakKernelEmbedding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[WeakKernelEmbedding](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{WeakKernelEmbedding}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakKernelEmbedding",
@@ -624,7 +624,7 @@
 #! to the category for the basic operation `WeakKernelEmbeddingWithGivenWeakKernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, K ) \mapsto \mathtt[WeakKernelEmbeddingWithGivenWeakKernelObject](alpha, K)$.
+#! $F: ( alpha, K ) \mapsto \mathtt{WeakKernelEmbeddingWithGivenWeakKernelObject}(alpha, K)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakKernelEmbeddingWithGivenWeakKernelObject",
@@ -643,7 +643,7 @@
 #! to the category for the basic operation `WeakKernelLift`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, tau ) \mapsto \mathtt[WeakKernelLift](alpha, tau)$.
+#! $F: ( alpha, tau ) \mapsto \mathtt{WeakKernelLift}(alpha, tau)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakKernelLift",
@@ -662,7 +662,7 @@
 #! to the category for the basic operation `WeakKernelLiftWithGivenWeakKernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, tau, K ) \mapsto \mathtt[WeakKernelLiftWithGivenWeakKernelObject](alpha, tau, K)$.
+#! $F: ( alpha, tau, K ) \mapsto \mathtt{WeakKernelLiftWithGivenWeakKernelObject}(alpha, tau, K)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakKernelLiftWithGivenWeakKernelObject",
@@ -681,7 +681,7 @@
 #! to the category for the basic operation `WeakKernelObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[WeakKernelObject](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{WeakKernelObject}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddWeakKernelObject",

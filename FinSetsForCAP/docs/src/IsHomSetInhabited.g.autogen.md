@@ -2,8 +2,6 @@
 ```jldoctest IsHomSetInhabited.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/IsHomSetInhabited.g
-
 julia> true
 true
 

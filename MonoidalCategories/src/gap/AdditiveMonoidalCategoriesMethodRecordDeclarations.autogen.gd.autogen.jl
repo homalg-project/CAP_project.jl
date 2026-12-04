@@ -16,7 +16,7 @@
 #! to the category for the basic operation `LeftDistributivityExpanding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L ) \mapsto \mathtt[LeftDistributivityExpanding](a, L)$.
+#! $F: ( a, L ) \mapsto \mathtt{LeftDistributivityExpanding}(a, L)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftDistributivityExpanding",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `LeftDistributivityExpandingUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L, M ) \mapsto \mathtt[LeftDistributivityExpandingUsingMultiplicities](a, L, M)$.
+#! $F: ( a, L, M ) \mapsto \mathtt{LeftDistributivityExpandingUsingMultiplicities}(a, L, M)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftDistributivityExpandingUsingMultiplicities",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `LeftDistributivityExpandingUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, M, r ) \mapsto \mathtt[LeftDistributivityExpandingUsingMultiplicitiesWithGivenObjects](s, a, L, M, r)$.
+#! $F: ( s, a, L, M, r ) \mapsto \mathtt{LeftDistributivityExpandingUsingMultiplicitiesWithGivenObjects}(s, a, L, M, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftDistributivityExpandingUsingMultiplicitiesWithGivenObjects",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `LeftDistributivityExpandingWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, r ) \mapsto \mathtt[LeftDistributivityExpandingWithGivenObjects](s, a, L, r)$.
+#! $F: ( s, a, L, r ) \mapsto \mathtt{LeftDistributivityExpandingWithGivenObjects}(s, a, L, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftDistributivityExpandingWithGivenObjects",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `LeftDistributivityFactoring`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L ) \mapsto \mathtt[LeftDistributivityFactoring](a, L)$.
+#! $F: ( a, L ) \mapsto \mathtt{LeftDistributivityFactoring}(a, L)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftDistributivityFactoring",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `LeftDistributivityFactoringUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L, M ) \mapsto \mathtt[LeftDistributivityFactoringUsingMultiplicities](a, L, M)$.
+#! $F: ( a, L, M ) \mapsto \mathtt{LeftDistributivityFactoringUsingMultiplicities}(a, L, M)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftDistributivityFactoringUsingMultiplicities",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `LeftDistributivityFactoringUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, M, r ) \mapsto \mathtt[LeftDistributivityFactoringUsingMultiplicitiesWithGivenObjects](s, a, L, M, r)$.
+#! $F: ( s, a, L, M, r ) \mapsto \mathtt{LeftDistributivityFactoringUsingMultiplicitiesWithGivenObjects}(s, a, L, M, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftDistributivityFactoringUsingMultiplicitiesWithGivenObjects",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `LeftDistributivityFactoringWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, r ) \mapsto \mathtt[LeftDistributivityFactoringWithGivenObjects](s, a, L, r)$.
+#! $F: ( s, a, L, r ) \mapsto \mathtt{LeftDistributivityFactoringWithGivenObjects}(s, a, L, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftDistributivityFactoringWithGivenObjects",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `RightDistributivityExpanding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, a ) \mapsto \mathtt[RightDistributivityExpanding](L, a)$.
+#! $F: ( L, a ) \mapsto \mathtt{RightDistributivityExpanding}(L, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightDistributivityExpanding",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `RightDistributivityExpandingUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, M, a ) \mapsto \mathtt[RightDistributivityExpandingUsingMultiplicities](L, M, a)$.
+#! $F: ( L, M, a ) \mapsto \mathtt{RightDistributivityExpandingUsingMultiplicities}(L, M, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightDistributivityExpandingUsingMultiplicities",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `RightDistributivityExpandingUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, M, a, r ) \mapsto \mathtt[RightDistributivityExpandingUsingMultiplicitiesWithGivenObjects](s, L, M, a, r)$.
+#! $F: ( s, L, M, a, r ) \mapsto \mathtt{RightDistributivityExpandingUsingMultiplicitiesWithGivenObjects}(s, L, M, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightDistributivityExpandingUsingMultiplicitiesWithGivenObjects",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `RightDistributivityExpandingWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, a, r ) \mapsto \mathtt[RightDistributivityExpandingWithGivenObjects](s, L, a, r)$.
+#! $F: ( s, L, a, r ) \mapsto \mathtt{RightDistributivityExpandingWithGivenObjects}(s, L, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightDistributivityExpandingWithGivenObjects",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `RightDistributivityFactoring`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, a ) \mapsto \mathtt[RightDistributivityFactoring](L, a)$.
+#! $F: ( L, a ) \mapsto \mathtt{RightDistributivityFactoring}(L, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightDistributivityFactoring",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `RightDistributivityFactoringUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, M, a ) \mapsto \mathtt[RightDistributivityFactoringUsingMultiplicities](L, M, a)$.
+#! $F: ( L, M, a ) \mapsto \mathtt{RightDistributivityFactoringUsingMultiplicities}(L, M, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightDistributivityFactoringUsingMultiplicities",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `RightDistributivityFactoringUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, M, a, r ) \mapsto \mathtt[RightDistributivityFactoringUsingMultiplicitiesWithGivenObjects](s, L, M, a, r)$.
+#! $F: ( s, L, M, a, r ) \mapsto \mathtt{RightDistributivityFactoringUsingMultiplicitiesWithGivenObjects}(s, L, M, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightDistributivityFactoringUsingMultiplicitiesWithGivenObjects",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `RightDistributivityFactoringWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, a, r ) \mapsto \mathtt[RightDistributivityFactoringWithGivenObjects](s, L, a, r)$.
+#! $F: ( s, L, a, r ) \mapsto \mathtt{RightDistributivityFactoringWithGivenObjects}(s, L, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightDistributivityFactoringWithGivenObjects",

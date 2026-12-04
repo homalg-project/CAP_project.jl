@@ -80,10 +80,10 @@ end );
 
 #! @Description
 #! The arguments are formal direct sums $A=A_1\oplus\dots\oplus A_m$, $B=B_1\oplus\dots\oplus B_n$ in some additive category $C^\oplus$
-#! and an $m\times n$ matrix $M =(\alpha_[ij]:A_i\to B_j)_[ij]$ for $i=1,\dots,m,j=1,\dots,n$.
+#! and an $m\times n$ matrix $M =(\alpha_{ij}:A_i\to B_j)_{ij}$ for $i=1,\dots,m,j=1,\dots,n$.
 #! The output is the formal morphism between $A$ and $B$ that is defined by $M$.
 #! @Arguments A, M, B
-#! @Returns a morphism in $\mathrm[Hom]_[C^\oplus](A,B)$
+#! @Returns a morphism in $\mathrm{Hom}_{C^\oplus}(A,B)$
 @DeclareOperation( "AdditiveClosureMorphism",
                   [ IsAdditiveClosureObject, IsList, IsAdditiveClosureObject ] );
 

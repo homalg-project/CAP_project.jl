@@ -16,7 +16,7 @@
 #! to the category for the basic operation `TensorProductOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2, arg3 ) \mapsto \mathtt[TensorProductOnObjects](arg2, arg3)$.
+#! $F: ( arg2, arg3 ) \mapsto \mathtt{TensorProductOnObjects}(arg2, arg3)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductOnObjects",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `TensorUnit`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: (  ) \mapsto \mathtt[TensorUnit]()$.
+#! $F: (  ) \mapsto \mathtt{TensorUnit}()$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorUnit",

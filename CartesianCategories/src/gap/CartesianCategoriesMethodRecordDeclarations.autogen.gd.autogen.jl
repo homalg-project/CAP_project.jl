@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CartesianAssociatorLeftToRight`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[CartesianAssociatorLeftToRight](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{CartesianAssociatorLeftToRight}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianAssociatorLeftToRight",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `CartesianAssociatorLeftToRightWithGivenDirectProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[CartesianAssociatorLeftToRightWithGivenDirectProducts](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{CartesianAssociatorLeftToRightWithGivenDirectProducts}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianAssociatorLeftToRightWithGivenDirectProducts",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `CartesianAssociatorRightToLeft`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[CartesianAssociatorRightToLeft](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{CartesianAssociatorRightToLeft}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianAssociatorRightToLeft",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `CartesianAssociatorRightToLeftWithGivenDirectProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[CartesianAssociatorRightToLeftWithGivenDirectProducts](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{CartesianAssociatorRightToLeftWithGivenDirectProducts}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianAssociatorRightToLeftWithGivenDirectProducts",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `CartesianDiagonal`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, n ) \mapsto \mathtt[CartesianDiagonal](a, n)$.
+#! $F: ( a, n ) \mapsto \mathtt{CartesianDiagonal}(a, n)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianDiagonal",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `CartesianDiagonalWithGivenCartesianPower`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, n, cartesian_power ) \mapsto \mathtt[CartesianDiagonalWithGivenCartesianPower](a, n, cartesian_power)$.
+#! $F: ( a, n, cartesian_power ) \mapsto \mathtt{CartesianDiagonalWithGivenCartesianPower}(a, n, cartesian_power)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianDiagonalWithGivenCartesianPower",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `CartesianLeftUnitor`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CartesianLeftUnitor](a)$.
+#! $F: ( a ) \mapsto \mathtt{CartesianLeftUnitor}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLeftUnitor",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `CartesianLeftUnitorInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CartesianLeftUnitorInverse](a)$.
+#! $F: ( a ) \mapsto \mathtt{CartesianLeftUnitorInverse}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLeftUnitorInverse",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `CartesianLeftUnitorInverseWithGivenDirectProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[CartesianLeftUnitorInverseWithGivenDirectProduct](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{CartesianLeftUnitorInverseWithGivenDirectProduct}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLeftUnitorInverseWithGivenDirectProduct",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `CartesianLeftUnitorWithGivenDirectProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[CartesianLeftUnitorWithGivenDirectProduct](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{CartesianLeftUnitorWithGivenDirectProduct}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianLeftUnitorWithGivenDirectProduct",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `CartesianRightUnitor`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CartesianRightUnitor](a)$.
+#! $F: ( a ) \mapsto \mathtt{CartesianRightUnitor}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianRightUnitor",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `CartesianRightUnitorInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CartesianRightUnitorInverse](a)$.
+#! $F: ( a ) \mapsto \mathtt{CartesianRightUnitorInverse}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianRightUnitorInverse",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `CartesianRightUnitorInverseWithGivenDirectProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[CartesianRightUnitorInverseWithGivenDirectProduct](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{CartesianRightUnitorInverseWithGivenDirectProduct}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianRightUnitorInverseWithGivenDirectProduct",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `CartesianRightUnitorWithGivenDirectProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[CartesianRightUnitorWithGivenDirectProduct](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{CartesianRightUnitorWithGivenDirectProduct}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCartesianRightUnitorWithGivenDirectProduct",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `DirectProductOnMorphismAndObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, b ) \mapsto \mathtt[DirectProductOnMorphismAndObject](alpha, b)$.
+#! $F: ( alpha, b ) \mapsto \mathtt{DirectProductOnMorphismAndObject}(alpha, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductOnMorphismAndObject",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `DirectProductOnMorphismAndObjectWithGivenDirectProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, b, r ) \mapsto \mathtt[DirectProductOnMorphismAndObjectWithGivenDirectProducts](s, alpha, b, r)$.
+#! $F: ( s, alpha, b, r ) \mapsto \mathtt{DirectProductOnMorphismAndObjectWithGivenDirectProducts}(s, alpha, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductOnMorphismAndObjectWithGivenDirectProducts",
@@ -320,7 +320,7 @@
 #! to the category for the basic operation `DirectProductOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, beta ) \mapsto \mathtt[DirectProductOnMorphisms](alpha, beta)$.
+#! $F: ( alpha, beta ) \mapsto \mathtt{DirectProductOnMorphisms}(alpha, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductOnMorphisms",
@@ -339,7 +339,7 @@
 #! to the category for the basic operation `DirectProductOnMorphismsWithGivenDirectProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, beta, r ) \mapsto \mathtt[DirectProductOnMorphismsWithGivenDirectProducts](s, alpha, beta, r)$.
+#! $F: ( s, alpha, beta, r ) \mapsto \mathtt{DirectProductOnMorphismsWithGivenDirectProducts}(s, alpha, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductOnMorphismsWithGivenDirectProducts",
@@ -358,7 +358,7 @@
 #! to the category for the basic operation `DirectProductOnObjectAndMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, beta ) \mapsto \mathtt[DirectProductOnObjectAndMorphism](a, beta)$.
+#! $F: ( a, beta ) \mapsto \mathtt{DirectProductOnObjectAndMorphism}(a, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductOnObjectAndMorphism",
@@ -377,7 +377,7 @@
 #! to the category for the basic operation `DirectProductOnObjectAndMorphismWithGivenDirectProducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, beta, r ) \mapsto \mathtt[DirectProductOnObjectAndMorphismWithGivenDirectProducts](s, a, beta, r)$.
+#! $F: ( s, a, beta, r ) \mapsto \mathtt{DirectProductOnObjectAndMorphismWithGivenDirectProducts}(s, a, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddDirectProductOnObjectAndMorphismWithGivenDirectProducts",

@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CocartesianAssociatorLeftToRight`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[CocartesianAssociatorLeftToRight](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{CocartesianAssociatorLeftToRight}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianAssociatorLeftToRight",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `CocartesianAssociatorLeftToRightWithGivenCoproducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[CocartesianAssociatorLeftToRightWithGivenCoproducts](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{CocartesianAssociatorLeftToRightWithGivenCoproducts}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianAssociatorLeftToRightWithGivenCoproducts",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `CocartesianAssociatorRightToLeft`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[CocartesianAssociatorRightToLeft](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{CocartesianAssociatorRightToLeft}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianAssociatorRightToLeft",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `CocartesianAssociatorRightToLeftWithGivenCoproducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[CocartesianAssociatorRightToLeftWithGivenCoproducts](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{CocartesianAssociatorRightToLeftWithGivenCoproducts}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianAssociatorRightToLeftWithGivenCoproducts",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `CocartesianCodiagonal`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, n ) \mapsto \mathtt[CocartesianCodiagonal](a, n)$.
+#! $F: ( a, n ) \mapsto \mathtt{CocartesianCodiagonal}(a, n)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianCodiagonal",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `CocartesianCodiagonalWithGivenCocartesianMultiple`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, n, cocartesian_multiple ) \mapsto \mathtt[CocartesianCodiagonalWithGivenCocartesianMultiple](a, n, cocartesian_multiple)$.
+#! $F: ( a, n, cocartesian_multiple ) \mapsto \mathtt{CocartesianCodiagonalWithGivenCocartesianMultiple}(a, n, cocartesian_multiple)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianCodiagonalWithGivenCocartesianMultiple",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `CocartesianLeftUnitor`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CocartesianLeftUnitor](a)$.
+#! $F: ( a ) \mapsto \mathtt{CocartesianLeftUnitor}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLeftUnitor",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `CocartesianLeftUnitorInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CocartesianLeftUnitorInverse](a)$.
+#! $F: ( a ) \mapsto \mathtt{CocartesianLeftUnitorInverse}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLeftUnitorInverse",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `CocartesianLeftUnitorInverseWithGivenCoproduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[CocartesianLeftUnitorInverseWithGivenCoproduct](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{CocartesianLeftUnitorInverseWithGivenCoproduct}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLeftUnitorInverseWithGivenCoproduct",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `CocartesianLeftUnitorWithGivenCoproduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[CocartesianLeftUnitorWithGivenCoproduct](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{CocartesianLeftUnitorWithGivenCoproduct}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLeftUnitorWithGivenCoproduct",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `CocartesianRightUnitor`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CocartesianRightUnitor](a)$.
+#! $F: ( a ) \mapsto \mathtt{CocartesianRightUnitor}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianRightUnitor",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `CocartesianRightUnitorInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CocartesianRightUnitorInverse](a)$.
+#! $F: ( a ) \mapsto \mathtt{CocartesianRightUnitorInverse}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianRightUnitorInverse",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `CocartesianRightUnitorInverseWithGivenCoproduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[CocartesianRightUnitorInverseWithGivenCoproduct](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{CocartesianRightUnitorInverseWithGivenCoproduct}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianRightUnitorInverseWithGivenCoproduct",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `CocartesianRightUnitorWithGivenCoproduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[CocartesianRightUnitorWithGivenCoproduct](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{CocartesianRightUnitorWithGivenCoproduct}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianRightUnitorWithGivenCoproduct",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `CoproductOnMorphismAndObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, b ) \mapsto \mathtt[CoproductOnMorphismAndObject](alpha, b)$.
+#! $F: ( alpha, b ) \mapsto \mathtt{CoproductOnMorphismAndObject}(alpha, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductOnMorphismAndObject",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `CoproductOnMorphismAndObjectWithGivenCoproducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, b, r ) \mapsto \mathtt[CoproductOnMorphismAndObjectWithGivenCoproducts](s, alpha, b, r)$.
+#! $F: ( s, alpha, b, r ) \mapsto \mathtt{CoproductOnMorphismAndObjectWithGivenCoproducts}(s, alpha, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductOnMorphismAndObjectWithGivenCoproducts",
@@ -320,7 +320,7 @@
 #! to the category for the basic operation `CoproductOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, beta ) \mapsto \mathtt[CoproductOnMorphisms](alpha, beta)$.
+#! $F: ( alpha, beta ) \mapsto \mathtt{CoproductOnMorphisms}(alpha, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductOnMorphisms",
@@ -339,7 +339,7 @@
 #! to the category for the basic operation `CoproductOnMorphismsWithGivenCoproducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, beta, r ) \mapsto \mathtt[CoproductOnMorphismsWithGivenCoproducts](s, alpha, beta, r)$.
+#! $F: ( s, alpha, beta, r ) \mapsto \mathtt{CoproductOnMorphismsWithGivenCoproducts}(s, alpha, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductOnMorphismsWithGivenCoproducts",
@@ -358,7 +358,7 @@
 #! to the category for the basic operation `CoproductOnObjectAndMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, beta ) \mapsto \mathtt[CoproductOnObjectAndMorphism](a, beta)$.
+#! $F: ( a, beta ) \mapsto \mathtt{CoproductOnObjectAndMorphism}(a, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductOnObjectAndMorphism",
@@ -377,7 +377,7 @@
 #! to the category for the basic operation `CoproductOnObjectAndMorphismWithGivenCoproducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, beta, r ) \mapsto \mathtt[CoproductOnObjectAndMorphismWithGivenCoproducts](s, a, beta, r)$.
+#! $F: ( s, a, beta, r ) \mapsto \mathtt{CoproductOnObjectAndMorphismWithGivenCoproducts}(s, a, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductOnObjectAndMorphismWithGivenCoproducts",

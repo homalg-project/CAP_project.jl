@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CocartesianDualOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[CocartesianDualOnMorphisms](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{CocartesianDualOnMorphisms}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianDualOnMorphisms",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `CocartesianDualOnMorphismsWithGivenCocartesianDuals`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, r ) \mapsto \mathtt[CocartesianDualOnMorphismsWithGivenCocartesianDuals](s, alpha, r)$.
+#! $F: ( s, alpha, r ) \mapsto \mathtt{CocartesianDualOnMorphismsWithGivenCocartesianDuals}(s, alpha, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianDualOnMorphismsWithGivenCocartesianDuals",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `CocartesianDualOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CocartesianDualOnObjects](a)$.
+#! $F: ( a ) \mapsto \mathtt{CocartesianDualOnObjects}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianDualOnObjects",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `CocartesianDualityCoproductCompatibilityMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CocartesianDualityCoproductCompatibilityMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CocartesianDualityCoproductCompatibilityMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianDualityCoproductCompatibilityMorphism",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `CocartesianDualityCoproductCompatibilityMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[CocartesianDualityCoproductCompatibilityMorphismWithGivenObjects](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{CocartesianDualityCoproductCompatibilityMorphismWithGivenObjects}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianDualityCoproductCompatibilityMorphismWithGivenObjects",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `CocartesianEvaluationForCocartesianDual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CocartesianEvaluationForCocartesianDual](a)$.
+#! $F: ( a ) \mapsto \mathtt{CocartesianEvaluationForCocartesianDual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianEvaluationForCocartesianDual",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `CocartesianEvaluationForCocartesianDualWithGivenCoproduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, r ) \mapsto \mathtt[CocartesianEvaluationForCocartesianDualWithGivenCoproduct](s, a, r)$.
+#! $F: ( s, a, r ) \mapsto \mathtt{CocartesianEvaluationForCocartesianDualWithGivenCoproduct}(s, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianEvaluationForCocartesianDualWithGivenCoproduct",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `CocartesianLambdaElimination`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, alpha ) \mapsto \mathtt[CocartesianLambdaElimination](a, b, alpha)$.
+#! $F: ( a, b, alpha ) \mapsto \mathtt{CocartesianLambdaElimination}(a, b, alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLambdaElimination",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `CocartesianLambdaIntroduction`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[CocartesianLambdaIntroduction](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{CocartesianLambdaIntroduction}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLambdaIntroduction",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `CocartesianLeftCoevaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CocartesianLeftCoevaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CocartesianLeftCoevaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLeftCoevaluationMorphism",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `CocartesianLeftCoevaluationMorphismWithGivenSource`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, s ) \mapsto \mathtt[CocartesianLeftCoevaluationMorphismWithGivenSource](a, b, s)$.
+#! $F: ( a, b, s ) \mapsto \mathtt{CocartesianLeftCoevaluationMorphismWithGivenSource}(a, b, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLeftCoevaluationMorphismWithGivenSource",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `CocartesianLeftEvaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CocartesianLeftEvaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CocartesianLeftEvaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLeftEvaluationMorphism",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `CocartesianLeftEvaluationMorphismWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, r ) \mapsto \mathtt[CocartesianLeftEvaluationMorphismWithGivenRange](a, b, r)$.
+#! $F: ( a, b, r ) \mapsto \mathtt{CocartesianLeftEvaluationMorphismWithGivenRange}(a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianLeftEvaluationMorphismWithGivenRange",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `CocartesianPostCoComposeMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[CocartesianPostCoComposeMorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{CocartesianPostCoComposeMorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianPostCoComposeMorphism",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `CocartesianPostCoComposeMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[CocartesianPostCoComposeMorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{CocartesianPostCoComposeMorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianPostCoComposeMorphismWithGivenObjects",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `CocartesianPreCoComposeMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[CocartesianPreCoComposeMorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{CocartesianPreCoComposeMorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianPreCoComposeMorphism",
@@ -320,7 +320,7 @@
 #! to the category for the basic operation `CocartesianPreCoComposeMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[CocartesianPreCoComposeMorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{CocartesianPreCoComposeMorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianPreCoComposeMorphismWithGivenObjects",
@@ -339,7 +339,7 @@
 #! to the category for the basic operation `CocartesianRightCoevaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CocartesianRightCoevaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CocartesianRightCoevaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianRightCoevaluationMorphism",
@@ -358,7 +358,7 @@
 #! to the category for the basic operation `CocartesianRightCoevaluationMorphismWithGivenSource`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, s ) \mapsto \mathtt[CocartesianRightCoevaluationMorphismWithGivenSource](a, b, s)$.
+#! $F: ( a, b, s ) \mapsto \mathtt{CocartesianRightCoevaluationMorphismWithGivenSource}(a, b, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianRightCoevaluationMorphismWithGivenSource",
@@ -377,7 +377,7 @@
 #! to the category for the basic operation `CocartesianRightEvaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CocartesianRightEvaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CocartesianRightEvaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianRightEvaluationMorphism",
@@ -396,7 +396,7 @@
 #! to the category for the basic operation `CocartesianRightEvaluationMorphismWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, r ) \mapsto \mathtt[CocartesianRightEvaluationMorphismWithGivenRange](a, b, r)$.
+#! $F: ( a, b, r ) \mapsto \mathtt{CocartesianRightEvaluationMorphismWithGivenRange}(a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianRightEvaluationMorphismWithGivenRange",
@@ -415,7 +415,7 @@
 #! to the category for the basic operation `CoexponentialCoproductCompatibilityMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( list ) \mapsto \mathtt[CoexponentialCoproductCompatibilityMorphism](list)$.
+#! $F: ( list ) \mapsto \mathtt{CoexponentialCoproductCompatibilityMorphism}(list)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialCoproductCompatibilityMorphism",
@@ -434,7 +434,7 @@
 #! to the category for the basic operation `CoexponentialCoproductCompatibilityMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( source, list, range ) \mapsto \mathtt[CoexponentialCoproductCompatibilityMorphismWithGivenObjects](source, list, range)$.
+#! $F: ( source, list, range ) \mapsto \mathtt{CoexponentialCoproductCompatibilityMorphismWithGivenObjects}(source, list, range)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialCoproductCompatibilityMorphismWithGivenObjects",
@@ -453,7 +453,7 @@
 #! to the category for the basic operation `CoexponentialOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, beta ) \mapsto \mathtt[CoexponentialOnMorphisms](alpha, beta)$.
+#! $F: ( alpha, beta ) \mapsto \mathtt{CoexponentialOnMorphisms}(alpha, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialOnMorphisms",
@@ -472,7 +472,7 @@
 #! to the category for the basic operation `CoexponentialOnMorphismsWithGivenCoexponentials`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, beta, r ) \mapsto \mathtt[CoexponentialOnMorphismsWithGivenCoexponentials](s, alpha, beta, r)$.
+#! $F: ( s, alpha, beta, r ) \mapsto \mathtt{CoexponentialOnMorphismsWithGivenCoexponentials}(s, alpha, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialOnMorphismsWithGivenCoexponentials",
@@ -491,7 +491,7 @@
 #! to the category for the basic operation `CoexponentialOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CoexponentialOnObjects](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CoexponentialOnObjects}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialOnObjects",
@@ -510,7 +510,7 @@
 #! to the category for the basic operation `CoexponentialToCoproductLeftAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, c, f ) \mapsto \mathtt[CoexponentialToCoproductLeftAdjunctMorphism](a, c, f)$.
+#! $F: ( a, c, f ) \mapsto \mathtt{CoexponentialToCoproductLeftAdjunctMorphism}(a, c, f)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialToCoproductLeftAdjunctMorphism",
@@ -529,7 +529,7 @@
 #! to the category for the basic operation `CoexponentialToCoproductLeftAdjunctMorphismWithGivenCoproduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, c, f, t ) \mapsto \mathtt[CoexponentialToCoproductLeftAdjunctMorphismWithGivenCoproduct](a, c, f, t)$.
+#! $F: ( a, c, f, t ) \mapsto \mathtt{CoexponentialToCoproductLeftAdjunctMorphismWithGivenCoproduct}(a, c, f, t)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialToCoproductLeftAdjunctMorphismWithGivenCoproduct",
@@ -548,7 +548,7 @@
 #! to the category for the basic operation `CoexponentialToCoproductRightAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f ) \mapsto \mathtt[CoexponentialToCoproductRightAdjunctMorphism](a, b, f)$.
+#! $F: ( a, b, f ) \mapsto \mathtt{CoexponentialToCoproductRightAdjunctMorphism}(a, b, f)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialToCoproductRightAdjunctMorphism",
@@ -567,7 +567,7 @@
 #! to the category for the basic operation `CoexponentialToCoproductRightAdjunctMorphismWithGivenCoproduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, f, t ) \mapsto \mathtt[CoexponentialToCoproductRightAdjunctMorphismWithGivenCoproduct](a, b, f, t)$.
+#! $F: ( a, b, f, t ) \mapsto \mathtt{CoexponentialToCoproductRightAdjunctMorphismWithGivenCoproduct}(a, b, f, t)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoexponentialToCoproductRightAdjunctMorphismWithGivenCoproduct",
@@ -586,7 +586,7 @@
 #! to the category for the basic operation `CoproductToCoexponentialLeftAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c, g ) \mapsto \mathtt[CoproductToCoexponentialLeftAdjunctMorphism](b, c, g)$.
+#! $F: ( b, c, g ) \mapsto \mathtt{CoproductToCoexponentialLeftAdjunctMorphism}(b, c, g)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductToCoexponentialLeftAdjunctMorphism",
@@ -605,7 +605,7 @@
 #! to the category for the basic operation `CoproductToCoexponentialLeftAdjunctMorphismWithGivenCoexponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c, g, i ) \mapsto \mathtt[CoproductToCoexponentialLeftAdjunctMorphismWithGivenCoexponential](b, c, g, i)$.
+#! $F: ( b, c, g, i ) \mapsto \mathtt{CoproductToCoexponentialLeftAdjunctMorphismWithGivenCoexponential}(b, c, g, i)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductToCoexponentialLeftAdjunctMorphismWithGivenCoexponential",
@@ -624,7 +624,7 @@
 #! to the category for the basic operation `CoproductToCoexponentialRightAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c, g ) \mapsto \mathtt[CoproductToCoexponentialRightAdjunctMorphism](b, c, g)$.
+#! $F: ( b, c, g ) \mapsto \mathtt{CoproductToCoexponentialRightAdjunctMorphism}(b, c, g)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductToCoexponentialRightAdjunctMorphism",
@@ -643,7 +643,7 @@
 #! to the category for the basic operation `CoproductToCoexponentialRightAdjunctMorphismWithGivenCoexponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c, g, i ) \mapsto \mathtt[CoproductToCoexponentialRightAdjunctMorphismWithGivenCoexponential](b, c, g, i)$.
+#! $F: ( b, c, g, i ) \mapsto \mathtt{CoproductToCoexponentialRightAdjunctMorphismWithGivenCoexponential}(b, c, g, i)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoproductToCoexponentialRightAdjunctMorphismWithGivenCoexponential",
@@ -662,7 +662,7 @@
 #! to the category for the basic operation `IsomorphismFromCocartesianDualObjectToCoexponentialFromInitialObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromCocartesianDualObjectToCoexponentialFromInitialObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromCocartesianDualObjectToCoexponentialFromInitialObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromCocartesianDualObjectToCoexponentialFromInitialObject",
@@ -681,7 +681,7 @@
 #! to the category for the basic operation `IsomorphismFromCoexponentialFromInitialObjectToCocartesianDualObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromCoexponentialFromInitialObjectToCocartesianDualObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromCoexponentialFromInitialObjectToCocartesianDualObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromCoexponentialFromInitialObjectToCocartesianDualObject",
@@ -700,7 +700,7 @@
 #! to the category for the basic operation `IsomorphismFromCoexponentialToObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromCoexponentialToObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromCoexponentialToObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromCoexponentialToObject",
@@ -719,7 +719,7 @@
 #! to the category for the basic operation `IsomorphismFromCoexponentialToObjectWithGivenCoexponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[IsomorphismFromCoexponentialToObjectWithGivenCoexponential](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{IsomorphismFromCoexponentialToObjectWithGivenCoexponential}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromCoexponentialToObjectWithGivenCoexponential",
@@ -738,7 +738,7 @@
 #! to the category for the basic operation `IsomorphismFromObjectToCoexponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromObjectToCoexponential](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromObjectToCoexponential}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromObjectToCoexponential",
@@ -757,7 +757,7 @@
 #! to the category for the basic operation `IsomorphismFromObjectToCoexponentialWithGivenCoexponential`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[IsomorphismFromObjectToCoexponentialWithGivenCoexponential](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{IsomorphismFromObjectToCoexponentialWithGivenCoexponential}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromObjectToCoexponentialWithGivenCoexponential",
@@ -776,7 +776,7 @@
 #! to the category for the basic operation `MorphismFromCocartesianBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismFromCocartesianBidual](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismFromCocartesianBidual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromCocartesianBidual",
@@ -795,7 +795,7 @@
 #! to the category for the basic operation `MorphismFromCocartesianBidualWithGivenCocartesianBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[MorphismFromCocartesianBidualWithGivenCocartesianBidual](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{MorphismFromCocartesianBidualWithGivenCocartesianBidual}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromCocartesianBidualWithGivenCocartesianBidual",
@@ -814,7 +814,7 @@
 #! to the category for the basic operation `MorphismFromCoexponentialToCoproduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[MorphismFromCoexponentialToCoproduct](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{MorphismFromCoexponentialToCoproduct}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromCoexponentialToCoproduct",
@@ -833,7 +833,7 @@
 #! to the category for the basic operation `MorphismFromCoexponentialToCoproductWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[MorphismFromCoexponentialToCoproductWithGivenObjects](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{MorphismFromCoexponentialToCoproductWithGivenObjects}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromCoexponentialToCoproductWithGivenObjects",
@@ -852,7 +852,7 @@
 #! to the category for the basic operation `UniversalPropertyOfCocartesianDual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( t, a, alpha ) \mapsto \mathtt[UniversalPropertyOfCocartesianDual](t, a, alpha)$.
+#! $F: ( t, a, alpha ) \mapsto \mathtt{UniversalPropertyOfCocartesianDual}(t, a, alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalPropertyOfCocartesianDual",

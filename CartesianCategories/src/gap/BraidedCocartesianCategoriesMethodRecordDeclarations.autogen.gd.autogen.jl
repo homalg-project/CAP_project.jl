@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CocartesianBraiding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CocartesianBraiding](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CocartesianBraiding}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianBraiding",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `CocartesianBraidingInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[CocartesianBraidingInverse](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{CocartesianBraidingInverse}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianBraidingInverse",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `CocartesianBraidingInverseWithGivenCoproducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[CocartesianBraidingInverseWithGivenCoproducts](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{CocartesianBraidingInverseWithGivenCoproducts}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianBraidingInverseWithGivenCoproducts",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `CocartesianBraidingWithGivenCoproducts`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[CocartesianBraidingWithGivenCoproducts](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{CocartesianBraidingWithGivenCoproducts}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCocartesianBraidingWithGivenCoproducts",

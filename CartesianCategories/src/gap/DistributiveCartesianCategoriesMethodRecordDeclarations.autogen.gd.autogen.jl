@@ -16,7 +16,7 @@
 #! to the category for the basic operation `LeftCartesianDistributivityExpanding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L ) \mapsto \mathtt[LeftCartesianDistributivityExpanding](a, L)$.
+#! $F: ( a, L ) \mapsto \mathtt{LeftCartesianDistributivityExpanding}(a, L)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCartesianDistributivityExpanding",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `LeftCartesianDistributivityExpandingUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L, M ) \mapsto \mathtt[LeftCartesianDistributivityExpandingUsingMultiplicities](a, L, M)$.
+#! $F: ( a, L, M ) \mapsto \mathtt{LeftCartesianDistributivityExpandingUsingMultiplicities}(a, L, M)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCartesianDistributivityExpandingUsingMultiplicities",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `LeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, M, r ) \mapsto \mathtt[LeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects](s, a, L, M, r)$.
+#! $F: ( s, a, L, M, r ) \mapsto \mathtt{LeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects}(s, a, L, M, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `LeftCartesianDistributivityExpandingWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, r ) \mapsto \mathtt[LeftCartesianDistributivityExpandingWithGivenObjects](s, a, L, r)$.
+#! $F: ( s, a, L, r ) \mapsto \mathtt{LeftCartesianDistributivityExpandingWithGivenObjects}(s, a, L, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCartesianDistributivityExpandingWithGivenObjects",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `LeftCartesianDistributivityFactoring`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L ) \mapsto \mathtt[LeftCartesianDistributivityFactoring](a, L)$.
+#! $F: ( a, L ) \mapsto \mathtt{LeftCartesianDistributivityFactoring}(a, L)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCartesianDistributivityFactoring",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `LeftCartesianDistributivityFactoringUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, L, M ) \mapsto \mathtt[LeftCartesianDistributivityFactoringUsingMultiplicities](a, L, M)$.
+#! $F: ( a, L, M ) \mapsto \mathtt{LeftCartesianDistributivityFactoringUsingMultiplicities}(a, L, M)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCartesianDistributivityFactoringUsingMultiplicities",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `LeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, M, r ) \mapsto \mathtt[LeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects](s, a, L, M, r)$.
+#! $F: ( s, a, L, M, r ) \mapsto \mathtt{LeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects}(s, a, L, M, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `LeftCartesianDistributivityFactoringWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, L, r ) \mapsto \mathtt[LeftCartesianDistributivityFactoringWithGivenObjects](s, a, L, r)$.
+#! $F: ( s, a, L, r ) \mapsto \mathtt{LeftCartesianDistributivityFactoringWithGivenObjects}(s, a, L, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCartesianDistributivityFactoringWithGivenObjects",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `RightCartesianDistributivityExpanding`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, a ) \mapsto \mathtt[RightCartesianDistributivityExpanding](L, a)$.
+#! $F: ( L, a ) \mapsto \mathtt{RightCartesianDistributivityExpanding}(L, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCartesianDistributivityExpanding",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `RightCartesianDistributivityExpandingUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, M, a ) \mapsto \mathtt[RightCartesianDistributivityExpandingUsingMultiplicities](L, M, a)$.
+#! $F: ( L, M, a ) \mapsto \mathtt{RightCartesianDistributivityExpandingUsingMultiplicities}(L, M, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCartesianDistributivityExpandingUsingMultiplicities",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `RightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, M, a, r ) \mapsto \mathtt[RightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects](s, L, M, a, r)$.
+#! $F: ( s, L, M, a, r ) \mapsto \mathtt{RightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects}(s, L, M, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCartesianDistributivityExpandingUsingMultiplicitiesWithGivenObjects",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `RightCartesianDistributivityExpandingWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, a, r ) \mapsto \mathtt[RightCartesianDistributivityExpandingWithGivenObjects](s, L, a, r)$.
+#! $F: ( s, L, a, r ) \mapsto \mathtt{RightCartesianDistributivityExpandingWithGivenObjects}(s, L, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCartesianDistributivityExpandingWithGivenObjects",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `RightCartesianDistributivityFactoring`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, a ) \mapsto \mathtt[RightCartesianDistributivityFactoring](L, a)$.
+#! $F: ( L, a ) \mapsto \mathtt{RightCartesianDistributivityFactoring}(L, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCartesianDistributivityFactoring",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `RightCartesianDistributivityFactoringUsingMultiplicities`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( L, M, a ) \mapsto \mathtt[RightCartesianDistributivityFactoringUsingMultiplicities](L, M, a)$.
+#! $F: ( L, M, a ) \mapsto \mathtt{RightCartesianDistributivityFactoringUsingMultiplicities}(L, M, a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCartesianDistributivityFactoringUsingMultiplicities",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `RightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, M, a, r ) \mapsto \mathtt[RightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects](s, L, M, a, r)$.
+#! $F: ( s, L, M, a, r ) \mapsto \mathtt{RightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects}(s, L, M, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCartesianDistributivityFactoringUsingMultiplicitiesWithGivenObjects",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `RightCartesianDistributivityFactoringWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, L, a, r ) \mapsto \mathtt[RightCartesianDistributivityFactoringWithGivenObjects](s, L, a, r)$.
+#! $F: ( s, L, a, r ) \mapsto \mathtt{RightCartesianDistributivityFactoringWithGivenObjects}(s, L, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddRightCartesianDistributivityFactoringWithGivenObjects",

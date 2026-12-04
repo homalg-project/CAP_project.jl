@@ -49,7 +49,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsHeytingAlgebra =
 #! @Description
 #! The argument is a morphism $\alpha: a \rightarrow b$.
 #! The output is its negated morphism $\neg \alpha: \neg b \rightarrow \neg a$.
-#! @Returns a morphism in $\mathrm[Hom]( \neg b, \neg a )$.
+#! @Returns a morphism in $\mathrm{Hom}( \neg b, \neg a )$.
 #! @Arguments alpha
 @DeclareAttribute( "NegationOnMorphisms",
                   IsCapCategoryMorphism );
@@ -59,7 +59,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsHeytingAlgebra =
 #! a morphism $\alpha: a \rightarrow b$,
 #! and an object $r == \neg a$.
 #! The output is the negated morphism $\neg \alpha: \neg b \rightarrow \neg a$.
-#! @Returns a morphism in $\mathrm[Hom]( \neg b, \neg a )$.
+#! @Returns a morphism in $\mathrm{Hom}( \neg b, \neg a )$.
 #! @Arguments s,alpha,r
 @DeclareOperation( "NegationOnMorphismsWithGivenNegations",
                   [ IsCapCategoryObject, IsCapCategoryMorphism, IsCapCategoryObject ] );
@@ -68,7 +68,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsHeytingAlgebra =
 #! @Description
 #! The argument is an object $a$.
 #! The output is the morphism to the double negation $a \rightarrow \neg\neg a$.
-#! @Returns a morphism in $\mathrm[Hom](a, \neg\neg a)$.
+#! @Returns a morphism in $\mathrm{Hom}(a, \neg\neg a)$.
 #! @Arguments a
 @DeclareAttribute( "MorphismToDoubleNegation",
                   IsCapCategoryObject );
@@ -77,7 +77,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsHeytingAlgebra =
 #! The arguments are an object $a$,
 #! and an object $r == \neg\neg a$.
 #! The output is the morphism to the double negation $a \rightarrow \neg\neg a$.
-#! @Returns a morphism in $\mathrm[Hom](a, \neg\neg a)$.
+#! @Returns a morphism in $\mathrm{Hom}(a, \neg\neg a)$.
 #! @Arguments a, r
 @DeclareOperation( "MorphismToDoubleNegationWithGivenDoubleNegation",
                   [ IsCapCategoryObject, IsCapCategoryObject ] );
@@ -85,7 +85,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsHeytingAlgebra =
 #! @Section Stable internal Hom
 
 #! @Description
-#!  Return the stable internal Hom: $\mathrm[\underline[Hom]](J,\mathrm[\underline[Hom]](J,...\mathrm[\underline[Hom]](J,I)...))$.
+#!  Return the stable internal Hom: $\mathrm{\underline{Hom}}(J,\mathrm{\underline{Hom}}(J,...\mathrm{\underline{Hom}}(J,I)...))$.
 #! @Arguments J, I
 #! @Returns a &CAP; object
 @DeclareOperation( "StableInternalHom",

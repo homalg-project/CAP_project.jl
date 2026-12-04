@@ -16,7 +16,7 @@
 #! to the category for the basic operation `ConegationOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[ConegationOnMorphisms](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{ConegationOnMorphisms}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddConegationOnMorphisms",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `ConegationOnMorphismsWithGivenConegations`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, r ) \mapsto \mathtt[ConegationOnMorphismsWithGivenConegations](s, alpha, r)$.
+#! $F: ( s, alpha, r ) \mapsto \mathtt{ConegationOnMorphismsWithGivenConegations}(s, alpha, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddConegationOnMorphismsWithGivenConegations",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `ConegationOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[ConegationOnObjects](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{ConegationOnObjects}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddConegationOnObjects",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `MorphismFromDoubleConegation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismFromDoubleConegation](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismFromDoubleConegation}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromDoubleConegation",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `MorphismFromDoubleConegationWithGivenDoubleConegation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[MorphismFromDoubleConegationWithGivenDoubleConegation](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{MorphismFromDoubleConegationWithGivenDoubleConegation}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromDoubleConegationWithGivenDoubleConegation",

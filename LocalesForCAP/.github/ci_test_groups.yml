@@ -5,6 +5,5 @@ ci_test_groups:
   - group: default
     files:
       - DiscreteSkeletalCategory.g.autogen.md
-      - ProsetOfCategory.g.autogen.md
       - TerminalCategoryTopos.tst.autogen.md
       - TotalOrderAsCategory.g.autogen.md

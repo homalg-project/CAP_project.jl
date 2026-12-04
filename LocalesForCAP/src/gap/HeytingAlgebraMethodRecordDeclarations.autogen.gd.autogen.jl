@@ -16,7 +16,7 @@
 #! to the category for the basic operation `MorphismToDoubleNegation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismToDoubleNegation](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismToDoubleNegation}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismToDoubleNegation",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `MorphismToDoubleNegationWithGivenDoubleNegation`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[MorphismToDoubleNegationWithGivenDoubleNegation](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{MorphismToDoubleNegationWithGivenDoubleNegation}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismToDoubleNegationWithGivenDoubleNegation",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `NegationOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[NegationOnMorphisms](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{NegationOnMorphisms}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddNegationOnMorphisms",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `NegationOnMorphismsWithGivenNegations`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, r ) \mapsto \mathtt[NegationOnMorphismsWithGivenNegations](s, alpha, r)$.
+#! $F: ( s, alpha, r ) \mapsto \mathtt{NegationOnMorphismsWithGivenNegations}(s, alpha, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddNegationOnMorphismsWithGivenNegations",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `NegationOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( arg2 ) \mapsto \mathtt[NegationOnObjects](arg2)$.
+#! $F: ( arg2 ) \mapsto \mathtt{NegationOnObjects}(arg2)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddNegationOnObjects",

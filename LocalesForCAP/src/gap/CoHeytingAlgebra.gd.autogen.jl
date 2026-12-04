@@ -49,7 +49,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsCoHeytingAlgebra =
 #! @Description
 #! The argument is a morphism $\alpha: a \rightarrow b$.
 #! The output is its negated morphism $\ulcorner \alpha: \ulcorner b \rightarrow \ulcorner a$.
-#! @Returns a morphism in $\mathrm[Hom]( \ulcorner b, \ulcorner a )$.
+#! @Returns a morphism in $\mathrm{Hom}( \ulcorner b, \ulcorner a )$.
 #! @Arguments alpha
 @DeclareAttribute( "ConegationOnMorphisms",
                   IsCapCategoryMorphism );
@@ -59,7 +59,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsCoHeytingAlgebra =
 #! a morphism $\alpha: a \rightarrow b$,
 #! and an object $r == \ulcorner a$.
 #! The output is the negated morphism $\ulcorner \alpha: \ulcorner b \rightarrow \ulcorner a$.
-#! @Returns a morphism in $\mathrm[Hom]( \ulcorner b, \ulcorner a )$.
+#! @Returns a morphism in $\mathrm{Hom}( \ulcorner b, \ulcorner a )$.
 #! @Arguments s,alpha,r
 @DeclareOperation( "ConegationOnMorphismsWithGivenConegations",
                   [ IsCapCategoryObject, IsCapCategoryMorphism, IsCapCategoryObject ] );
@@ -68,7 +68,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsCoHeytingAlgebra =
 #! @Description
 #! The argument is an object $a$.
 #! The output is the morphism from the double conegation $\ulcorner\ulcorner a \rightarrow a$.
-#! @Returns a morphism in $\mathrm[Hom](\ulcorner\ulcorner a, a)$.
+#! @Returns a morphism in $\mathrm{Hom}(\ulcorner\ulcorner a, a)$.
 #! @Arguments a
 @DeclareAttribute( "MorphismFromDoubleConegation",
                   IsCapCategoryObject );
@@ -77,7 +77,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsCoHeytingAlgebra =
 #! The arguments are an object $a$,
 #! and an object $r == \ulcorner\ulcorner a$.
 #! The output is the morphism from the double conegation $\ulcorner\ulcorner a \rightarrow a$.
-#! @Returns a morphism in $\mathrm[Hom](\ulcorner\ulcorner a, a)$.
+#! @Returns a morphism in $\mathrm{Hom}(\ulcorner\ulcorner a, a)$.
 #! @Arguments a, r
 @DeclareOperation( "MorphismFromDoubleConegationWithGivenDoubleConegation",
                   [ IsCapCategoryObject, IsCapCategoryObject ] );
@@ -85,7 +85,7 @@ CAP_INTERNAL_CONSTRUCTIVE_CATEGORIES_RECORD.IsCoHeytingAlgebra =
 #! @Section Stable internal coHom
 
 #! @Description
-#!  Return the stable internal coHom: $\mathrm[\underline[coHom]](\mathrm[\underline[coHom]](...\mathrm[\underline[coHom]](V,W)...,W),W)$.
+#!  Return the stable internal coHom: $\mathrm{\underline{coHom}}(\mathrm{\underline{coHom}}(...\mathrm{\underline{coHom}}(V,W)...,W),W)$.
 #! @Arguments V, W
 #! @Returns a &CAP; object
 @DeclareOperation( "StableInternalCoHom",

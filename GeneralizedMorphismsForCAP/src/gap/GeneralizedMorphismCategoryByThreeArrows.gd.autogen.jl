@@ -98,7 +98,7 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! @Description
 #! The argument is an object $a$ in the generalized morphism category by three arrows.
 #! The output is its underlying honest object.
-#! @Returns an object in $\mathbf[A]$
+#! @Returns an object in $\mathbf{A}$
 #! @Arguments a
 @DeclareAttribute( "UnderlyingHonestObject",
                   IsGeneralizedMorphismCategoryByThreeArrowsObject );
@@ -107,7 +107,7 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! The argument is a generalized morphism $\alpha$ by
 #! three arrows $a \leftarrow b \rightarrow c \leftarrow d$.
 #! The output is its source aid $a \leftarrow b$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]](b,a)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}(b,a)$
 #! @Arguments alpha
 @DeclareAttribute( "SourceAid",
                   IsGeneralizedMorphismByThreeArrows );
@@ -116,7 +116,7 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! The argument is a generalized morphism $\alpha$ by
 #! three arrows $a \leftarrow b \rightarrow c \leftarrow d$.
 #! The output is its range aid $c \leftarrow d$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]](d,c)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}(d,c)$
 #! @Arguments alpha
 @DeclareAttribute( "RangeAid",
                    IsGeneralizedMorphismByThreeArrows );
@@ -125,7 +125,7 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! The argument is a generalized morphism $\alpha$ by
 #! three arrows $a \leftarrow b \rightarrow c \leftarrow d$.
 #! The output is its range aid $b \rightarrow c$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[A]](b,c)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{A}}(b,c)$
 #! @Arguments alpha
 @DeclareAttribute( "Arrow",
                   IsGeneralizedMorphismByThreeArrows );
@@ -134,7 +134,7 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! The argument is a generalized morphism $\alpha: a \rightarrow b$ by
 #! three arrows.
 #! The output is its pseudo inverse $b \rightarrow a$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](b,a)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(b,a)$
 #! @Arguments alpha
 #= comment for Julia
 @DeclareAttribute( "PseudoInverse",
@@ -144,27 +144,27 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 @DeclareFilterDispatchedOperation( "PseudoInverse" )
 
 #! @Description
-#! The argument is a morphism $\alpha: a \rightarrow b \in \mathbf[A]$.
+#! The argument is a morphism $\alpha: a \rightarrow b \in \mathbf{A}$.
 #! The output is its generalized inverse $b \rightarrow a$ by three arrows.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](b,a)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(b,a)$
 #! @Arguments alpha
 @DeclareAttribute( "GeneralizedInverseByThreeArrows",
                   IsCapCategoryMorphism );
 
 #! @Description
-#! The argument is a subobject $\alpha: a \hookrightarrow b \in \mathbf[A]$.
-#! The output is the idempotent $b \rightarrow b \in \mathbf[G(A)]$ by three arrows
+#! The argument is a subobject $\alpha: a \hookrightarrow b \in \mathbf{A}$.
+#! The output is the idempotent $b \rightarrow b \in \mathbf{G(A)}$ by three arrows
 #! defined by $\alpha$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](b,b)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(b,b)$
 #! @Arguments alpha
 @DeclareAttribute( "IdempotentDefinedBySubobjectByThreeArrows",
                   IsCapCategoryMorphism );
 
 #! @Description
-#! The argument is a factorobject $\alpha: b \twoheadrightarrow a \in \mathbf[A]$.
-#! The output is the idempotent $b \rightarrow b \in \mathbf[G(A)]$ by three arrows
+#! The argument is a factorobject $\alpha: b \twoheadrightarrow a \in \mathbf{A}$.
+#! The output is the idempotent $b \rightarrow b \in \mathbf{G(A)}$ by three arrows
 #! defined by $\alpha$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](b,b)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(b,b)$
 #! @Arguments alpha
 @DeclareAttribute( "IdempotentDefinedByFactorobjectByThreeArrows",
                   IsCapCategoryMorphism );
@@ -183,7 +183,7 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! The arguments are a a factorobject $\beta: b \twoheadrightarrow c$,
 #! and a subobject $\alpha: a \hookrightarrow b$.
 #! The output is the generalized morphism by three arrows from the factorobject to the subobject.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](c,a)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(c,a)$
 #! @Arguments beta, alpha
 @DeclareOperation( "GeneralizedMorphismFromFactorToSubobjectByThreeArrows",
                   [ IsCapCategoryMorphism, IsCapCategoryMorphism ] );
@@ -211,10 +211,10 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! The arguments are morphisms 
 #! $\alpha: a \leftarrow b$,
 #! $\beta: b \rightarrow c$,
-#! and $\gamma: c \leftarrow d$ in $\mathbf[A]$.
+#! and $\gamma: c \leftarrow d$ in $\mathbf{A}$.
 #! The output is a generalized morphism by three arrows
 #! with source aid $\alpha$, arrow $\beta$, and range aid $\gamma$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](a,d)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(a,d)$
 #! @Arguments alpha, beta, gamma
 @DeclareOperation( "GeneralizedMorphismByThreeArrows",
                   [ IsCapCategoryMorphism, IsCapCategoryMorphism, IsCapCategoryMorphism ] );
@@ -226,11 +226,11 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! @Description
 #! The arguments are morphisms 
 #! $\alpha: a \leftarrow b$,
-#! and $\beta: b \rightarrow c$ in $\mathbf[A]$.
+#! and $\beta: b \rightarrow c$ in $\mathbf{A}$.
 #! The output is a generalized morphism by three arrows
 #! defined by the composition of the given two arrows
 #! regarded as generalized morphisms.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](a,c)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(a,c)$
 #! @Arguments alpha, beta
 @DeclareOperation( "GeneralizedMorphismByThreeArrowsWithSourceAid",
                   [ IsCapCategoryMorphism, IsCapCategoryMorphism ] );
@@ -238,36 +238,36 @@ InstallTrueMethod( HasIdentityAsSourceAid, HasIdentitiesAsReversedArrows );
 #! @Description
 #! The arguments are morphisms 
 #! $\beta: b \rightarrow c$,
-#! and $\gamma: c \leftarrow d$ in $\mathbf[A]$.
+#! and $\gamma: c \leftarrow d$ in $\mathbf{A}$.
 #! The output is a generalized morphism by three arrows
 #! defined by the composition of the given two arrows
 #! regarded as generalized morphisms.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](b,d)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(b,d)$
 #! @Arguments beta, gamma
 @DeclareOperation( "GeneralizedMorphismByThreeArrowsWithRangeAid",
                   [ IsCapCategoryMorphism, IsCapCategoryMorphism ] );
 
 #! @Description
-#! The argument is a morphism $\alpha: a \rightarrow b$ in $\mathbf[A]$.
+#! The argument is a morphism $\alpha: a \rightarrow b$ in $\mathbf{A}$.
 #! The output is the honest generalized morphism by three arrows defined by $\alpha$.
-#! @Returns a morphism in $\mathrm[Hom]_[\mathbf[G(A)]](a,b)$
+#! @Returns a morphism in $\mathrm{Hom}_{\mathbf{G(A)}}(a,b)$
 #! @Arguments alpha
 @DeclareAttribute( "AsGeneralizedMorphismByThreeArrows",
                   IsCapCategoryMorphism );
 
 #! @Description
-#! The argument is an abelian category $\mathbf[A]$.
-#! The output is its generalized morphism category $\mathbf[G(A)]$ by three arrows.
+#! The argument is an abelian category $\mathbf{A}$.
+#! The output is its generalized morphism category $\mathbf{G(A)}$ by three arrows.
 #! @Returns a category
 #! @Arguments A
 @DeclareAttribute( "GeneralizedMorphismCategoryByThreeArrows",
                   IsCapCategory );
 
 #! @Description
-#! The argument is an object $a$ in an abelian category $\mathbf[A]$.
+#! The argument is an object $a$ in an abelian category $\mathbf{A}$.
 #! The output is the object in the generalized morphism category by three arrows
 #! whose underlying honest object is $a$.
-#! @Returns an object in $\mathbf[G(A)]$
+#! @Returns an object in $\mathbf{G(A)}$
 #! @Arguments a
 @DeclareAttribute( "GeneralizedMorphismByThreeArrowsObject",
                   IsCapCategoryObject );

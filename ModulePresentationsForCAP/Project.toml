@@ -7,7 +7,7 @@ authors = [
 ]
 
 # Transpiled from GAP's ModulePresentationsForCAP v2026.12-01
-version = "0.2.4"
+version = "0.2.5"
 
 # Current dependencies of GAP's ModulePresentationsForCAP v2026.12-01
 # NeededOtherPackages:

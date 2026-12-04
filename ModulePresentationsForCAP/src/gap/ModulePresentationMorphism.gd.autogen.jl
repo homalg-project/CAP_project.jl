@@ -47,7 +47,7 @@
 #! The output is a morphism $A \rightarrow B$ in the
 #! the category of left or right presentations whose
 #! underlying matrix is given by $M$.
-#! @Returns a morphism in $\mathrm[Hom](A,B)$
+#! @Returns a morphism in $\mathrm{Hom}(A,B)$
 #! @Arguments A, M, B
 @DeclareOperation( "PresentationMorphism",
                   [ IsLeftOrRightPresentation, IsHomalgMatrix, IsLeftOrRightPresentation ] );
@@ -59,7 +59,7 @@
 #! underlying matrix is given by $m$,
 #! where $F^r$ and $F^c$ are free left presentations of
 #! ranks given by the number of rows and columns of $m$.
-#! @Returns a morphism in $\mathrm[Hom](F^r,F^c)$
+#! @Returns a morphism in $\mathrm{Hom}(F^r,F^c)$
 #! @Arguments m
 @DeclareAttribute( "AsMorphismBetweenFreeLeftPresentations",
                   IsHomalgMatrix );
@@ -71,7 +71,7 @@
 #! underlying matrix is given by $m$,
 #! where $F^r$ and $F^c$ are free right presentations of
 #! ranks given by the number of rows and columns of $m$.
-#! @Returns a morphism in $\mathrm[Hom](F^c,F^r)$
+#! @Returns a morphism in $\mathrm{Hom}(F^c,F^r)$
 #! @Arguments m
 @DeclareAttribute( "AsMorphismBetweenFreeRightPresentations",
                   IsHomalgMatrix );
@@ -125,7 +125,7 @@ end );
 #! The output is a morphism $F \rightarrow A$ given
 #! by the $i$-th row or column of $M$, where $F$
 #! is a free left or right presentation of rank $1$.
-#! @Returns a morphism in $\mathrm[Hom](F, A)$
+#! @Returns a morphism in $\mathrm{Hom}(F, A)$
 #! @Arguments A, i
 @DeclareOperation( "StandardGeneratorMorphism",
                   [ IsLeftOrRightPresentation, IsInt ] );
@@ -136,7 +136,7 @@ end );
 #! The output is a morphism from a free module $F$
 #! to $A$, which maps the standard generators of
 #! the free module to the generators of $A$.
-#! @Returns a morphism in $\mathrm[Hom](F,A)$
+#! @Returns a morphism in $\mathrm{Hom}(F,A)$
 #! @Arguments A
 @DeclareAttribute( "CoverByFreeModule",
                   IsLeftOrRightPresentation );

@@ -268,7 +268,7 @@ end );
 ## list of coefficients, same length as list of morphisms: [ c_1, ..., c_n ].
 ## non of the c_i must be zero.
 ##
-## Interpreation: formal linear combination Sum_[i == 1]^n c_i * alpha_i
+## Interpreation: formal linear combination Sum_{i == 1}^n c_i * alpha_i
 ##
 ## Reason for sorting:
 ## this gives a normal form, which makes the congruence decision possible

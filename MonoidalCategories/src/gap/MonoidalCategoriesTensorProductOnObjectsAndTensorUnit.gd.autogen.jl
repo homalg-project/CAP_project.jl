@@ -32,8 +32,8 @@ DeclareGlobalVariable( "MONOIDAL_CATEGORIES_BASIC_METHOD_NAME_RECORD" );
 
 ##
 #! @Description
-#! The argument is a category $\mathbf[C]$.
-#! The output is the tensor unit $1$ of $\mathbf[C]$.
+#! The argument is a category $\mathbf{C}$.
+#! The output is the tensor unit $1$ of $\mathbf{C}$.
 #! @Returns an object
 #! @Arguments C
 @DeclareAttribute( "TensorUnit",

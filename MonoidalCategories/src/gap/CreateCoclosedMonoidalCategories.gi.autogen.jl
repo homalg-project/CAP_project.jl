@@ -68,7 +68,7 @@
     
     Add( L, [ "tensor product", key_val_rec.tensorSproduct ] );
     Add( L, [ "cohom tensor", key_val_rec.cohom_tensor ] );
-    Add( L, [ "\\underline[coHom]", key_val_rec.coHom ] );
+    Add( L, [ "\\underline{coHom}", key_val_rec.coHom ] );
     
     if (@IsBound( key_val_rec.replace ))
         Append( L, key_val_rec.replace );

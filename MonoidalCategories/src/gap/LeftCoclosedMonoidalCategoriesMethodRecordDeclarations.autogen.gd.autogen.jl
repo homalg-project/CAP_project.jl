@@ -16,7 +16,7 @@
 #! to the category for the basic operation `IsomorphismFromLeftCoDualObjectToLeftInternalCoHomFromTensorUnit`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromLeftCoDualObjectToLeftInternalCoHomFromTensorUnit](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromLeftCoDualObjectToLeftInternalCoHomFromTensorUnit}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromLeftCoDualObjectToLeftInternalCoHomFromTensorUnit",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `IsomorphismFromLeftInternalCoHomFromTensorUnitToLeftCoDualObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromLeftInternalCoHomFromTensorUnitToLeftCoDualObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromLeftInternalCoHomFromTensorUnitToLeftCoDualObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromLeftInternalCoHomFromTensorUnitToLeftCoDualObject",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `IsomorphismFromLeftInternalCoHomToObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromLeftInternalCoHomToObject](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromLeftInternalCoHomToObject}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromLeftInternalCoHomToObject",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `IsomorphismFromLeftInternalCoHomToObjectWithGivenLeftInternalCoHom`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[IsomorphismFromLeftInternalCoHomToObjectWithGivenLeftInternalCoHom](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{IsomorphismFromLeftInternalCoHomToObjectWithGivenLeftInternalCoHom}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromLeftInternalCoHomToObjectWithGivenLeftInternalCoHom",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `IsomorphismFromObjectToLeftInternalCoHom`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[IsomorphismFromObjectToLeftInternalCoHom](a)$.
+#! $F: ( a ) \mapsto \mathtt{IsomorphismFromObjectToLeftInternalCoHom}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromObjectToLeftInternalCoHom",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `IsomorphismFromObjectToLeftInternalCoHomWithGivenLeftInternalCoHom`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[IsomorphismFromObjectToLeftInternalCoHomWithGivenLeftInternalCoHom](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{IsomorphismFromObjectToLeftInternalCoHomWithGivenLeftInternalCoHom}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromObjectToLeftInternalCoHomWithGivenLeftInternalCoHom",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `LeftCoDualOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[LeftCoDualOnMorphisms](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{LeftCoDualOnMorphisms}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoDualOnMorphisms",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `LeftCoDualOnMorphismsWithGivenLeftCoDuals`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, r ) \mapsto \mathtt[LeftCoDualOnMorphismsWithGivenLeftCoDuals](s, alpha, r)$.
+#! $F: ( s, alpha, r ) \mapsto \mathtt{LeftCoDualOnMorphismsWithGivenLeftCoDuals}(s, alpha, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoDualOnMorphismsWithGivenLeftCoDuals",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `LeftCoDualOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[LeftCoDualOnObjects](a)$.
+#! $F: ( a ) \mapsto \mathtt{LeftCoDualOnObjects}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoDualOnObjects",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `LeftCoDualityTensorProductCompatibilityMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[LeftCoDualityTensorProductCompatibilityMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{LeftCoDualityTensorProductCompatibilityMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoDualityTensorProductCompatibilityMorphism",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `LeftCoDualityTensorProductCompatibilityMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[LeftCoDualityTensorProductCompatibilityMorphismWithGivenObjects](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{LeftCoDualityTensorProductCompatibilityMorphismWithGivenObjects}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoDualityTensorProductCompatibilityMorphismWithGivenObjects",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalCoevaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[LeftCoclosedMonoidalCoevaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{LeftCoclosedMonoidalCoevaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalCoevaluationMorphism",
@@ -244,7 +244,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalCoevaluationMorphismWithGivenSource`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, s ) \mapsto \mathtt[LeftCoclosedMonoidalCoevaluationMorphismWithGivenSource](a, b, s)$.
+#! $F: ( a, b, s ) \mapsto \mathtt{LeftCoclosedMonoidalCoevaluationMorphismWithGivenSource}(a, b, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalCoevaluationMorphismWithGivenSource",
@@ -263,7 +263,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalEvaluationForLeftCoDual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[LeftCoclosedMonoidalEvaluationForLeftCoDual](a)$.
+#! $F: ( a ) \mapsto \mathtt{LeftCoclosedMonoidalEvaluationForLeftCoDual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalEvaluationForLeftCoDual",
@@ -282,7 +282,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalEvaluationForLeftCoDualWithGivenTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, r ) \mapsto \mathtt[LeftCoclosedMonoidalEvaluationForLeftCoDualWithGivenTensorProduct](s, a, r)$.
+#! $F: ( s, a, r ) \mapsto \mathtt{LeftCoclosedMonoidalEvaluationForLeftCoDualWithGivenTensorProduct}(s, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalEvaluationForLeftCoDualWithGivenTensorProduct",
@@ -301,7 +301,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalEvaluationMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[LeftCoclosedMonoidalEvaluationMorphism](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{LeftCoclosedMonoidalEvaluationMorphism}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalEvaluationMorphism",
@@ -320,7 +320,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalEvaluationMorphismWithGivenRange`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, r ) \mapsto \mathtt[LeftCoclosedMonoidalEvaluationMorphismWithGivenRange](a, b, r)$.
+#! $F: ( a, b, r ) \mapsto \mathtt{LeftCoclosedMonoidalEvaluationMorphismWithGivenRange}(a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalEvaluationMorphismWithGivenRange",
@@ -339,7 +339,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalLambdaElimination`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, alpha ) \mapsto \mathtt[LeftCoclosedMonoidalLambdaElimination](a, b, alpha)$.
+#! $F: ( a, b, alpha ) \mapsto \mathtt{LeftCoclosedMonoidalLambdaElimination}(a, b, alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalLambdaElimination",
@@ -358,7 +358,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalLambdaIntroduction`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[LeftCoclosedMonoidalLambdaIntroduction](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{LeftCoclosedMonoidalLambdaIntroduction}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalLambdaIntroduction",
@@ -377,7 +377,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalPostCoComposeMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[LeftCoclosedMonoidalPostCoComposeMorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{LeftCoclosedMonoidalPostCoComposeMorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalPostCoComposeMorphism",
@@ -396,7 +396,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalPostCoComposeMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[LeftCoclosedMonoidalPostCoComposeMorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{LeftCoclosedMonoidalPostCoComposeMorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalPostCoComposeMorphismWithGivenObjects",
@@ -415,7 +415,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalPreCoComposeMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b, c ) \mapsto \mathtt[LeftCoclosedMonoidalPreCoComposeMorphism](a, b, c)$.
+#! $F: ( a, b, c ) \mapsto \mathtt{LeftCoclosedMonoidalPreCoComposeMorphism}(a, b, c)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalPreCoComposeMorphism",
@@ -434,7 +434,7 @@
 #! to the category for the basic operation `LeftCoclosedMonoidalPreCoComposeMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, c, r ) \mapsto \mathtt[LeftCoclosedMonoidalPreCoComposeMorphismWithGivenObjects](s, a, b, c, r)$.
+#! $F: ( s, a, b, c, r ) \mapsto \mathtt{LeftCoclosedMonoidalPreCoComposeMorphismWithGivenObjects}(s, a, b, c, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftCoclosedMonoidalPreCoComposeMorphismWithGivenObjects",
@@ -453,7 +453,7 @@
 #! to the category for the basic operation `LeftInternalCoHomOnMorphisms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha, beta ) \mapsto \mathtt[LeftInternalCoHomOnMorphisms](alpha, beta)$.
+#! $F: ( alpha, beta ) \mapsto \mathtt{LeftInternalCoHomOnMorphisms}(alpha, beta)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftInternalCoHomOnMorphisms",
@@ -472,7 +472,7 @@
 #! to the category for the basic operation `LeftInternalCoHomOnMorphismsWithGivenLeftInternalCoHoms`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, alpha, beta, r ) \mapsto \mathtt[LeftInternalCoHomOnMorphismsWithGivenLeftInternalCoHoms](s, alpha, beta, r)$.
+#! $F: ( s, alpha, beta, r ) \mapsto \mathtt{LeftInternalCoHomOnMorphismsWithGivenLeftInternalCoHoms}(s, alpha, beta, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftInternalCoHomOnMorphismsWithGivenLeftInternalCoHoms",
@@ -491,7 +491,7 @@
 #! to the category for the basic operation `LeftInternalCoHomOnObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[LeftInternalCoHomOnObjects](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{LeftInternalCoHomOnObjects}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftInternalCoHomOnObjects",
@@ -510,7 +510,7 @@
 #! to the category for the basic operation `LeftInternalCoHomTensorProductCompatibilityMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( list ) \mapsto \mathtt[LeftInternalCoHomTensorProductCompatibilityMorphism](list)$.
+#! $F: ( list ) \mapsto \mathtt{LeftInternalCoHomTensorProductCompatibilityMorphism}(list)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftInternalCoHomTensorProductCompatibilityMorphism",
@@ -529,7 +529,7 @@
 #! to the category for the basic operation `LeftInternalCoHomTensorProductCompatibilityMorphismWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( source, list, range ) \mapsto \mathtt[LeftInternalCoHomTensorProductCompatibilityMorphismWithGivenObjects](source, list, range)$.
+#! $F: ( source, list, range ) \mapsto \mathtt{LeftInternalCoHomTensorProductCompatibilityMorphismWithGivenObjects}(source, list, range)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftInternalCoHomTensorProductCompatibilityMorphismWithGivenObjects",
@@ -548,7 +548,7 @@
 #! to the category for the basic operation `LeftInternalCoHomToTensorProductAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, c, f ) \mapsto \mathtt[LeftInternalCoHomToTensorProductAdjunctMorphism](a, c, f)$.
+#! $F: ( a, c, f ) \mapsto \mathtt{LeftInternalCoHomToTensorProductAdjunctMorphism}(a, c, f)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftInternalCoHomToTensorProductAdjunctMorphism",
@@ -567,7 +567,7 @@
 #! to the category for the basic operation `LeftInternalCoHomToTensorProductAdjunctMorphismWithGivenTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, c, f, t ) \mapsto \mathtt[LeftInternalCoHomToTensorProductAdjunctMorphismWithGivenTensorProduct](a, c, f, t)$.
+#! $F: ( a, c, f, t ) \mapsto \mathtt{LeftInternalCoHomToTensorProductAdjunctMorphismWithGivenTensorProduct}(a, c, f, t)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddLeftInternalCoHomToTensorProductAdjunctMorphismWithGivenTensorProduct",
@@ -586,7 +586,7 @@
 #! to the category for the basic operation `MorphismFromLeftCoBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismFromLeftCoBidual](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismFromLeftCoBidual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromLeftCoBidual",
@@ -605,7 +605,7 @@
 #! to the category for the basic operation `MorphismFromLeftCoBidualWithGivenLeftCoBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, s ) \mapsto \mathtt[MorphismFromLeftCoBidualWithGivenLeftCoBidual](a, s)$.
+#! $F: ( a, s ) \mapsto \mathtt{MorphismFromLeftCoBidualWithGivenLeftCoBidual}(a, s)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromLeftCoBidualWithGivenLeftCoBidual",
@@ -624,7 +624,7 @@
 #! to the category for the basic operation `MorphismFromLeftInternalCoHomToTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[MorphismFromLeftInternalCoHomToTensorProduct](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{MorphismFromLeftInternalCoHomToTensorProduct}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromLeftInternalCoHomToTensorProduct",
@@ -643,7 +643,7 @@
 #! to the category for the basic operation `MorphismFromLeftInternalCoHomToTensorProductWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[MorphismFromLeftInternalCoHomToTensorProductWithGivenObjects](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{MorphismFromLeftInternalCoHomToTensorProductWithGivenObjects}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromLeftInternalCoHomToTensorProductWithGivenObjects",
@@ -662,7 +662,7 @@
 #! to the category for the basic operation `TensorProductToLeftInternalCoHomAdjunctMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c, g ) \mapsto \mathtt[TensorProductToLeftInternalCoHomAdjunctMorphism](b, c, g)$.
+#! $F: ( b, c, g ) \mapsto \mathtt{TensorProductToLeftInternalCoHomAdjunctMorphism}(b, c, g)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductToLeftInternalCoHomAdjunctMorphism",
@@ -681,7 +681,7 @@
 #! to the category for the basic operation `TensorProductToLeftInternalCoHomAdjunctMorphismWithGivenLeftInternalCoHom`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( b, c, g, i ) \mapsto \mathtt[TensorProductToLeftInternalCoHomAdjunctMorphismWithGivenLeftInternalCoHom](b, c, g, i)$.
+#! $F: ( b, c, g, i ) \mapsto \mathtt{TensorProductToLeftInternalCoHomAdjunctMorphismWithGivenLeftInternalCoHom}(b, c, g, i)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddTensorProductToLeftInternalCoHomAdjunctMorphismWithGivenLeftInternalCoHom",
@@ -700,7 +700,7 @@
 #! to the category for the basic operation `UniversalPropertyOfLeftCoDual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( t, a, alpha ) \mapsto \mathtt[UniversalPropertyOfLeftCoDual](t, a, alpha)$.
+#! $F: ( t, a, alpha ) \mapsto \mathtt{UniversalPropertyOfLeftCoDual}(t, a, alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddUniversalPropertyOfLeftCoDual",

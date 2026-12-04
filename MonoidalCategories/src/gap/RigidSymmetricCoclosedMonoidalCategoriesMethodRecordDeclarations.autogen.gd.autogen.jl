@@ -16,7 +16,7 @@
 #! to the category for the basic operation `CoRankMorphism`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CoRankMorphism](a)$.
+#! $F: ( a ) \mapsto \mathtt{CoRankMorphism}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoRankMorphism",
@@ -35,7 +35,7 @@
 #! to the category for the basic operation `CoTraceMap`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( alpha ) \mapsto \mathtt[CoTraceMap](alpha)$.
+#! $F: ( alpha ) \mapsto \mathtt{CoTraceMap}(alpha)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoTraceMap",
@@ -54,7 +54,7 @@
 #! to the category for the basic operation `CoclosedCoevaluationForCoDual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[CoclosedCoevaluationForCoDual](a)$.
+#! $F: ( a ) \mapsto \mathtt{CoclosedCoevaluationForCoDual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoclosedCoevaluationForCoDual",
@@ -73,7 +73,7 @@
 #! to the category for the basic operation `CoclosedCoevaluationForCoDualWithGivenTensorProduct`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, r ) \mapsto \mathtt[CoclosedCoevaluationForCoDualWithGivenTensorProduct](s, a, r)$.
+#! $F: ( s, a, r ) \mapsto \mathtt{CoclosedCoevaluationForCoDualWithGivenTensorProduct}(s, a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddCoclosedCoevaluationForCoDualWithGivenTensorProduct",
@@ -92,7 +92,7 @@
 #! to the category for the basic operation `InternalCoHomTensorProductCompatibilityMorphismInverse`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( list ) \mapsto \mathtt[InternalCoHomTensorProductCompatibilityMorphismInverse](list)$.
+#! $F: ( list ) \mapsto \mathtt{InternalCoHomTensorProductCompatibilityMorphismInverse}(list)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInternalCoHomTensorProductCompatibilityMorphismInverse",
@@ -111,7 +111,7 @@
 #! to the category for the basic operation `InternalCoHomTensorProductCompatibilityMorphismInverseWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( source, list, range ) \mapsto \mathtt[InternalCoHomTensorProductCompatibilityMorphismInverseWithGivenObjects](source, list, range)$.
+#! $F: ( source, list, range ) \mapsto \mathtt{InternalCoHomTensorProductCompatibilityMorphismInverseWithGivenObjects}(source, list, range)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddInternalCoHomTensorProductCompatibilityMorphismInverseWithGivenObjects",
@@ -130,7 +130,7 @@
 #! to the category for the basic operation `IsomorphismFromInternalCoHomToTensorProductWithCoDualObject`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[IsomorphismFromInternalCoHomToTensorProductWithCoDualObject](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{IsomorphismFromInternalCoHomToTensorProductWithCoDualObject}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromInternalCoHomToTensorProductWithCoDualObject",
@@ -149,7 +149,7 @@
 #! to the category for the basic operation `IsomorphismFromTensorProductWithCoDualObjectToInternalCoHom`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[IsomorphismFromTensorProductWithCoDualObjectToInternalCoHom](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{IsomorphismFromTensorProductWithCoDualObjectToInternalCoHom}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddIsomorphismFromTensorProductWithCoDualObjectToInternalCoHom",
@@ -168,7 +168,7 @@
 #! to the category for the basic operation `MorphismFromTensorProductToInternalCoHom`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, b ) \mapsto \mathtt[MorphismFromTensorProductToInternalCoHom](a, b)$.
+#! $F: ( a, b ) \mapsto \mathtt{MorphismFromTensorProductToInternalCoHom}(a, b)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromTensorProductToInternalCoHom",
@@ -187,7 +187,7 @@
 #! to the category for the basic operation `MorphismFromTensorProductToInternalCoHomWithGivenObjects`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( s, a, b, r ) \mapsto \mathtt[MorphismFromTensorProductToInternalCoHomWithGivenObjects](s, a, b, r)$.
+#! $F: ( s, a, b, r ) \mapsto \mathtt{MorphismFromTensorProductToInternalCoHomWithGivenObjects}(s, a, b, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismFromTensorProductToInternalCoHomWithGivenObjects",
@@ -206,7 +206,7 @@
 #! to the category for the basic operation `MorphismToCoBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a ) \mapsto \mathtt[MorphismToCoBidual](a)$.
+#! $F: ( a ) \mapsto \mathtt{MorphismToCoBidual}(a)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismToCoBidual",
@@ -225,7 +225,7 @@
 #! to the category for the basic operation `MorphismToCoBidualWithGivenCoBidual`.
 #! Optionally, a weight (default: 100) can be specified which should roughly correspond
 #! to the computational complexity of the function (lower weight == less complex == faster execution).
-#! $F: ( a, r ) \mapsto \mathtt[MorphismToCoBidualWithGivenCoBidual](a, r)$.
+#! $F: ( a, r ) \mapsto \mathtt{MorphismToCoBidualWithGivenCoBidual}(a, r)$.
 #! @Returns nothing
 #! @Arguments C, F
 @DeclareOperation( "AddMorphismToCoBidualWithGivenCoBidual",

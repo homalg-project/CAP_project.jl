@@ -14,7 +14,7 @@
 #! The output is true if the zigzag rule
 #! $L(b) \to (LRL)(b) \to L(b) == id_b$ is satisfied for
 #! * $L == a \otimes -$,
-#! * $R == \mathrm[Hom](a, -)$.
+#! * $R == \mathrm{Hom}(a, -)$.
 #! @Returns a boolean
 #! @Arguments cat, a, b
 @DeclareOperation( "TestZigzagOfClosedMonoidalRightTensorProduct",
@@ -26,7 +26,7 @@
 #! The output is true if the zigzag rule
 #! $R(b) \to (RLR)(b) \to R(b) == id_b$ is satisfied for
 #! * $L == a \otimes -$,
-#! * $R == \mathrm[Hom](a, -)$.
+#! * $R == \mathrm{Hom}(a, -)$.
 #! @Returns a boolean
 #! @Arguments cat, a, b
 @DeclareOperation( "TestZigzagOfClosedMonoidalRightInternalHom",
@@ -38,7 +38,7 @@
 #! The output is true if the zigzag rule
 #! $L(b) \to (LRL)(b) \to L(b) == id_b$ is satisfied for
 #! * $L == - \otimes a$,
-#! * $R == \mathrm[Hom](a, -)$.
+#! * $R == \mathrm{Hom}(a, -)$.
 #! @Returns a boolean
 #! @Arguments cat, a, b
 @DeclareOperation( "TestZigzagOfClosedMonoidalLeftTensorProduct",
@@ -50,7 +50,7 @@
 #! The output is true if the zigzag rule
 #! $R(b) \to (RLR)(b) \to R(b) == id_b$ is satisfied for
 #! * $L == - \otimes a$,
-#! * $R == \mathrm[Hom](a, -)$.
+#! * $R == \mathrm{Hom}(a, -)$.
 #! @Returns a boolean
 #! @Arguments cat, a, b
 @DeclareOperation( "TestZigzagOfClosedMonoidalLeftInternalHom",
@@ -64,8 +64,8 @@
 #! * a morphism $\beta: c \rightarrow d$
 #! * a morphism $\gamma: a \otimes b \rightarrow 1$
 #! * a morphism $\delta: c \otimes d \rightarrow 1$
-#! * a morphism $\epsilon: 1 \rightarrow \mathrm[Hom](a,b)$
-#! * a morphism $\zeta: 1 \rightarrow \mathrm[Hom](c,d)$
+#! * a morphism $\epsilon: 1 \rightarrow \mathrm{Hom}(a,b)$
+#! * a morphism $\zeta: 1 \rightarrow \mathrm{Hom}(c,d)$
 #! This function checks for every operation
 #! declared in ClosedMonoidalCategories.gd
 #! if it is computable in the CAP category $cat$.

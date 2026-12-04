@@ -26,7 +26,7 @@ julia> chi = Lift( f, g )
 |3| → |4|
 
 julia> Display( chi )
-[ 1, 2, 3 ] ⱶ[ 2, 2, 3 ]→ [ 1,..., 4 ]
+{ 1, 2, 3 } ⱶ[ 2, 2, 3 ]→ { 1,..., 4 }
 
 julia> PreCompose( Lift( f, g ), g ) == f
 true

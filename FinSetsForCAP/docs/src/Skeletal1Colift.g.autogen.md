@@ -38,7 +38,7 @@ julia> chi = Colift( f, g )
 |4| → |5|
 
 julia> Display( chi )
-[ 1,..., 4 ] ⱶ[ 4, 5, 5, 1 ]→ [ 1,..., 5 ]
+{ 1,..., 4 } ⱶ[ 4, 5, 5, 1 ]→ { 1,..., 5 }
 
 julia> PreCompose( f, Colift( f, g ) ) == g
 true

@@ -23,7 +23,7 @@ julia> f = CoastrictionToImage( phi )
 |3| → |2|
 
 julia> Display( f )
-[ 1, 2, 3 ] ⱶ[ 2, 1, 1 ]→ [ 1, 2 ]
+{ 1, 2, 3 } ⱶ[ 2, 1, 1 ]→ { 1, 2 }
 
 julia> IsWellDefined( f )
 true
@@ -53,7 +53,7 @@ julia> pi = CoastrictionToImage( phi )
 |4| → |3|
 
 julia> Display( pi )
-[ 1,..., 4 ] ⱶ[ 3, 1, 2, 1 ]→ [ 1, 2, 3 ]
+{ 1,..., 4 } ⱶ[ 3, 1, 2, 1 ]→ { 1, 2, 3 }
 
 julia> IsWellDefined( pi )
 true

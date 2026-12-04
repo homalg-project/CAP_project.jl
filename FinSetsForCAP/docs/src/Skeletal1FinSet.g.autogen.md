@@ -11,7 +11,7 @@ julia> m = FinSet1( 7 )
 |7|
 
 julia> Display( m )
-[ 1,..., 7 ]
+{ 1,..., 7 }
 
 julia> IsWellDefined( m )
 true

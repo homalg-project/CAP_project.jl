@@ -23,7 +23,7 @@ julia> IsWellDefined( phi )
 true
 
 julia> Display( phi )
-[ 0, 1, 2 ] ⱶ[ 6, 4, 4 ]→ [ 0,..., 6 ]
+{ 0, 1, 2 } ⱶ[ 6, 4, 4 ]→ { 0,..., 6 }
 
 julia> StringGAP( phi )
 "MapOfFinSets( SkeletalFinSets, FinSet( SkeletalFinSets, 3 ), [ 6, 4, 4 ], FinSet( SkeletalFinSets, 7 ) )"
@@ -48,6 +48,6 @@ julia> IsWellDefined( phi )
 true
 
 julia> Display( phi )
-[ 0, 1, 2 ] ⱶ[ 6, 4, 4 ]→ [ 0,..., 6 ]
+{ 0, 1, 2 } ⱶ[ 6, 4, 4 ]→ { 0,..., 6 }
 
 ```

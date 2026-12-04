@@ -23,7 +23,7 @@ julia> tauN = EmbeddingOfPseudoComplementSubobject( iotaN )
 |4| ↪ |7|
 
 julia> Display( tauN )
-[ 1,..., 4 ] ⱶ[ 1, 4, 6, 7 ]→ [ 1,..., 7 ]
+{ 1,..., 4 } ⱶ[ 1, 4, 6, 7 ]→ { 1,..., 7 }
 
 julia> L = FinSet1( 4 )
 |4|
@@ -38,7 +38,7 @@ julia> iotaNiL = EmbeddingOfIntersectionSubobject( iotaN, iotaL )
 |2| ↪ |7|
 
 julia> Display( iotaNiL )
-[ 1, 2 ] ⱶ[ 2, 5 ]→ [ 1,..., 7 ]
+{ 1, 2 } ⱶ[ 2, 5 ]→ { 1,..., 7 }
 
 julia> NUL = UnionSubobject( iotaN, iotaL )
 |5|
@@ -47,7 +47,7 @@ julia> iotaNuL = EmbeddingOfUnionSubobject( iotaN, iotaL )
 |5| → |7|
 
 julia> Display( iotaNuL )
-[ 1,..., 5 ] ⱶ[ 2, 3, 4, 5, 7 ]→ [ 1,..., 7 ]
+{ 1,..., 5 } ⱶ[ 2, 3, 4, 5, 7 ]→ { 1,..., 7 }
 
 julia> NPL = RelativePseudoComplementSubobject( iotaN, iotaL )
 |6|
@@ -56,6 +56,6 @@ julia> iotaNpL = EmbeddingOfRelativePseudoComplementSubobject( iotaN, iotaL )
 |6| ↪ |7|
 
 julia> Display( iotaNpL )
-[ 1,..., 6 ] ⱶ[ 1, 2, 4, 5, 6, 7 ]→ [ 1,..., 7 ]
+{ 1,..., 6 } ⱶ[ 1, 2, 4, 5, 6, 7 ]→ { 1,..., 7 }
 
 ```

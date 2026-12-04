@@ -19,7 +19,7 @@ julia> Display( ExactCoverWithGlobalElements( L ) )
 julia> g = ExactCoverWithGlobalElements( M );
 
 julia> Display( g )
-[ [ 1 ] ⱶ[ 1 ]→ [ 1, 2 ], [ 1 ] ⱶ[ 2 ]→ [ 1, 2 ] ]
+[ { 1 } ⱶ[ 1 ]→ { 1, 2 }, { 1 } ⱶ[ 2 ]→ { 1, 2 } ]
 
 julia> IsOne( UniversalMorphismFromCoproduct( g ) )
 true

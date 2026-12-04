@@ -20,6 +20,6 @@ julia> pi = ImageEmbedding( phi )
 |2| → |7|
 
 julia> Display( pi )
-[ 0, 1 ] ⱶ[ 4, 6 ]→ [ 0,..., 6 ]
+{ 0, 1 } ⱶ[ 4, 6 ]→ { 0,..., 6 }
 
 ```

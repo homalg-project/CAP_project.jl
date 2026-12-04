@@ -31,7 +31,7 @@ julia> iota = EmbeddingOfEqualizer( D )
 |2| → |5|
 
 julia> Display( iota )
-[ 1, 2 ] ⱶ[ 1, 5 ]→ [ 1,..., 5 ]
+{ 1, 2 } ⱶ[ 1, 5 ]→ { 1,..., 5 }
 
 julia> phi = MapOfFinSets( FinSet1( 2 ), [ 5, 1 ], S );
 
@@ -45,7 +45,7 @@ julia> IsWellDefined( psi )
 true
 
 julia> Display( psi )
-[ 1, 2 ] ⱶ[ 2, 1 ]→ [ 1, 2 ]
+{ 1, 2 } ⱶ[ 2, 1 ]→ { 1, 2 }
 
 julia> PreCompose( psi, iota ) == phi
 true
@@ -59,6 +59,6 @@ julia> psi = EmbeddingOfEqualizer( D )
 |3| → |5|
 
 julia> Display( psi )
-[ 1, 2, 3 ] ⱶ[ 1, 4, 5 ]→ [ 1,..., 5 ]
+{ 1, 2, 3 } ⱶ[ 1, 4, 5 ]→ { 1,..., 5 }
 
 ```

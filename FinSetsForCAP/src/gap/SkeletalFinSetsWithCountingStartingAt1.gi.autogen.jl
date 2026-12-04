@@ -446,14 +446,14 @@ end );
     if (l == 0)
         return "∅";
     elseif (l == 1)
-        return "[ 1 ]";
+        return "{ 1 }";
     elseif (l == 2)
-        return "[ 1, 2 ]";
+        return "{ 1, 2 }";
     elseif (l == 3)
-        return "[ 1, 2, 3 ]";
+        return "{ 1, 2, 3 }";
     end;
     
-    return @Concatenation( "[ 1,..., ", StringGAP( l ), " ]" );
+    return @Concatenation( "{ 1,..., ", StringGAP( l ), " }" );
     
 end );
 

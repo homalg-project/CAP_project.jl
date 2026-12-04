@@ -26,6 +26,6 @@ julia> alpha = PreCompose( psi, phi )
 |3| → |7|
 
 julia> Display( alpha )
-[ 0, 1, 2 ] ⱶ[ 3, 2, 5 ]→ [ 0,..., 6 ]
+{ 0, 1, 2 } ⱶ[ 3, 2, 5 ]→ { 0,..., 6 }
 
 ```

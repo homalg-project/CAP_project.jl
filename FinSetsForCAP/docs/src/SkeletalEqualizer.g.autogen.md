@@ -2,8 +2,6 @@
 ```jldoctest SkeletalEqualizer.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalEqualizer.g
-
 julia> true
 true
 

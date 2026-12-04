@@ -2,8 +2,6 @@
 ```jldoctest Skeletal1SingletonMorphism.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Skeletal1SingletonMorphism.g
-
 julia> true
 true
 

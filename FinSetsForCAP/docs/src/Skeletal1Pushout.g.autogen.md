@@ -2,8 +2,6 @@
 ```jldoctest Skeletal1Pushout.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Skeletal1Pushout.g
-
 julia> true
 true
 
@@ -50,8 +48,6 @@ julia> Display( pi2 )
 ```jldoctest Skeletal1Pushout.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Skeletal1Pushout.g
-
 julia> true
 true
 
@@ -79,8 +75,6 @@ true
 
 ```jldoctest Skeletal1Pushout.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
-
-julia> # extracted from examples/Skeletal1Pushout.g
 
 julia> true
 true

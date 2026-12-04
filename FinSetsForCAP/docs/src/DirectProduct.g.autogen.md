@@ -2,8 +2,6 @@
 ```jldoctest DirectProduct.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/DirectProduct.g
-
 julia> true
 true
 

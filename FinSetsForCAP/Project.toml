@@ -6,12 +6,12 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's FinSetsForCAP v2026.11-03
-version = "0.4.0"
+# Transpiled from GAP's FinSetsForCAP v2026.12-02
+version = "0.4.1"
 
-# Current dependencies of GAP's FinSetsForCAP v2026.11-03
+# Current dependencies of GAP's FinSetsForCAP v2026.12-02
 # NeededOtherPackages:
-#   CAP >= 2026.06-01
+#   CAP >= 2026.12-03
 #   MonoidalCategories >= 2026.06-01
 #   CartesianCategories >= 2026.06-01
 #   Toposes >= 2024.03-04
@@ -29,7 +29,7 @@ Toposes = "36a15fe6-6211-457f-8fdb-aa2e0d2f3052"
 
 [compat]
 julia = "1.11"
-CAP = "~0.8.3"
+CAP = "~0.8.26"
 MonoidalCategories = "0.3"
 CartesianCategories = "0.4"
 Toposes = "0.1"

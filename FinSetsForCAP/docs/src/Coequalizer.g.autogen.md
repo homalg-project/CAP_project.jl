@@ -2,8 +2,6 @@
 ```jldoctest Coequalizer.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Coequalizer.g
-
 julia> true
 true
 

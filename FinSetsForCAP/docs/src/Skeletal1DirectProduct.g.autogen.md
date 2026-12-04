@@ -2,8 +2,6 @@
 ```jldoctest Skeletal1DirectProduct.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Skeletal1DirectProduct.g
-
 julia> true
 true
 

@@ -2,8 +2,6 @@
 ```jldoctest SkeletalFiberProduct.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalFiberProduct.g
-
 julia> true
 true
 

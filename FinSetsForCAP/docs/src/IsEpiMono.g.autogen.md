@@ -2,8 +2,6 @@
 ```jldoctest IsEpiMono.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/IsEpiMono.g
-
 julia> true
 true
 

@@ -2,8 +2,6 @@
 ```jldoctest SkeletalMonoEpi.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalMonoEpi.g
-
 julia> true
 true
 

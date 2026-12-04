@@ -2,8 +2,6 @@
 ```jldoctest Skeletal1MorphismsOfExternalHom.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Skeletal1MorphismsOfExternalHom.g
-
 julia> true
 true
 

@@ -2,8 +2,6 @@
 ```jldoctest SkeletalSubobjectClassifier.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalSubobjectClassifier.g
-
 julia> true
 true
 

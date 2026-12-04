@@ -2,8 +2,6 @@
 ```jldoctest ImageObject.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/ImageObject.g
-
 julia> true
 true
 

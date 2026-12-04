@@ -2,8 +2,6 @@
 ```jldoctest Skeletal1CartesianLambdaIntroduction.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/Skeletal1CartesianLambdaIntroduction.g
-
 julia> true
 true
 

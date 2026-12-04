@@ -2,8 +2,6 @@
 ```jldoctest SkeletalInitialTerminal.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/SkeletalInitialTerminal.g
-
 julia> true
 true
 

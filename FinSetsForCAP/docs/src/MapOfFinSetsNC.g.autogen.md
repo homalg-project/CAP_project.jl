@@ -2,8 +2,6 @@
 ```jldoctest MapOfFinSetsNC.g
 julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, FinSetsForCAP
 
-julia> # extracted from examples/doc/MapOfFinSetsNC.g
-
 julia> true
 true
 

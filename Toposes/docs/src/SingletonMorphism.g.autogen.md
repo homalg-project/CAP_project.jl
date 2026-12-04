@@ -15,7 +15,7 @@ julia> sa = SingletonMorphism( a )
 |3| ↪ |8|
 
 julia> Display( sa )
-[ 0, 1, 2 ] ⱶ[ 1, 2, 4 ]→ [ 0,..., 7 ]
+{ 0, 1, 2 } ⱶ[ 1, 2, 4 ]→ { 0,..., 7 }
 
 julia> sa == UpperSegmentOfRelation( a, a, CartesianDiagonal( a, 2 ) )
 true

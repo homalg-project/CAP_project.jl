@@ -543,7 +543,7 @@ AddDerivationToCAP( LowerSegmentOfRelationWithGivenRange,
     
 end );
 
-## the currying []: a ↪ Ωᵃ of the classifying morphism of the diagonal relation Δ ⊆ a × a
+## the currying {}: a ↪ Ωᵃ of the classifying morphism of the diagonal relation Δ ⊆ a × a
 AddDerivationToCAP( SingletonMorphismWithGivenPowerObject,
         "",
         [ [ CartesianDiagonal, 1 ],
@@ -555,7 +555,7 @@ AddDerivationToCAP( SingletonMorphismWithGivenPowerObject,
     ## Δ: a → a × a
     Delta = CartesianDiagonal( cat, a, 2 );
     
-    ## []: a ↪ Ωᵃ
+    ## {}: a ↪ Ωᵃ
     singleton_morphism = LowerSegmentOfRelationWithGivenRange( cat, a, a, Delta, Pa );
     
     #% CAP_JIT_DROP_NEXT_STATEMENT
@@ -1086,7 +1086,7 @@ AddDerivationToCAP( RightFiberMorphismWithGivenObjects,
     ## Ω
     Omega = SubobjectClassifier( cat );
     
-    ## ϵ_[B × C]; (B × C) × P(B × C) → Ω
+    ## ϵ_{B × C}; (B × C) × P(B × C) → Ω
     epsilon_BxC = PowerObjectRightEvaluationMorphismWithGivenObjects( cat,
                            BxCx_PBxC,
                            BxC,
@@ -1104,13 +1104,13 @@ AddDerivationToCAP( RightFiberMorphismWithGivenObjects,
                      PBxC,
                      BxCx_PBxC );
     
-    ## ϵ_[B × C]; B × (C × P(B × C)) → Ω
+    ## ϵ_{B × C}; B × (C × P(B × C)) → Ω
     epsilon_BxC_ = PreCompose( cat,
                             alpha,
                             epsilon_BxC );
     
     ## v: C × P(B × C) → PB, where
-    ## v(R, c) == π_C⁻¹(c) ∩ R == [ b ∈ B | (b,c) ∈ R ] ∈ PB
+    ## v(R, c) == π_C⁻¹(c) ∩ R == { b ∈ B | (b,c) ∈ R } ∈ PB
     return PRightTransposeMorphismWithGivenRange( cat,
                    B,
                    CxPBxC,
@@ -1149,7 +1149,7 @@ AddDerivationToCAP( LeftFiberMorphismWithGivenObjects,
     ## Ω
     Omega = SubobjectClassifier( cat );
     
-    ## ϵ_[B × C]; P(B × C) × (B × C) → Ω
+    ## ϵ_{B × C}; P(B × C) × (B × C) → Ω
     epsilon_BxC = PowerObjectLeftEvaluationMorphismWithGivenObjects( cat,
                            PBxC_xBxC,
                            BxC,
@@ -1167,13 +1167,13 @@ AddDerivationToCAP( LeftFiberMorphismWithGivenObjects,
                      C,
                      PBxC_xBxC );
     
-    ## ϵ_[B × C]; (P(B × C) × B) × C → Ω
+    ## ϵ_{B × C}; (P(B × C) × B) × C → Ω
     epsilon_BxC_ = PreCompose( cat,
                             alpha,
                             epsilon_BxC );
     
     ## v: P(B × C) × B → PC, where
-    ## v(R, b) == π_B⁻¹(b) ∩ R == [ c ∈ C | (b,c) ∈ R ] ∈ PC
+    ## v(R, b) == π_B⁻¹(b) ∩ R == { c ∈ C | (b,c) ∈ R } ∈ PC
     return PLeftTransposeMorphismWithGivenRange( cat,
                    PBxC_xB,
                    C,
@@ -1211,14 +1211,14 @@ CAP_INTERNAL_ADD_REPLACEMENTS_FOR_METHOD_RECORD(
                        [ PBxC, B ] );
     
     ## v: P(B × C) × B → PC, where
-    ## v(R, b) == π_B⁻¹(b) ∩ R == [ c ∈ C | (b,c) ∈ R ] ∈ PC
+    ## v(R, b) == π_B⁻¹(b) ∩ R == { c ∈ C | (b,c) ∈ R } ∈ PC
     v = LeftFiberMorphismWithGivenObjects( cat,
                  PBxC_xB,
                  B,
                  C,
                  PC );
     
-    ## []_C: C ↪ PC
+    ## {}_C: C ↪ PC
     sing = SingletonMorphismWithGivenPowerObject( cat,
                     C,
                     PC );
@@ -1233,7 +1233,7 @@ CAP_INTERNAL_ADD_REPLACEMENTS_FOR_METHOD_RECORD(
                        sigma );
     
     ## u: P(B × C) → PB, where
-    ## u(R) == [ b ∈ B | v(R, b) is a singleton ] ∈ PB,
+    ## u(R) == { b ∈ B | v(R, b) is a singleton } ∈ PB,
     ## i.e., u(R) is the set of base points b, over which R is a singleton
     return PLeftTransposeMorphismWithGivenRange( cat,
                    PBxC,
@@ -1269,7 +1269,7 @@ AddDerivationToCAP( ExponentialOnObjects,
     PBxC = PowerObject( cat, BxC );
     
     ## u: P(B × C) → PB, where
-    ## u(R) == [ b ∈ B | v(R, b) is a singleton ] ∈ PB,
+    ## u(R) == { b ∈ B | v(R, b) is a singleton } ∈ PB,
     ## i.e., u(R) is the set of base points b, over which R is a singleton
     u = SingletonSupportOfRelationsWithGivenObjects( cat,
                  PBxC,
@@ -1325,19 +1325,19 @@ AddDerivationToCAP( CartesianLeftEvaluationMorphismWithGivenSource,
                        PBxC_B );
     
     ## v: P(B × C) × B → PC, where
-    ## v(R, b) == π_B⁻¹(b) ∩ R == [ c ∈ C | (b,c) ∈ R ] ∈ PC
+    ## v(R, b) == π_B⁻¹(b) ∩ R == { c ∈ C | (b,c) ∈ R } ∈ PC
     v = LeftFiberMorphismWithGivenObjects( cat,
                  PBxC_xB,
                  B, C,
                  PC );
     
-    ## []_C: C ↪ PC
+    ## {}_C: C ↪ PC
     sing = SingletonMorphismWithGivenPowerObject( cat,
                     C,
                     PC );
     
     ## u: P(B × C) → PB, where
-    ## u(R) == [ b ∈ B | v(R, b) is a singleton ] ∈ PB,
+    ## u(R) == { b ∈ B | v(R, b) is a singleton } ∈ PB,
     ## i.e., u(R) is the set of base points b, over which R is a singleton
     u = SingletonSupportOfRelationsWithGivenObjects( cat,
                  PBxC,
@@ -1365,7 +1365,7 @@ AddDerivationToCAP( CartesianLeftEvaluationMorphismWithGivenSource,
     
     ## Cᴮ × B → C
     return LiftAlongMonomorphism( cat,
-                   ## []: C ↪ PC
+                   ## {}: C ↪ PC
                    sing,
                    ## Cᴮ × B → PC
                    PreCompose( cat,

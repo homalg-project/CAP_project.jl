@@ -76,7 +76,6 @@ jobs:
           PACKAGE: ${{ matrix.group.package }}
           DOCTEST_FILES: ${{ join(matrix.group.files, ',') }}
         run: |
-          make -C "$PACKAGE" install
           make -C "$PACKAGE" test
   
   update_subsplits:
@@ -90,10 +89,6 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Set up Julia
-        uses: julia-actions/setup-julia@v3
-        with:
-          version: '1.12'
       - name: Run update_subsplits script
         env:
           JULIA_SUBSPLIT_TOKEN: ${{ secrets.SUBSPLIT_PUSH_SECRET }}

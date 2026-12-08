@@ -6,7 +6,7 @@ authors = [
 ]
 
 # Transpiled from GAP's GeneralizedMorphismsForCAP v2026.12-01
-version = "0.1.2"
+version = "0.1.3"
 
 # Current dependencies of GAP's GeneralizedMorphismsForCAP v2026.12-01
 # NeededOtherPackages:

@@ -7,7 +7,7 @@ authors = [
 ]
 
 # Transpiled from GAP's FinSetsForCAP v2026.12-02
-version = "0.4.1"
+version = "0.4.2"
 
 # Current dependencies of GAP's FinSetsForCAP v2026.12-02
 # NeededOtherPackages:

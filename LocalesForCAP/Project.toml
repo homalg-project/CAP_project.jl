@@ -6,14 +6,14 @@ authors = [
 	"Tom Kuhmichel <tom.kuhmichel@student.uni-siegen.de>"
 ]
 
-# Transpiled from GAP's LocalesForCAP v2026.12-05
-version = "0.1.3"
+# Transpiled from GAP's LocalesForCAP v2026.12-07
+version = "0.1.4"
 
-# Current dependencies of GAP's LocalesForCAP v2026.12-05
+# Current dependencies of GAP's LocalesForCAP v2026.12-07
 # NeededOtherPackages:
 #   GAPDoc >= 1.5
 #   ToolsForHomalg >= 2021.12-02
-#   CAP >= 2026.12-05
+#   CAP >= 2026.12-12
 #   CompilerForCAP >= 2022.08-10
 #   MonoidalCategories >= 2026.06-01
 #   CartesianCategories >= 2026.06-01
@@ -34,7 +34,7 @@ Toposes = "36a15fe6-6211-457f-8fdb-aa2e0d2f3052"
 [extensions]
 
 [compat]
-CAP = "~0.8.26"
+CAP = "~0.8.28"
 CartesianCategories = "~0.4.4"
 MonoidalCategories = "~0.3.3"
 ToolsForCategoricalTowers = "~0.1.13"

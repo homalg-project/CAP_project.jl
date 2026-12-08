@@ -278,7 +278,6 @@ end );
                  ) );
     
     if (HasIsObjectFiniteCategory( C ) && IsObjectFiniteCategory( C ))
-        SetIsFinitelyGeneratedCategory( P, true );
         SetIsFiniteCategory( P, true );
     end;
     

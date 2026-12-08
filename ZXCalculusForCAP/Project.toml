@@ -6,7 +6,7 @@ authors = [
 ]
 
 # Transpiled from GAP's ZXCalculusForCAP v2026.11-01
-version = "0.2.21"
+version = "0.2.22"
 
 # Current dependencies of GAP's ZXCalculusForCAP v2026.11-01
 # NeededOtherPackages:

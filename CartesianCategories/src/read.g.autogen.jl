@@ -77,8 +77,6 @@ include( "gap/SymmetricCocartesianCategoriesDerivedMethods.gi.autogen.jl" );
 include( "gap/SymmetricCartesianCategoriesDerivedMethods_extra.gi.autogen.jl" );
 include( "gap/SymmetricCocartesianCategoriesDerivedMethods_extra.gi.autogen.jl" );
 
-
-
 include( "gap/CartesianClosedCategoriesDerivedMethods.gi.autogen.jl" );
 include( "gap/CartesianClosedCategoriesDerivedMethods_extra.gi.autogen.jl" );
 include( "gap/CocartesianCoclosedCategoriesDerivedMethods.gi.autogen.jl" );

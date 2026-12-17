@@ -38,8 +38,8 @@ The badge data is refreshed every hour by the [central release-status workflow][
 
 <!-- BEGIN FOOTER -->
 [html-img]: https://img.shields.io/badge/🔗%20HTML-stable-blue.svg
-[html-url]: https://homalg-project.github.io/CategoricalTowers/Toposes/doc/chap0_mj.html
+[html-url]: https://homalg-project.github.io/CAP_project/Toposes/doc/chap0_mj.html
 
 [pdf-img]: https://img.shields.io/badge/🔗%20PDF-stable-blue.svg
-[pdf-url]: https://homalg-project.github.io/CategoricalTowers/Toposes/download_pdf.html
+[pdf-url]: https://homalg-project.github.io/CAP_project/Toposes/download_pdf.html
 <!-- END FOOTER -->

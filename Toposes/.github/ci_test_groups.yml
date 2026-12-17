@@ -13,3 +13,5 @@ ci_test_groups:
       - PushoutComplement_SkeletalFinSets.g.autogen.md
       - RelativeTruthMorphisms.g.autogen.md
       - SingletonMorphism.g.autogen.md
+      - LeftFiberMorphism.g.autogen.md
+      - RightFiberMorphism.g.autogen.md

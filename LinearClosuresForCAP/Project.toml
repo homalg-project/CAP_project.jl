@@ -6,10 +6,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's LinearClosuresForCAP v2026.12-01
-version = "0.2.8"
+# Transpiled from GAP's LinearClosuresForCAP v2026.12-02
+version = "0.2.9"
 
-# Current dependencies of GAP's LinearClosuresForCAP v2026.12-01
+# Current dependencies of GAP's LinearClosuresForCAP v2026.12-02
 # NeededOtherPackages:
 #   CAP >= 2026.04-01
 #   GroupsAsCategoriesForCAP >= 2025.07-01
@@ -30,7 +30,7 @@ FinSetsForCAP = "0a079e9b-4bc2-44fe-a89b-7607e4464786"
 
 [compat]
 julia = "1.11"
-CAP = "0.7, 0.8"
+CAP = "0.7, 0.8, 0.9"
 LinearAlgebraForCAP = "0.2"
 AdditiveClosuresForCAP = "0.2"
 FinSetsForCAP = "0.3, 0.4"

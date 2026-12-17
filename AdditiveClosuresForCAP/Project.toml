@@ -8,10 +8,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's AdditiveClosuresForCAP v2026.12-01
-version = "0.2.11"
+# Transpiled from GAP's AdditiveClosuresForCAP v2026.12-02
+version = "0.2.12"
 
-# Current dependencies of GAP's AdditiveClosuresForCAP v2026.12-01
+# Current dependencies of GAP's AdditiveClosuresForCAP v2026.12-02
 # NeededOtherPackages:
 #   CAP >= 2026.07-03
 #   GradedRingForHomalg >= 2026.04-01
@@ -30,7 +30,7 @@ MonoidalCategories = "bfd98c86-782f-4b94-909f-74167f1eb613"
 
 [compat]
 julia = "1.11"
-CAP = "~0.8.14"
+CAP = "~0.8.14, 0.9"
 MatricesForHomalg = "~0.1.1"
 LinearAlgebraForCAP = "0.2"
 MonoidalCategories = "0.3"

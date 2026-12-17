@@ -1,6 +1,6 @@
 
 ```jldoctest TotalOrderAsCategory.g
-julia> using CAP, MonoidalCategories, CartesianCategories, ToolsForCategoricalTowers, Toposes, LocalesForCAP
+julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, LocalesForCAP
 
 julia> true
 true
@@ -11,7 +11,7 @@ TotalOrderAsCategory( "IsInt" )
 julia> Display( D )
 A CAP category with name TotalOrderAsCategory( "IsInt" ):
 
-8 primitive operations were used to derive 86 operations for this category
+8 primitive operations were used to derive 87 operations for this category
 which algorithmically
 * IsCategoryWithDecidableColifts
 * IsCategoryWithDecidableLifts

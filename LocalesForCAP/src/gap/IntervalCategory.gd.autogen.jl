@@ -69,7 +69,6 @@ if (false)
 #!  The interval category on two objects.
 #! @Returns a &CAP; category
 DeclareGlobalVariable( "IntervalCategory" );
-#! @InsertChunk Dedekind1stNumber
 end;
 
 @DeclareGlobalFunction( "ADD_COMMON_METHODS_FOR_ENRICHMENT_OVER_INTERVAL_CATEGORY" );

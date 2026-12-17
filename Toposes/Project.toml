@@ -7,16 +7,15 @@ authors = [
 	"Tom Kuhmichel <tom.kuhmichel@student.uni-siegen.de>"
 ]
 
-# Transpiled from GAP's Toposes v2026.12-01
-version = "0.1.30"
+# Transpiled from GAP's Toposes v2026.12-03
+version = "0.1.31"
 
-# Current dependencies of GAP's Toposes v2026.12-01
+# Current dependencies of GAP's Toposes v2026.12-03
 # NeededOtherPackages:
 #   GAPDoc >= 1.5
 #   CAP >= 2026.05-02
 #   CartesianCategories >= 2025.05-01
 # SuggestedOtherPackages:
-#   ToolsForCategoricalTowers >= 2025.03-02
 #   Digraphs >= 1.3.1
 
 [deps]
@@ -29,7 +28,7 @@ CartesianCategories = "c5961c08-7b59-43f4-a15e-02b3e7c87ab8"
 
 [compat]
 julia = "1.11"
-CAP = "0.8"
+CAP = "0.8, 0.9"
 CartesianCategories = "0.2, 0.3, 0.4"
 FinSetsForCAP = "0.4"
 

@@ -8,10 +8,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's MonoidalCategories v2026.12-01
-version = "0.3.6"
+# Transpiled from GAP's MonoidalCategories v2026.12-02
+version = "0.3.7"
 
-# Current dependencies of GAP's MonoidalCategories v2026.12-01
+# Current dependencies of GAP's MonoidalCategories v2026.12-02
 # NeededOtherPackages:
 #   ToolsForHomalg >= 2018.05.22
 #   CAP >= 2026.06-01
@@ -26,7 +26,7 @@ CAP = "d64df2ee-d2bb-46f4-8cbc-f03bb858f8cb"
 
 [compat]
 julia = "1.11"
-CAP = "~0.8.3"
+CAP = "~0.8.3, 0.9"
 
 [extras]
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"

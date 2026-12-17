@@ -1,7 +1,7 @@
 
 
 ```jldoctest
-julia> using CAP, MonoidalCategories, CartesianCategories, ToolsForCategoricalTowers, Toposes, LocalesForCAP
+julia> using CAP, MonoidalCategories, CartesianCategories, Toposes, LocalesForCAP
 
 
 julia> true

@@ -49,13 +49,3 @@ include( "gap/ConstructibleObjectsAsUnionOfMultipleDifferences.gi.autogen.jl");
 include( "gap/IntervalCategory.gi.autogen.jl");
 
 include( "gap/ProsetAsCategory.gi.autogen.jl");
-
-#= comment for Julia
-if IsPackageMarkedForLoading( "Digraphs", ">= 1.3.1" ) then
-    include( "gap/ToolsUsingDigraphs.gi.autogen.jl");
-fi;
-
-if IsPackageMarkedForLoading( "JuliaInterface", ">= 0.2" ) and IsPackageMarkedForLoading( "Digraphs", ">= 1.3.1" ) then
-    include( "gap/JuliaWithDigraphs.gi.autogen.jl");
-fi;
-# =#

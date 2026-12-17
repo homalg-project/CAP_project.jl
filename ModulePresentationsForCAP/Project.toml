@@ -6,10 +6,10 @@ authors = [
 	"Fabian Zickgraf <f.zickgraf@dashdos.com>"
 ]
 
-# Transpiled from GAP's ModulePresentationsForCAP v2026.12-01
-version = "0.2.6"
+# Transpiled from GAP's ModulePresentationsForCAP v2026.12-02
+version = "0.2.7"
 
-# Current dependencies of GAP's ModulePresentationsForCAP v2026.12-01
+# Current dependencies of GAP's ModulePresentationsForCAP v2026.12-02
 # NeededOtherPackages:
 #   MatricesForHomalg >= 2026.04-01
 #   CAP >= 2026.04-01
@@ -30,7 +30,7 @@ LinearAlgebraForCAP = "3dc4824f-14ac-4ab7-8a60-75dbcd4a9d60"
 [compat]
 julia = "1.11"
 MatricesForHomalg = "0.1"
-CAP = "0.7, 0.8"
+CAP = "0.7, 0.8, 0.9"
 MonoidalCategories = "~0.2.11, 0.3"
 LinearAlgebraForCAP = "0.2"
 

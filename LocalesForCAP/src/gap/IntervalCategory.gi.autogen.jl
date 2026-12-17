@@ -31,6 +31,8 @@
     
     SetIsFiniteCategory( IntervalCategory, true );
     
+    SetIsFinitelyGeneratedCategory( IntervalCategory, true );
+    
     SetIsBooleanAlgebra( IntervalCategory, true );
     
     SET_RANGE_CATEGORY_Of_HOMOMORPHISM_STRUCTURE( IntervalCategory, IntervalCategory );
@@ -184,6 +186,14 @@
                        TerminalObject( cat ) ) ];
         
     end );
+    
+    ##
+    AddDecompositionOfMorphismInFinitelyGeneratedCategory( IntervalCategory,
+      function( cat, mor )
+        
+        return MorphismDatum( cat, mor );
+        
+    end, 1 );
     
     ##
     AddCoproduct( IntervalCategory,

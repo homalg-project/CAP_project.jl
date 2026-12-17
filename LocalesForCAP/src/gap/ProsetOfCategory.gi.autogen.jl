@@ -278,6 +278,7 @@ end );
                  ) );
     
     if (HasIsObjectFiniteCategory( C ) && IsObjectFiniteCategory( C ))
+        SetIsFinitelyGeneratedCategory( P, true );
         SetIsFiniteCategory( P, true );
     end;
     
@@ -388,6 +389,19 @@ end );
                                  ObjectConstructor( P, Source( m ) ),
                                  m,
                                  ObjectConstructor( P, Target( m ) ) ) );
+            
+        end );
+        
+    end;
+    
+    if (@not skeletal_ && CanCompute( C, "SetOfGeneratingMorphismsOfCategory" ) && CanCompute( C, "DecompositionOfMorphismInFinitelyGeneratedCategory" ))
+        
+        ## the i-th generating morphism of P is the image of the i-th generating morphism of the ambient category,
+        ## and parallel morphisms in P are congruent
+        AddDecompositionOfMorphismInFinitelyGeneratedCategory( P,
+          function( P, mor )
+            
+            return DecompositionOfMorphismInFinitelyGeneratedCategory( AmbientCategory( P ), MorphismDatum( P, mor ) );
             
         end );
         

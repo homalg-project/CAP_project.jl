@@ -5,10 +5,10 @@ authors = [
 	"Sebastian Posur <sebastian.posur@uni-muenster.de>"
 ]
 
-# Transpiled from GAP's GeneralizedMorphismsForCAP v2026.12-01
-version = "0.1.3"
+# Transpiled from GAP's GeneralizedMorphismsForCAP v2026.12-02
+version = "0.1.4"
 
-# Current dependencies of GAP's GeneralizedMorphismsForCAP v2026.12-01
+# Current dependencies of GAP's GeneralizedMorphismsForCAP v2026.12-02
 # NeededOtherPackages:
 #   GAPDoc >= 1.5
 #   CAP >= 2021.05-01
@@ -26,7 +26,7 @@ LinearAlgebraForCAP = "3dc4824f-14ac-4ab7-8a60-75dbcd4a9d60"
 [extensions]
 
 [compat]
-CAP = "~0.8.21"
+CAP = "~0.8.21, 0.9"
 MonoidalCategories = "~0.3.3"
 LinearAlgebraForCAP = "~0.2.5"
 MatricesForHomalg = "~0.1.13"

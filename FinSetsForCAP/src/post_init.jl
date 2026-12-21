@@ -30,16 +30,16 @@ function /(n::Int, cat::IsSkeletalCategoryOfFiniteSets.abstract_type)
 end
 
 ##
-function MapOfFinSets(s::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type, G::Vector{Int}, t::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type)
-	MapOfFinSets( s, Vector{BigInt}(G), t );
+function MapOfFinSets(cat::IsSkeletalCategoryOfFiniteSets.abstract_type, s::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type, G::Vector{Int}, t::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type)
+	MapOfFinSets( cat, s, Vector{BigInt}(G), t );
 end
 
-function MapOfFinSets(s::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type, G::UnitRange{Int}, t::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type)
-	MapOfFinSets( s, UnitRange{BigInt}(G), t );
+function MapOfFinSets(cat::IsSkeletalCategoryOfFiniteSets.abstract_type, s::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type, G::UnitRange{Int}, t::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type)
+	MapOfFinSets( cat, s, UnitRange{BigInt}(G), t );
 end
 
-function MapOfFinSets(s::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type, G::StepRange{Int}, t::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type)
-	MapOfFinSets( s, StepRange{BigInt}(G), t );
+function MapOfFinSets(cat::IsSkeletalCategoryOfFiniteSets.abstract_type, s::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type, G::StepRange{Int}, t::IsObjectInSkeletalCategoryOfFiniteSets.abstract_type)
+	MapOfFinSets( cat, s, StepRange{BigInt}(G), t );
 end
 
 # CallFuncList in SkeletalFinSets
@@ -65,16 +65,16 @@ function /(n::Int, cat::IsSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.ab
 end
 
 ##
-function MapOfFinSets(s::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, G::Vector{Int}, t::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type)
-	MapOfFinSets( s, Vector{BigInt}(G), t );
+function MapOfFinSets(cat::IsSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, s::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, G::Vector{Int}, t::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type)
+	MapOfFinSets( cat, s, Vector{BigInt}(G), t );
 end
 
-function MapOfFinSets(s::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, G::UnitRange{Int}, t::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type)
-	MapOfFinSets( s, UnitRange{BigInt}(G), t );
+function MapOfFinSets(cat::IsSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, s::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, G::UnitRange{Int}, t::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type)
+	MapOfFinSets( cat, s, UnitRange{BigInt}(G), t );
 end
 
-function MapOfFinSets(s::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, G::StepRange{Int}, t::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type)
-	MapOfFinSets( s, StepRange{BigInt}(G), t );
+function MapOfFinSets(cat::IsSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, s::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type, G::StepRange{Int}, t::IsObjectInSkeletalCategoryOfFiniteSetsWithCountingStartingAt1.abstract_type)
+	MapOfFinSets( cat, s, StepRange{BigInt}(G), t );
 end
 
 # CallFuncList in SkeletalFinSets

@@ -70,6 +70,10 @@ julia> HomStructure( two, one )
 julia> IsHomSetInhabited( two, one )
 false
 
+julia> ViewObj( List( SetOfMorphisms( IntervalCategory ),
+              DecompositionOfMorphismInFinitelyGeneratedCategory ) )
+[ [  ], [ 0 ], [  ] ]
+
 julia> DirectProduct( [ one, two ] ) == one
 true
 

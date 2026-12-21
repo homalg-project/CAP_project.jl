@@ -190,8 +190,12 @@
     ##
     AddDecompositionOfMorphismInFinitelyGeneratedCategory( IntervalCategory,
       function( cat, mor )
-        
-        return MorphismDatum( cat, mor );
+
+        if (IsEndomorphism( mor ))
+            return [ ];
+        else
+            return [ 0 ];
+        end;
         
     end, 1 );
     

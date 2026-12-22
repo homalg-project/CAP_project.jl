@@ -2,6 +2,8 @@ module CAP
 
 @nospecialize
 
+using MatricesForHomalg
+
 include("pre_init.jl")
 
 include("init.jl")
@@ -13,6 +15,15 @@ include("post_init.jl")
 for n in names(@__MODULE__; all=true)
     if Base.isidentifier(n) && n ∉ (Symbol(@__MODULE__), :eval, :include, :__init__, :CAP_STATE) && n ∉ ExcludedNames
         @eval export $n
+    end
+end
+
+for dep in (MatricesForHomalg,)
+    for n in names(dep; all=true, imported=true)
+        if Base.isexported(dep, n) && n ∉ ExcludedNames &&
+           (!isdefined(dep, n) || !(getfield(dep, n) isa Module))
+            Core.eval(@__MODULE__, Expr(:export, n))
+        end
     end
 end
 

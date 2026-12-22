@@ -40,8 +40,8 @@ The badge data is refreshed every hour by the [central release-status workflow][
 
 <!-- BEGIN FOOTER -->
 [html-img]: https://img.shields.io/badge/🔗%20HTML-stable-blue.svg
-[html-url]: https://homalg-project.github.io/FinSetsForCAP/doc/chap0_mj.html
+[html-url]: https://homalg-project.github.io/CAP_project/FinSetsForCAP/doc/chap0_mj.html
 
 [pdf-img]: https://img.shields.io/badge/🔗%20PDF-stable-blue.svg
-[pdf-url]: https://homalg-project.github.io/FinSetsForCAP/download_pdf.html
+[pdf-url]: https://homalg-project.github.io/CAP_project/FinSetsForCAP/download_pdf.html
 <!-- END FOOTER -->

@@ -41,11 +41,7 @@
         
         if (HasIsEquippedWithHomomorphismStructure( underlying_category ) &&
             IsEquippedWithHomomorphismStructure( underlying_category ) &&
-            CanCompute( underlying_category, "InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructure" )
-            #= comment for Julia
-            && IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
-            # =#
-       )
+            CanCompute( underlying_category, "InterpretMorphismAsMorphismFromDistinguishedObjectToHomomorphismStructure" ))
             
             sorting_function = HOM_STRUCTURE_BASED_SORTING_FUNCTION_OR_FAIL_FOR_LINEAR_CLOSURE( underlying_category );
             
@@ -142,11 +138,7 @@
     
     if (with_nf &&
        HasIsEquippedWithHomomorphismStructure( underlying_category ) &&
-       IsEquippedWithHomomorphismStructure( underlying_category )
-       #= comment for Julia
-       && IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
-       # =#
-   )
+       IsEquippedWithHomomorphismStructure( underlying_category ))
         
         SET_HOMOMORPHISM_STRUCTURE_ATTRIBUTES_FOR_LINEAR_CLOSURE( category, rows );
         
@@ -827,11 +819,7 @@ end );
     
     if (with_nf &&
        HasIsEquippedWithHomomorphismStructure( underlying_category ) &&
-       IsEquippedWithHomomorphismStructure( underlying_category )
-       #= comment for Julia
-       && IsPackageMarkedForLoading( "FinSetsForCAP", ">= 2023.07-03" )
-       # =#
-   )
+       IsEquippedWithHomomorphismStructure( underlying_category ))
         
         INSTALL_HOMOMORPHISM_STRUCTURE_FOR_LINEAR_CLOSURE( category, rows );
         
